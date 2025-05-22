@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Philosofighter</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="gameContainer">
+        <!-- Title Screen -->
+        <div id="titleScreen" class="screen active">
+            <div class="title-content">
+                <h1 class="game-title">PHILOSOFIGHTER</h1>
+                <div class="subtitle">The Ultimate Battle of Ideas</div>
+                <div class="press-start blink">PRESS SPACE TO START</div>
+            </div>
+        </div>
+
+        <!-- Player Mode Selection Screen -->
+        <div id="playerModeSelect" class="screen">
+            <h2 class="screen-title">SELECT GAME MODE</h2>
+            <div class="mode-grid">
+                <div class="mode-slot" data-mode="campaign">
+                    <div class="mode-icon">🏆</div>
+                    <div class="mode-name">CAMPAIGN</div>
+                    <div class="mode-description">TOWER OF WISDOM</div>
+                </div>
+                <div class="mode-slot" data-mode="1player">
+                    <div class="mode-icon">👤</div>
+                    <div class="mode-name">VERSUS</div>
+                    <div class="mode-description">VS COMPUTER</div>
+                </div>
+                <div class="mode-slot" data-mode="2player">
+                    <div class="mode-icon">👥</div>
+                    <div class="mode-name">2 PLAYERS</div>
+                    <div class="mode-description">VS HUMAN</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Campaign Selection Screen -->
+        <div id="campaignSelect" class="screen">
+            <h2 class="screen-title">TOWER OF WISDOM</h2>
+            <div class="campaign-info">
+                <p>Battle through the ages of philosophical thought!</p>
+                <p>Each victory unlocks the next challenger.</p>
+            </div>
+            <div class="tower-progress">
+                <div class="tower-level" data-level="0">
+                    <div class="level-number">1</div>
+                    <div class="level-character">WITTGENSTEIN</div>
+                    <div class="level-era">Modern Era</div>
+                    <div class="level-status unlocked">READY</div>
+                </div>
+                <div class="tower-level" data-level="1">
+                    <div class="level-number">2</div>
+                    <div class="level-character">SARTRE</div>
+                    <div class="level-era">20th Century</div>
+                    <div class="level-status locked">LOCKED</div>
+                </div>
+                <div class="tower-level" data-level="2">
+                    <div class="level-number">3</div>
+                    <div class="level-character">FOUCAULT</div>
+                    <div class="level-era">Contemporary</div>
+                    <div class="level-status locked">LOCKED</div>
+                </div>
+                <div class="tower-level" data-level="3">
+                    <div class="level-number">4</div>
+                    <div class="level-character">ŽIŽEK</div>
+                    <div class="level-era">Present Day</div>
+                    <div class="level-status locked">LOCKED</div>
+                </div>
+                <div class="tower-level" data-level="4">
+                    <div class="level-number">5</div>
+                    <div class="level-character">NIETZSCHE</div>
+                    <div class="level-era">19th Century</div>
+                    <div class="level-status locked">LOCKED</div>
+                </div>
+                <div class="tower-level" data-level="5">
+                    <div class="level-number">6</div>
+                    <div class="level-character">KANT</div>
+                    <div class="level-era">Enlightenment</div>
+                    <div class="level-status locked">LOCKED</div>
+                </div>
+                <div class="tower-level" data-level="6">
+                    <div class="level-number">7</div>
+                    <div class="level-character">DESCARTES</div>
+                    <div class="level-era">Renaissance</div>
+                    <div class="level-status locked">LOCKED</div>
+                </div>
+                <div class="tower-level" data-level="7">
+                    <div class="level-number">8</div>
+                    <div class="level-character">SOCRATES</div>
+                    <div class="level-era">Ancient Greece</div>
+                    <div class="level-status locked">FINAL BOSS</div>
+                </div>
+            </div>
+            <div class="campaign-controls">
+                <button id="selectCharacterBtn" class="campaign-btn" disabled>SELECT YOUR FIGHTER</button>
+                <button id="backToModeBtn" class="campaign-btn">BACK</button>
+            </div>
+        </div>
+
+        <!-- Character Selection Screen -->
+        <div id="characterSelect" class="screen">
+            <h2 class="screen-title">CHOOSE YOUR PHILOSOPHER</h2>
+            <div class="character-grid">
+                <div class="character-slot" data-character="socrates">
+                    <div class="character-portrait socrates"></div>
+                    <div class="character-name">SOCRATES</div>
+                    <div class="character-quote">"I know nothing"</div>
+                </div>
+                <div class="character-slot" data-character="nietzsche">
+                    <div class="character-portrait nietzsche"></div>
+                    <div class="character-name">NIETZSCHE</div>
+                    <div class="character-quote">"Will to Power"</div>
+                </div>
+                <div class="character-slot" data-character="kant">
+                    <div class="character-portrait kant"></div>
+                    <div class="character-name">KANT</div>
+                    <div class="character-quote">"Categorical Imperative"</div>
+                </div>
+                <div class="character-slot" data-character="zizek">
+                    <div class="character-portrait zizek"></div>
+                    <div class="character-name">ŽIŽEK</div>
+                    <div class="character-quote">"Pure ideology!"</div>
+                </div>
+                <div class="character-slot" data-character="foucault">
+                    <div class="character-portrait foucault"></div>
+                    <div class="character-name">FOUCAULT</div>
+                    <div class="character-quote">"Power/Knowledge"</div>
+                </div>
+                <div class="character-slot" data-character="descartes">
+                    <div class="character-portrait descartes"></div>
+                    <div class="character-name">DESCARTES</div>
+                    <div class="character-quote">"I think, therefore I am"</div>
+                </div>
+                <div class="character-slot" data-character="sartre">
+                    <div class="character-portrait sartre"></div>
+                    <div class="character-name">SARTRE</div>
+                    <div class="character-quote">"Existence precedes essence"</div>
+                </div>
+                <div class="character-slot" data-character="wittgenstein">
+                    <div class="character-portrait wittgenstein"></div>
+                    <div class="character-name">WITTGENSTEIN</div>
+                    <div class="character-quote">"Language games"</div>
+                </div>
+            </div>
+            <div class="selection-info">
+                <div id="playerSelection">Player 1: Select Fighter</div>
+                <div id="opponentSelection">Player 2: Select Fighter</div>
+            </div>
+        </div>
+
+        <!-- Arena Selection Screen -->
+        <div id="arenaSelect" class="screen">
+            <h2 class="screen-title">CHOOSE YOUR ARENA</h2>
+            <div class="arena-grid">
+                <div class="arena-slot" data-arena="matrix">
+                    <div class="arena-preview matrix-arena"></div>
+                    <div class="arena-name">THE MATRIX</div>
+                </div>
+                <div class="arena-slot" data-arena="library">
+                    <div class="arena-preview library-arena"></div>
+                    <div class="arena-name">ANCIENT LIBRARY</div>
+                </div>
+                <div class="arena-slot" data-arena="cafe">
+                    <div class="arena-preview cafe-arena"></div>
+                    <div class="arena-name">PARISIAN CAFÉ</div>
+                </div>
+                <div class="arena-slot" data-arena="academy">
+                    <div class="arena-preview academy-arena"></div>
+                    <div class="arena-name">PLATO'S ACADEMY</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="gameScreen" class="screen">
+            <div class="hud">
+                <div class="player-hud left">
+                    <div class="player-name" id="player1Name">PLAYER 1</div>
+                    <div class="health-bar">
+                        <div class="health-fill" id="player1Health"></div>
+                    </div>
+                </div>
+                <div class="timer" id="gameTimer">99</div>
+                <div class="player-hud right">
+                    <div class="player-name" id="player2Name">PLAYER 2</div>
+                    <div class="health-bar">
+                        <div class="health-fill" id="player2Health"></div>
+                    </div>
+                </div>
+            </div>
+            <canvas id="gameCanvas" width="1200" height="600"></canvas>
+            <div class="controls-info">
+                <div class="controls-left">
+                    P1: WASD + JK (Attack/Special)
+                </div>
+                <div class="controls-right">
+                    P2: Arrows + NM (Attack/Special)
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="gameOver" class="screen">
+            <div class="game-over-content">
+                <h2 id="winnerText">PLAYER 1 WINS!</h2>
+                <div id="winnerQuote" class="winner-quote"></div>
+                <div class="press-start blink">PRESS SPACE TO CONTINUE</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="sprites.js"></script>
+    <script src="audio.js"></script>
+    <script src="characters.js"></script>
+    <script src="arenas.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
