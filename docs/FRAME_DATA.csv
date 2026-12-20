@@ -1,0 +1,781 @@
+id,school,code,name,input,kind,level,startup,first_active_tick,active_per_hit,hits,period,recovery,total,damage_base,startup_invuln,armor,reach_px,advance_px,bottom_px,top_px,stun,blockstun,hitstop,adv_hit,adv_block,knockback,launch,projectile_speed,priority,logos,pose,effect,note
+0,Socrates,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,28,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+0,Socrates,MP,Straight,MP,strike,mid,7,8,3,1,0,11,21,61,0,0,36,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+0,Socrates,HP,Hook,HP,strike,mid,11,12,4,1,0,17,32,93,0,0,40,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+0,Socrates,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,34,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+0,Socrates,MK,Side,MK,strike,mid,8,9,3,1,0,12,23,64,0,0,42,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+0,Socrates,HK,Roundhouse,HK,strike,mid,13,14,4,1,0,18,35,98,0,0,47,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+0,Socrates,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,28,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+0,Socrates,CMP,Low Straight,Down + MP,strike,mid,8,9,3,1,0,11,22,58,0,0,36,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+0,Socrates,CHP,Low Hook,Down + HP,strike,mid,12,13,4,1,0,17,33,90,4,0,29,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+0,Socrates,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,37,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+0,Socrates,CMK,Low Side,Down + MK,strike,low,9,10,3,1,0,12,24,61,0,0,45,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+0,Socrates,CHK,Low Roundhouse,Down + HK,strike,low,14,15,4,1,0,22,40,95,0,0,50,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+0,Socrates,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,28,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+0,Socrates,JMP,Jump Straight,Air + MP,strike,overhead,6,7,6,1,0,11,23,61,0,0,36,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+0,Socrates,JHP,Jump Hook,Air + HP,strike,overhead,9,10,7,1,0,17,33,93,0,0,40,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+0,Socrates,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,34,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+0,Socrates,JMK,Jump Side,Air + MK,strike,overhead,7,8,6,1,0,12,25,64,0,0,42,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+0,Socrates,JHK,Jump Roundhouse,Air + HK,strike,overhead,11,12,7,1,0,18,36,98,0,0,47,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+0,Socrates,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,25,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+0,Socrates,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+0,Socrates,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+0,Socrates,S1,Socratic Method,ART,counter,mid,1,2,15,1,0,23,39,151,0,0,52,0,17,48,17,10,6,,,3,0,0,4,0,read,method,
+0,Socrates,S2,Irony Strike,Forward + ART,strike,overhead,15,16,4,1,0,16,35,118,0,0,44,17,17,48,17,10,6,-3,-10,3,0,0,4,0,feint,,
+0,Socrates,S3,Aporia,Back + ART,strike,mid,5,6,4,1,0,21,30,65,0,0,49,0,17,48,24,10,6,-1,-15,3,0,0,4,0,cast,silence,
+0,Socrates,S4,Maieutic Counter,Down + ART,counter,mid,0,1,8,1,0,29,37,121,0,0,52,0,17,48,17,10,6,,,3,0,0,4,0,read,pressure,
+0,Socrates,Super,Final Question,SP,strike,mid,6,7,3,3,8,24,49,64,6,0,56,22,1,64,18,10,6,,-17,1,48,0,5,50,super,super0,knockdown on final hit
+0,Socrates,Ult,The Hemlock Verdict,ULT,strike,mid,13,14,4,7,7,34,93,54,14,0,74,33,0,75,20,10,6,,-28,1,65,0,6,100,ultimate,hemlock,knockdown on final hit
+0,Socrates,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+0,Socrates,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+0,Socrates,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+1,Plato,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,27,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+1,Plato,MP,Straight,MP,strike,mid,7,8,3,1,0,11,21,61,0,0,35,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+1,Plato,HP,Hook,HP,strike,mid,11,12,4,1,0,17,32,93,0,0,39,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+1,Plato,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,33,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+1,Plato,MK,Side,MK,strike,mid,8,9,3,1,0,12,23,64,0,0,41,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+1,Plato,HK,Roundhouse,HK,strike,mid,13,14,4,1,0,18,35,98,0,0,46,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+1,Plato,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,27,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+1,Plato,CMP,Low Straight,Down + MP,strike,mid,8,9,3,1,0,11,22,58,0,0,35,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+1,Plato,CHP,Low Hook,Down + HP,strike,mid,12,13,4,1,0,17,33,90,4,0,28,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+1,Plato,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,36,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+1,Plato,CMK,Low Side,Down + MK,strike,low,9,10,3,1,0,12,24,61,0,0,44,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+1,Plato,CHK,Low Roundhouse,Down + HK,strike,low,14,15,4,1,0,22,40,95,0,0,49,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+1,Plato,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,27,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+1,Plato,JMP,Jump Straight,Air + MP,strike,overhead,6,7,6,1,0,11,23,61,0,0,35,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+1,Plato,JHP,Jump Hook,Air + HP,strike,overhead,9,10,7,1,0,17,33,93,0,0,39,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+1,Plato,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,33,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+1,Plato,JMK,Jump Side,Air + MK,strike,overhead,7,8,6,1,0,12,25,64,0,0,41,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+1,Plato,JHK,Jump Roundhouse,Air + HK,strike,overhead,11,12,7,1,0,18,36,98,0,0,46,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+1,Plato,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,24,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+1,Plato,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+1,Plato,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+1,Plato,S1,Cave Shadows,ART,trap,mid,16,17,1,1,0,17,34,93,0,0,12,0,17,48,17,10,6,,,3,34,0,4,0,summon,shadow,knockdown on final hit
+1,Plato,S2,Theory of Forms,Forward + ART,shot,mid,14,15,1,1,0,17,32,91,0,0,14,0,17,48,17,10,6,,,5,0,54,4,0,cast,form,spawn timing only
+1,Plato,S3,Allegory Shift,Back + ART,shift,mid,4,5,12,1,0,9,25,0,14,0,0,82,17,48,17,10,6,,,3,0,0,4,0,shift,warp,
+1,Plato,S4,Philosopher King,Down + ART,ward,mid,4,5,22,1,0,9,35,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,guard,prepare,
+1,Plato,Super,Divided Line,SP,strike,mid,10,11,3,4,6,24,55,48,8,0,89,0,1,64,18,10,6,,-17,1,51,0,5,50,super,super1,knockdown on final hit
+1,Plato,Ult,Beyond the Cave,ULT,strike,mid,18,19,4,5,9,34,92,72,16,0,124,0,0,75,20,10,6,,-28,1,55,0,6,100,ultimate,forms,knockdown on final hit
+1,Plato,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+1,Plato,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+1,Plato,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+2,Aristotle,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,28,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+2,Aristotle,MP,Straight,MP,strike,mid,7,8,3,1,0,11,21,61,0,0,36,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+2,Aristotle,HP,Hook,HP,strike,mid,11,12,4,1,0,17,32,93,0,0,40,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+2,Aristotle,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,34,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+2,Aristotle,MK,Side,MK,strike,mid,8,9,3,1,0,12,23,64,0,0,42,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+2,Aristotle,HK,Roundhouse,HK,strike,mid,13,14,4,1,0,18,35,98,0,0,47,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+2,Aristotle,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,28,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+2,Aristotle,CMP,Low Straight,Down + MP,strike,mid,8,9,3,1,0,11,22,58,0,0,36,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+2,Aristotle,CHP,Low Hook,Down + HP,strike,mid,12,13,4,1,0,17,33,90,4,0,29,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+2,Aristotle,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,37,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+2,Aristotle,CMK,Low Side,Down + MK,strike,low,9,10,3,1,0,12,24,61,0,0,45,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+2,Aristotle,CHK,Low Roundhouse,Down + HK,strike,low,14,15,4,1,0,22,40,95,0,0,50,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+2,Aristotle,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,28,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+2,Aristotle,JMP,Jump Straight,Air + MP,strike,overhead,6,7,6,1,0,11,23,61,0,0,36,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+2,Aristotle,JHP,Jump Hook,Air + HP,strike,overhead,9,10,7,1,0,17,33,93,0,0,40,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+2,Aristotle,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,34,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+2,Aristotle,JMK,Jump Side,Air + MK,strike,overhead,7,8,6,1,0,12,25,64,0,0,42,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+2,Aristotle,JHK,Jump Roundhouse,Air + HK,strike,overhead,11,12,7,1,0,18,36,98,0,0,47,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+2,Aristotle,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,25,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+2,Aristotle,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+2,Aristotle,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+2,Aristotle,S1,Golden Mean Strike,ART,strike,mid,7,8,4,1,0,16,27,99,0,0,41,0,17,48,17,10,6,-3,-10,3,0,0,4,0,hp,mean,
+2,Aristotle,S2,Four Causes,Forward + ART,strike,mid,8,9,3,4,7,18,50,39,0,0,43,11,17,48,16,10,6,-5,-11,1,0,0,4,0,flurry,,
+2,Aristotle,S3,Prime Mover,Back + ART,shot,mid,14,15,1,1,0,19,34,89,0,0,10,0,17,48,17,10,6,,,5,0,50,4,0,summon,,spawn timing only
+2,Aristotle,S4,Virtuous Guard,Down + ART,ward,mid,2,3,11,1,0,10,23,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,guard,virtue,
+2,Aristotle,Super,First Principle,SP,strike,mid,8,9,3,4,6,24,53,49,8,0,61,24,1,64,18,10,6,,-17,1,58,0,5,50,super,super2,knockdown on final hit
+2,Aristotle,Ult,Entelechy,ULT,strike,mid,12,13,4,4,10,34,80,88,13,0,71,33,0,75,20,10,6,,-28,1,66,0,6,100,ultimate,potential,knockdown on final hit
+2,Aristotle,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+2,Aristotle,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+2,Aristotle,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+3,Diogenes of Sinope,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,27,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+3,Diogenes of Sinope,MP,Straight,MP,strike,mid,7,8,3,1,0,11,21,61,0,0,35,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+3,Diogenes of Sinope,HP,Hook,HP,strike,mid,11,12,4,1,0,17,32,93,0,0,39,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+3,Diogenes of Sinope,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,33,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+3,Diogenes of Sinope,MK,Side,MK,strike,mid,8,9,3,1,0,12,23,64,0,0,41,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+3,Diogenes of Sinope,HK,Roundhouse,HK,strike,mid,13,14,4,1,0,18,35,98,0,0,46,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+3,Diogenes of Sinope,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,27,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+3,Diogenes of Sinope,CMP,Low Straight,Down + MP,strike,mid,8,9,3,1,0,11,22,58,0,0,35,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+3,Diogenes of Sinope,CHP,Low Hook,Down + HP,strike,mid,12,13,4,1,0,17,33,90,4,0,28,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+3,Diogenes of Sinope,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,36,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+3,Diogenes of Sinope,CMK,Low Side,Down + MK,strike,low,9,10,3,1,0,12,24,61,0,0,44,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+3,Diogenes of Sinope,CHK,Low Roundhouse,Down + HK,strike,low,14,15,4,1,0,22,40,95,0,0,49,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+3,Diogenes of Sinope,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,27,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+3,Diogenes of Sinope,JMP,Jump Straight,Air + MP,strike,overhead,6,7,6,1,0,11,23,61,0,0,35,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+3,Diogenes of Sinope,JHP,Jump Hook,Air + HP,strike,overhead,9,10,7,1,0,17,33,93,0,0,39,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+3,Diogenes of Sinope,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,33,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+3,Diogenes of Sinope,JMK,Jump Side,Air + MK,strike,overhead,7,8,6,1,0,12,25,64,0,0,41,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+3,Diogenes of Sinope,JHK,Jump Roundhouse,Air + HK,strike,overhead,11,12,7,1,0,18,36,98,0,0,46,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+3,Diogenes of Sinope,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,24,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+3,Diogenes of Sinope,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+3,Diogenes of Sinope,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+3,Diogenes of Sinope,S1,Barrel Roll,ART,strike,mid,9,10,7,1,0,18,34,102,0,0,36,61,1,28,17,10,6,,-15,3,32,0,4,0,slide,barrel,knockdown on final hit
+3,Diogenes of Sinope,S2,Lantern of Truth,Forward + ART,reveal,mid,8,9,15,1,0,9,32,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,summon,,
+3,Diogenes of Sinope,S3,Beggar's Kick,Back + ART,strike,low,6,7,4,1,0,16,26,77,0,0,45,0,1,17,17,10,6,-3,-10,3,0,0,4,0,cmk,,
+3,Diogenes of Sinope,S4,Public Disgrace,Down + ART,taunt,mid,7,8,15,1,0,18,40,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,mock,
+3,Diogenes of Sinope,Super,Bare Necessity,SP,strike,mid,7,8,3,2,12,24,46,90,7,0,53,35,1,64,18,10,10,,-17,1,46,0,5,50,super,super3,knockdown on final hit
+3,Diogenes of Sinope,Ult,Stand Out of My Sun,ULT,strike,mid,16,17,4,3,12,34,78,114,16,0,86,37,0,75,20,10,9,,-28,1,70,0,6,100,ultimate,sun,knockdown on final hit
+3,Diogenes of Sinope,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+3,Diogenes of Sinope,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+3,Diogenes of Sinope,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+4,René Descartes,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,27,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+4,René Descartes,MP,Straight,MP,strike,mid,7,8,3,1,0,11,21,61,0,0,35,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+4,René Descartes,HP,Hook,HP,strike,mid,11,12,4,1,0,17,32,93,0,0,39,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+4,René Descartes,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,33,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+4,René Descartes,MK,Side,MK,strike,mid,8,9,3,1,0,12,23,64,0,0,41,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+4,René Descartes,HK,Roundhouse,HK,strike,mid,13,14,4,1,0,18,35,98,0,0,46,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+4,René Descartes,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,27,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+4,René Descartes,CMP,Low Straight,Down + MP,strike,mid,8,9,3,1,0,11,22,58,0,0,35,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+4,René Descartes,CHP,Low Hook,Down + HP,strike,mid,12,13,4,1,0,17,33,90,4,0,28,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+4,René Descartes,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,36,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+4,René Descartes,CMK,Low Side,Down + MK,strike,low,9,10,3,1,0,12,24,61,0,0,44,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+4,René Descartes,CHK,Low Roundhouse,Down + HK,strike,low,14,15,4,1,0,22,40,95,0,0,49,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+4,René Descartes,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,27,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+4,René Descartes,JMP,Jump Straight,Air + MP,strike,overhead,6,7,6,1,0,11,23,61,0,0,35,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+4,René Descartes,JHP,Jump Hook,Air + HP,strike,overhead,9,10,7,1,0,17,33,93,0,0,39,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+4,René Descartes,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,33,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+4,René Descartes,JMK,Jump Side,Air + MK,strike,overhead,7,8,6,1,0,12,25,64,0,0,41,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+4,René Descartes,JHK,Jump Roundhouse,Air + HK,strike,overhead,11,12,7,1,0,18,36,98,0,0,46,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+4,René Descartes,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,24,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+4,René Descartes,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+4,René Descartes,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+4,René Descartes,S1,Cogito Blast,ART,shot,mid,11,12,1,1,0,21,33,75,0,0,14,0,17,48,17,10,6,,,5,0,59,4,0,cast,grid,spawn timing only
+4,René Descartes,S2,Cartesian Divide,Forward + ART,strike,mid,8,9,3,2,12,19,42,65,0,0,52,12,17,48,16,10,6,-6,-12,1,0,0,4,0,flurry,divide,
+4,René Descartes,S3,Methodic Doubt,Back + ART,shift,mid,2,3,10,1,0,9,21,0,11,0,0,-39,17,48,17,10,6,,,3,0,0,4,0,feint,,
+4,René Descartes,S4,Evil Demon,Down + ART,illusion,mid,6,7,5,1,0,7,18,0,7,0,0,0,17,48,17,10,6,,,3,0,0,4,0,feint,mirror,
+4,René Descartes,Super,Clear and Distinct,SP,strike,mid,8,9,3,2,11,24,46,90,8,0,83,0,1,64,18,10,10,,-17,1,49,0,5,50,super,super4,knockdown on final hit
+4,René Descartes,Ult,Cogito Ergo Sum,ULT,strike,mid,12,13,4,6,7,34,85,61,13,0,106,0,0,75,20,10,6,,-28,1,59,0,6,100,ultimate,gridworld,knockdown on final hit
+4,René Descartes,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+4,René Descartes,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+4,René Descartes,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+5,Baruch Spinoza,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,28,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+5,Baruch Spinoza,MP,Straight,MP,strike,mid,7,8,3,1,0,11,21,61,0,0,36,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+5,Baruch Spinoza,HP,Hook,HP,strike,mid,11,12,4,1,0,17,32,93,0,0,40,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+5,Baruch Spinoza,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,34,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+5,Baruch Spinoza,MK,Side,MK,strike,mid,8,9,3,1,0,12,23,64,0,0,42,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+5,Baruch Spinoza,HK,Roundhouse,HK,strike,mid,13,14,4,1,0,18,35,98,0,0,47,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+5,Baruch Spinoza,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,28,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+5,Baruch Spinoza,CMP,Low Straight,Down + MP,strike,mid,8,9,3,1,0,11,22,58,0,0,36,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+5,Baruch Spinoza,CHP,Low Hook,Down + HP,strike,mid,12,13,4,1,0,17,33,90,4,0,29,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+5,Baruch Spinoza,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,37,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+5,Baruch Spinoza,CMK,Low Side,Down + MK,strike,low,9,10,3,1,0,12,24,61,0,0,45,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+5,Baruch Spinoza,CHK,Low Roundhouse,Down + HK,strike,low,14,15,4,1,0,22,40,95,0,0,50,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+5,Baruch Spinoza,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,28,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+5,Baruch Spinoza,JMP,Jump Straight,Air + MP,strike,overhead,6,7,6,1,0,11,23,61,0,0,36,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+5,Baruch Spinoza,JHP,Jump Hook,Air + HP,strike,overhead,9,10,7,1,0,17,33,93,0,0,40,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+5,Baruch Spinoza,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,34,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+5,Baruch Spinoza,JMK,Jump Side,Air + MK,strike,overhead,7,8,6,1,0,12,25,64,0,0,42,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+5,Baruch Spinoza,JHK,Jump Roundhouse,Air + HK,strike,overhead,11,12,7,1,0,18,36,98,0,0,47,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+5,Baruch Spinoza,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,25,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+5,Baruch Spinoza,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+5,Baruch Spinoza,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+5,Baruch Spinoza,S1,Ethics Chain,ART,strike,mid,15,16,4,1,0,16,35,92,0,0,72,0,17,48,17,10,6,-3,-10,3,0,0,4,0,cast,chain,
+5,Baruch Spinoza,S2,Deus Sive Natura,Forward + ART,trap,mid,17,18,1,1,0,24,42,92,0,0,12,0,17,48,17,10,6,,,3,34,0,4,0,summon,vine,knockdown on final hit
+5,Baruch Spinoza,S3,Conatus,Back + ART,armor,mid,8,9,5,1,0,12,25,0,0,0,44,0,17,48,17,10,6,,,3,0,0,4,0,guard,,
+5,Baruch Spinoza,S4,Geometric Order,Down + ART,trap,mid,12,13,1,1,0,24,37,73,0,0,12,0,17,48,17,10,6,,,3,34,0,4,0,cast,lattice,knockdown on final hit
+5,Baruch Spinoza,Super,Parallel Orders,SP,strike,mid,10,11,3,4,7,24,58,49,8,0,87,0,1,64,18,10,6,,-17,1,47,0,5,50,super,super5,knockdown on final hit
+5,Baruch Spinoza,Ult,Infinite Substance,ULT,strike,mid,16,17,4,8,6,34,96,48,16,0,108,0,0,75,20,10,6,,-28,1,40,0,6,100,ultimate,substance,knockdown on final hit
+5,Baruch Spinoza,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+5,Baruch Spinoza,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+5,Baruch Spinoza,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+6,David Hume,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,28,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+6,David Hume,MP,Straight,MP,strike,mid,6,7,3,1,0,11,20,61,0,0,36,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+6,David Hume,HP,Hook,HP,strike,mid,10,11,4,1,0,17,31,93,0,0,40,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+6,David Hume,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,34,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+6,David Hume,MK,Side,MK,strike,mid,7,8,3,1,0,12,22,64,0,0,42,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+6,David Hume,HK,Roundhouse,HK,strike,mid,12,13,4,1,0,18,34,98,0,0,47,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+6,David Hume,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,28,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+6,David Hume,CMP,Low Straight,Down + MP,strike,mid,7,8,3,1,0,11,21,58,0,0,36,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+6,David Hume,CHP,Low Hook,Down + HP,strike,mid,11,12,4,1,0,17,32,90,4,0,29,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+6,David Hume,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,37,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+6,David Hume,CMK,Low Side,Down + MK,strike,low,8,9,3,1,0,12,23,61,0,0,45,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+6,David Hume,CHK,Low Roundhouse,Down + HK,strike,low,13,14,4,1,0,22,39,95,0,0,50,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+6,David Hume,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,28,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+6,David Hume,JMP,Jump Straight,Air + MP,strike,overhead,5,6,6,1,0,11,22,61,0,0,36,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+6,David Hume,JHP,Jump Hook,Air + HP,strike,overhead,8,9,7,1,0,17,32,93,0,0,40,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+6,David Hume,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,34,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+6,David Hume,JMK,Jump Side,Air + MK,strike,overhead,6,7,6,1,0,12,24,64,0,0,42,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+6,David Hume,JHK,Jump Roundhouse,Air + HK,strike,overhead,10,11,7,1,0,18,35,98,0,0,47,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+6,David Hume,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,25,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+6,David Hume,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+6,David Hume,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+6,David Hume,S1,Empirical Evidence,ART,counter,mid,2,3,13,1,0,23,38,127,0,0,52,0,17,48,17,10,6,,,3,0,0,4,0,read,evidence,
+6,David Hume,S2,Broken Causality,Forward + ART,strike,overhead,18,19,4,1,0,16,38,125,0,0,44,16,17,48,24,10,6,4,-10,3,0,0,4,0,feint,delay,
+6,David Hume,S3,Habit Loop,Back + ART,strike,mid,7,8,3,3,8,18,44,49,0,0,46,20,17,48,16,10,6,-5,-11,1,0,0,4,0,flurry,,
+6,David Hume,S4,Bundle Theory,Down + ART,shift,mid,4,5,12,1,0,9,25,0,14,0,0,-43,17,48,17,10,6,,,3,0,0,4,0,shift,bundle,
+6,David Hume,Super,Missing Shade,SP,strike,mid,8,9,3,3,6,24,47,63,8,0,61,20,1,64,18,10,6,,-17,1,54,0,5,50,super,super6,knockdown on final hit
+6,David Hume,Ult,The Problem of Induction,ULT,strike,mid,12,13,4,3,13,34,76,112,13,0,67,30,0,75,20,10,9,,-28,1,57,0,6,100,ultimate,induction,knockdown on final hit
+6,David Hume,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+6,David Hume,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+6,David Hume,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+7,Immanuel Kant,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,28,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+7,Immanuel Kant,MP,Straight,MP,strike,mid,7,8,3,1,0,11,21,61,0,0,36,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+7,Immanuel Kant,HP,Hook,HP,strike,mid,11,12,4,1,0,17,32,93,0,0,40,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+7,Immanuel Kant,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,34,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+7,Immanuel Kant,MK,Side,MK,strike,mid,8,9,3,1,0,12,23,64,0,0,42,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+7,Immanuel Kant,HK,Roundhouse,HK,strike,mid,13,14,4,1,0,18,35,98,0,0,47,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+7,Immanuel Kant,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,28,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+7,Immanuel Kant,CMP,Low Straight,Down + MP,strike,mid,8,9,3,1,0,11,22,58,0,0,36,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+7,Immanuel Kant,CHP,Low Hook,Down + HP,strike,mid,12,13,4,1,0,17,33,90,4,0,29,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+7,Immanuel Kant,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,37,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+7,Immanuel Kant,CMK,Low Side,Down + MK,strike,low,9,10,3,1,0,12,24,61,0,0,45,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+7,Immanuel Kant,CHK,Low Roundhouse,Down + HK,strike,low,14,15,4,1,0,22,40,95,0,0,50,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+7,Immanuel Kant,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,28,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+7,Immanuel Kant,JMP,Jump Straight,Air + MP,strike,overhead,6,7,6,1,0,11,23,61,0,0,36,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+7,Immanuel Kant,JHP,Jump Hook,Air + HP,strike,overhead,9,10,7,1,0,17,33,93,0,0,40,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+7,Immanuel Kant,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,34,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+7,Immanuel Kant,JMK,Jump Side,Air + MK,strike,overhead,7,8,6,1,0,12,25,64,0,0,42,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+7,Immanuel Kant,JHK,Jump Roundhouse,Air + HK,strike,overhead,11,12,7,1,0,18,36,98,0,0,47,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+7,Immanuel Kant,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,25,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+7,Immanuel Kant,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+7,Immanuel Kant,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+7,Immanuel Kant,S1,Categorical Imperative,ART,strike,mid,6,7,4,1,0,16,26,112,0,0,47,0,17,48,17,10,6,-3,-10,3,0,0,4,0,hp,punish,
+7,Immanuel Kant,S2,Universal Law,Forward + ART,ward,mid,3,4,25,1,0,12,40,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,guard,law,
+7,Immanuel Kant,S3,Noumenal Shift,Back + ART,shift,mid,3,4,12,1,0,9,24,0,16,0,0,57,17,48,17,10,6,,,3,0,0,4,0,shift,,
+7,Immanuel Kant,S4,Practical Reason,Down + ART,counter,mid,1,2,10,1,0,23,34,154,0,0,52,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+7,Immanuel Kant,Super,Kingdom of Ends,SP,strike,mid,7,8,3,2,10,24,44,92,7,0,58,22,1,64,18,10,10,,-17,1,59,0,5,50,super,super7,knockdown on final hit
+7,Immanuel Kant,Ult,Critique of Pure Reason,ULT,strike,mid,11,12,4,4,9,34,76,88,12,0,69,26,0,75,20,10,6,,-28,1,58,0,6,100,ultimate,categories,knockdown on final hit
+7,Immanuel Kant,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+7,Immanuel Kant,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+7,Immanuel Kant,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+8,Jean-Jacques Rousseau,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,27,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+8,Jean-Jacques Rousseau,MP,Straight,MP,strike,mid,6,7,3,1,0,11,20,61,0,0,35,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+8,Jean-Jacques Rousseau,HP,Hook,HP,strike,mid,10,11,4,1,0,17,31,93,0,0,39,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+8,Jean-Jacques Rousseau,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,33,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+8,Jean-Jacques Rousseau,MK,Side,MK,strike,mid,7,8,3,1,0,12,22,64,0,0,41,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+8,Jean-Jacques Rousseau,HK,Roundhouse,HK,strike,mid,12,13,4,1,0,18,34,98,0,0,46,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+8,Jean-Jacques Rousseau,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,27,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+8,Jean-Jacques Rousseau,CMP,Low Straight,Down + MP,strike,mid,7,8,3,1,0,11,21,58,0,0,35,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+8,Jean-Jacques Rousseau,CHP,Low Hook,Down + HP,strike,mid,11,12,4,1,0,17,32,90,4,0,28,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+8,Jean-Jacques Rousseau,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,36,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+8,Jean-Jacques Rousseau,CMK,Low Side,Down + MK,strike,low,8,9,3,1,0,12,23,61,0,0,44,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+8,Jean-Jacques Rousseau,CHK,Low Roundhouse,Down + HK,strike,low,13,14,4,1,0,22,39,95,0,0,49,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+8,Jean-Jacques Rousseau,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,27,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+8,Jean-Jacques Rousseau,JMP,Jump Straight,Air + MP,strike,overhead,5,6,6,1,0,11,22,61,0,0,35,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+8,Jean-Jacques Rousseau,JHP,Jump Hook,Air + HP,strike,overhead,8,9,7,1,0,17,32,93,0,0,39,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+8,Jean-Jacques Rousseau,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,33,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+8,Jean-Jacques Rousseau,JMK,Jump Side,Air + MK,strike,overhead,6,7,6,1,0,12,24,64,0,0,41,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+8,Jean-Jacques Rousseau,JHK,Jump Roundhouse,Air + HK,strike,overhead,10,11,7,1,0,18,35,98,0,0,46,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+8,Jean-Jacques Rousseau,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,24,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+8,Jean-Jacques Rousseau,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+8,Jean-Jacques Rousseau,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+8,Jean-Jacques Rousseau,S1,Noble Savage,ART,strike,mid,8,9,7,1,0,19,34,107,0,0,36,62,17,48,17,10,6,,-16,3,32,0,4,0,rush,,knockdown on final hit
+8,Jean-Jacques Rousseau,S2,Social Contract,Forward + ART,throw,grab,6,7,3,1,0,26,35,144,0,0,29,0,17,48,17,10,6,,,3,54,0,4,0,grab,,knockdown on final hit
+8,Jean-Jacques Rousseau,S3,General Will,Back + ART,strike,mid,10,11,4,1,0,16,30,85,0,0,59,0,0,53,17,10,6,-3,-10,7,0,0,4,0,cast,wave,
+8,Jean-Jacques Rousseau,S4,Return to Nature,Down + ART,shift,mid,4,5,12,1,0,9,25,0,12,0,0,-49,17,48,17,10,6,,,3,0,0,4,0,shift,,
+8,Jean-Jacques Rousseau,Super,Civil Freedom,SP,strike,mid,9,10,3,4,6,24,54,48,8,0,57,39,1,64,18,10,6,,-17,1,55,0,5,50,super,super8,knockdown on final hit
+8,Jean-Jacques Rousseau,Ult,Chains of Civilization,ULT,strike,mid,14,15,4,6,6,34,82,61,15,0,65,45,0,75,20,10,6,,-28,1,54,0,6,100,ultimate,chains,knockdown on final hit
+8,Jean-Jacques Rousseau,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+8,Jean-Jacques Rousseau,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+8,Jean-Jacques Rousseau,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+9,G. W. F. Hegel,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,27,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+9,G. W. F. Hegel,MP,Straight,MP,strike,mid,7,8,3,1,0,11,21,61,0,0,35,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+9,G. W. F. Hegel,HP,Hook,HP,strike,mid,11,12,4,1,0,17,32,93,0,0,39,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+9,G. W. F. Hegel,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,33,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+9,G. W. F. Hegel,MK,Side,MK,strike,mid,8,9,3,1,0,12,23,64,0,0,41,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+9,G. W. F. Hegel,HK,Roundhouse,HK,strike,mid,13,14,4,1,0,18,35,98,0,0,46,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+9,G. W. F. Hegel,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,27,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+9,G. W. F. Hegel,CMP,Low Straight,Down + MP,strike,mid,8,9,3,1,0,11,22,58,0,0,35,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+9,G. W. F. Hegel,CHP,Low Hook,Down + HP,strike,mid,12,13,4,1,0,17,33,90,4,0,28,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+9,G. W. F. Hegel,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,36,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+9,G. W. F. Hegel,CMK,Low Side,Down + MK,strike,low,9,10,3,1,0,12,24,61,0,0,44,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+9,G. W. F. Hegel,CHK,Low Roundhouse,Down + HK,strike,low,14,15,4,1,0,22,40,95,0,0,49,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+9,G. W. F. Hegel,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,27,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+9,G. W. F. Hegel,JMP,Jump Straight,Air + MP,strike,overhead,6,7,6,1,0,11,23,61,0,0,35,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+9,G. W. F. Hegel,JHP,Jump Hook,Air + HP,strike,overhead,9,10,7,1,0,17,33,93,0,0,39,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+9,G. W. F. Hegel,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,33,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+9,G. W. F. Hegel,JMK,Jump Side,Air + MK,strike,overhead,7,8,6,1,0,12,25,64,0,0,41,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+9,G. W. F. Hegel,JHK,Jump Roundhouse,Air + HK,strike,overhead,11,12,7,1,0,18,36,98,0,0,46,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+9,G. W. F. Hegel,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,24,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+9,G. W. F. Hegel,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+9,G. W. F. Hegel,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+9,G. W. F. Hegel,S1,Dialectical Strike,ART,strike,mid,8,9,3,3,7,18,43,48,0,0,43,13,17,48,16,10,6,-5,-11,1,0,0,4,0,flurry,dialectic,
+9,G. W. F. Hegel,S2,Negation,Forward + ART,counter,mid,2,3,12,1,0,23,37,138,0,0,52,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+9,G. W. F. Hegel,S3,Sublation,Back + ART,strike,mid,5,6,4,1,0,16,25,60,0,0,40,22,17,48,22,10,6,2,-10,3,0,0,4,0,shift,sublate,
+9,G. W. F. Hegel,S4,Master and Slave,Down + ART,throw,grab,7,8,3,1,0,26,36,146,0,0,28,0,17,48,17,10,6,,,3,54,0,4,0,wrestle,,knockdown on final hit
+9,G. W. F. Hegel,Super,Cunning of Reason,SP,strike,mid,8,9,3,3,8,24,51,64,8,0,60,30,1,64,18,10,6,,-17,1,54,0,5,50,super,super9,knockdown on final hit
+9,G. W. F. Hegel,Ult,Absolute Spirit,ULT,strike,mid,13,14,4,3,14,34,79,117,14,0,72,29,0,75,20,10,9,,-28,1,68,0,6,100,ultimate,absolute,knockdown on final hit
+9,G. W. F. Hegel,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+9,G. W. F. Hegel,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+9,G. W. F. Hegel,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+10,Karl Marx,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,30,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+10,Karl Marx,MP,Straight,MP,strike,mid,8,9,3,1,0,11,22,61,0,0,38,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+10,Karl Marx,HP,Hook,HP,strike,mid,12,13,4,1,0,17,33,93,0,0,42,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+10,Karl Marx,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,36,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+10,Karl Marx,MK,Side,MK,strike,mid,9,10,3,1,0,12,24,64,0,0,44,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+10,Karl Marx,HK,Roundhouse,HK,strike,mid,14,15,4,1,0,18,36,98,0,0,49,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+10,Karl Marx,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,30,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+10,Karl Marx,CMP,Low Straight,Down + MP,strike,mid,9,10,3,1,0,11,23,58,0,0,38,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+10,Karl Marx,CHP,Low Hook,Down + HP,strike,mid,13,14,4,1,0,17,34,90,4,0,31,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+10,Karl Marx,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,39,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+10,Karl Marx,CMK,Low Side,Down + MK,strike,low,10,11,3,1,0,12,25,61,0,0,47,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+10,Karl Marx,CHK,Low Roundhouse,Down + HK,strike,low,15,16,4,1,0,22,41,95,0,0,52,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+10,Karl Marx,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,30,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+10,Karl Marx,JMP,Jump Straight,Air + MP,strike,overhead,7,8,6,1,0,11,24,61,0,0,38,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+10,Karl Marx,JHP,Jump Hook,Air + HP,strike,overhead,10,11,7,1,0,17,34,93,0,0,42,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+10,Karl Marx,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,36,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+10,Karl Marx,JMK,Jump Side,Air + MK,strike,overhead,8,9,6,1,0,12,26,64,0,0,44,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+10,Karl Marx,JHK,Jump Roundhouse,Air + HK,strike,overhead,12,13,7,1,0,18,37,98,0,0,49,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+10,Karl Marx,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,27,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+10,Karl Marx,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+10,Karl Marx,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+10,Karl Marx,S1,Revolution Fist,ART,strike,mid,17,18,6,1,0,23,46,153,0,1,44,10,17,48,17,10,12,,-19,7,39,0,4,0,hp,,knockdown on final hit
+10,Karl Marx,S2,Class Struggle,Forward + ART,throw,grab,7,8,3,1,0,26,36,159,0,0,32,0,17,48,17,10,11,,,3,54,0,4,0,wrestle,,knockdown on final hit
+10,Karl Marx,S3,Seize the Means,Back + ART,strike,mid,10,11,4,1,0,16,30,76,0,0,49,0,17,48,17,10,6,-3,-10,3,0,0,4,0,cast,steal,
+10,Karl Marx,S4,Historical Materialism,Down + ART,strike,mid,16,17,7,1,0,24,47,101,0,0,36,47,17,48,17,10,6,,-21,3,32,0,4,0,rush,,knockdown on final hit
+10,Karl Marx,Super,Surplus Value,SP,strike,mid,9,10,3,2,12,24,48,95,8,0,52,27,1,64,18,10,10,,-17,1,66,0,5,50,super,super10,knockdown on final hit
+10,Karl Marx,Ult,Workers of the World,ULT,strike,mid,16,17,4,5,8,34,86,75,16,0,62,34,0,75,20,10,6,,-28,1,65,0,6,100,ultimate,crowd,knockdown on final hit
+10,Karl Marx,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+10,Karl Marx,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+10,Karl Marx,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+11,Friedrich Nietzsche,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,27,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+11,Friedrich Nietzsche,MP,Straight,MP,strike,mid,6,7,3,1,0,11,20,61,0,0,35,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+11,Friedrich Nietzsche,HP,Hook,HP,strike,mid,10,11,4,1,0,17,31,93,0,0,39,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+11,Friedrich Nietzsche,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,33,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+11,Friedrich Nietzsche,MK,Side,MK,strike,mid,7,8,3,1,0,12,22,64,0,0,41,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+11,Friedrich Nietzsche,HK,Roundhouse,HK,strike,mid,12,13,4,1,0,18,34,98,0,0,46,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+11,Friedrich Nietzsche,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,27,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+11,Friedrich Nietzsche,CMP,Low Straight,Down + MP,strike,mid,7,8,3,1,0,11,21,58,0,0,35,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+11,Friedrich Nietzsche,CHP,Low Hook,Down + HP,strike,mid,11,12,4,1,0,17,32,90,4,0,28,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+11,Friedrich Nietzsche,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,36,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+11,Friedrich Nietzsche,CMK,Low Side,Down + MK,strike,low,8,9,3,1,0,12,23,61,0,0,44,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+11,Friedrich Nietzsche,CHK,Low Roundhouse,Down + HK,strike,low,13,14,4,1,0,22,39,95,0,0,49,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+11,Friedrich Nietzsche,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,27,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+11,Friedrich Nietzsche,JMP,Jump Straight,Air + MP,strike,overhead,5,6,6,1,0,11,22,61,0,0,35,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+11,Friedrich Nietzsche,JHP,Jump Hook,Air + HP,strike,overhead,8,9,7,1,0,17,32,93,0,0,39,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+11,Friedrich Nietzsche,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,33,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+11,Friedrich Nietzsche,JMK,Jump Side,Air + MK,strike,overhead,6,7,6,1,0,12,24,64,0,0,41,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+11,Friedrich Nietzsche,JHK,Jump Roundhouse,Air + HK,strike,overhead,10,11,7,1,0,18,35,98,0,0,46,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+11,Friedrich Nietzsche,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,24,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+11,Friedrich Nietzsche,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+11,Friedrich Nietzsche,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+11,Friedrich Nietzsche,S1,Will to Power,ART,strike,mid,8,9,4,1,0,16,28,97,0,0,44,29,17,48,17,10,6,-3,-10,3,0,0,4,0,rush,charge,up to 26 extra ticks
+11,Friedrich Nietzsche,S2,God Is Dead,Forward + ART,strike,overhead,19,20,9,1,0,16,44,135,0,0,44,36,-30,48,17,10,6,,-15,3,32,0,4,0,dive,,knockdown on final hit
+11,Friedrich Nietzsche,S3,Eternal Recurrence,Back + ART,echo,mid,,,,,,,,,,,,,,,,,,,,3,0,0,4,0,flurry,repeat,uses last special once
+11,Friedrich Nietzsche,S4,Beyond Good and Evil,Down + ART,strike,low,7,8,7,1,0,19,33,86,0,0,36,54,1,20,17,10,6,,-16,3,32,0,4,0,slide,,knockdown on final hit
+11,Friedrich Nietzsche,Super,Amor Fati,SP,strike,mid,6,7,3,5,5,24,53,41,6,0,50,34,1,64,18,10,6,,-17,1,53,0,5,50,super,super11,knockdown on final hit
+11,Friedrich Nietzsche,Ult,Thus Spoke Zarathustra,ULT,strike,mid,11,12,4,9,5,34,89,43,12,0,65,45,0,75,20,10,6,,-28,1,60,0,6,100,ultimate,storm,knockdown on final hit
+11,Friedrich Nietzsche,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+11,Friedrich Nietzsche,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+11,Friedrich Nietzsche,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+12,Arthur Schopenhauer,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,28,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+12,Arthur Schopenhauer,MP,Straight,MP,strike,mid,7,8,3,1,0,11,21,61,0,0,36,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+12,Arthur Schopenhauer,HP,Hook,HP,strike,mid,11,12,4,1,0,17,32,93,0,0,40,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+12,Arthur Schopenhauer,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,34,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+12,Arthur Schopenhauer,MK,Side,MK,strike,mid,8,9,3,1,0,12,23,64,0,0,42,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+12,Arthur Schopenhauer,HK,Roundhouse,HK,strike,mid,13,14,4,1,0,18,35,98,0,0,47,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+12,Arthur Schopenhauer,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,28,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+12,Arthur Schopenhauer,CMP,Low Straight,Down + MP,strike,mid,8,9,3,1,0,11,22,58,0,0,36,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+12,Arthur Schopenhauer,CHP,Low Hook,Down + HP,strike,mid,12,13,4,1,0,17,33,90,4,0,29,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+12,Arthur Schopenhauer,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,37,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+12,Arthur Schopenhauer,CMK,Low Side,Down + MK,strike,low,9,10,3,1,0,12,24,61,0,0,45,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+12,Arthur Schopenhauer,CHK,Low Roundhouse,Down + HK,strike,low,14,15,4,1,0,22,40,95,0,0,50,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+12,Arthur Schopenhauer,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,28,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+12,Arthur Schopenhauer,JMP,Jump Straight,Air + MP,strike,overhead,6,7,6,1,0,11,23,61,0,0,36,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+12,Arthur Schopenhauer,JHP,Jump Hook,Air + HP,strike,overhead,9,10,7,1,0,17,33,93,0,0,40,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+12,Arthur Schopenhauer,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,34,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+12,Arthur Schopenhauer,JMK,Jump Side,Air + MK,strike,overhead,7,8,6,1,0,12,25,64,0,0,42,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+12,Arthur Schopenhauer,JHK,Jump Roundhouse,Air + HK,strike,overhead,11,12,7,1,0,18,36,98,0,0,47,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+12,Arthur Schopenhauer,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,25,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+12,Arthur Schopenhauer,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+12,Arthur Schopenhauer,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+12,Arthur Schopenhauer,S1,Blind Will,ART,shot,mid,15,16,1,1,0,21,37,100,0,0,14,0,17,48,17,10,6,,,5,0,39,4,0,cast,gloom,spawn timing only
+12,Arthur Schopenhauer,S2,World as Representation,Forward + ART,illusion,mid,6,7,5,1,0,10,21,0,10,0,0,0,17,48,17,10,6,,,3,0,0,4,0,feint,mirror,
+12,Arthur Schopenhauer,S3,Denial of Desire,Back + ART,ward,mid,4,5,18,1,0,9,31,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,guard,denial,
+12,Arthur Schopenhauer,S4,Pendulum of Suffering,Down + ART,strike,mid,11,12,3,2,14,18,46,71,0,0,55,12,17,48,16,10,6,-5,-11,1,0,0,4,0,hk,swing,
+12,Arthur Schopenhauer,Super,The Veil,SP,strike,mid,11,12,3,2,14,24,52,88,8,0,94,0,1,64,18,10,10,,-17,1,45,0,5,50,super,super12,knockdown on final hit
+12,Arthur Schopenhauer,Ult,The World as Will,ULT,strike,mid,17,18,4,2,16,34,71,168,16,0,113,0,0,75,20,10,9,,-28,1,70,0,6,100,ultimate,will,knockdown on final hit
+12,Arthur Schopenhauer,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+12,Arthur Schopenhauer,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+12,Arthur Schopenhauer,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+13,Søren Kierkegaard,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,27,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+13,Søren Kierkegaard,MP,Straight,MP,strike,mid,7,8,3,1,0,11,21,61,0,0,35,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+13,Søren Kierkegaard,HP,Hook,HP,strike,mid,11,12,4,1,0,17,32,93,0,0,39,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+13,Søren Kierkegaard,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,33,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+13,Søren Kierkegaard,MK,Side,MK,strike,mid,8,9,3,1,0,12,23,64,0,0,41,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+13,Søren Kierkegaard,HK,Roundhouse,HK,strike,mid,13,14,4,1,0,18,35,98,0,0,46,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+13,Søren Kierkegaard,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,27,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+13,Søren Kierkegaard,CMP,Low Straight,Down + MP,strike,mid,8,9,3,1,0,11,22,58,0,0,35,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+13,Søren Kierkegaard,CHP,Low Hook,Down + HP,strike,mid,12,13,4,1,0,17,33,90,4,0,28,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+13,Søren Kierkegaard,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,36,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+13,Søren Kierkegaard,CMK,Low Side,Down + MK,strike,low,9,10,3,1,0,12,24,61,0,0,44,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+13,Søren Kierkegaard,CHK,Low Roundhouse,Down + HK,strike,low,14,15,4,1,0,22,40,95,0,0,49,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+13,Søren Kierkegaard,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,27,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+13,Søren Kierkegaard,JMP,Jump Straight,Air + MP,strike,overhead,6,7,6,1,0,11,23,61,0,0,35,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+13,Søren Kierkegaard,JHP,Jump Hook,Air + HP,strike,overhead,9,10,7,1,0,17,33,93,0,0,39,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+13,Søren Kierkegaard,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,33,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+13,Søren Kierkegaard,JMK,Jump Side,Air + MK,strike,overhead,7,8,6,1,0,12,25,64,0,0,41,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+13,Søren Kierkegaard,JHK,Jump Roundhouse,Air + HK,strike,overhead,11,12,7,1,0,18,36,98,0,0,46,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+13,Søren Kierkegaard,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,24,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+13,Søren Kierkegaard,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+13,Søren Kierkegaard,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+13,Søren Kierkegaard,S1,Leap of Faith,ART,strike,overhead,22,23,10,1,0,27,59,152,0,0,44,55,-37,21,17,10,6,,-27,3,45,0,4,0,dive,,knockdown on final hit
+13,Søren Kierkegaard,S2,Either/Or,Forward + ART,strike,overhead,13,14,4,1,0,16,33,103,0,0,44,9,17,48,17,10,6,-3,-10,3,0,0,4,0,feint,branch,
+13,Søren Kierkegaard,S3,Fear and Trembling,Back + ART,illusion,mid,4,5,5,1,0,8,17,0,8,0,0,0,17,48,17,10,6,,,3,0,0,4,0,read,tremble,
+13,Søren Kierkegaard,S4,Existential Anxiety,Down + ART,strike,mid,8,9,7,1,0,15,30,113,0,0,36,38,17,48,17,15,6,-5,-7,3,0,0,4,0,rush,,
+13,Søren Kierkegaard,Super,The Instant,SP,strike,mid,9,10,5,1,0,24,38,175,8,0,62,33,1,64,18,10,10,,-19,1,64,0,5,50,super,super13,knockdown on final hit
+13,Søren Kierkegaard,Ult,The Knight of Faith,ULT,strike,overhead,22,23,4,2,12,34,72,173,16,0,67,53,-30,75,20,10,9,,-28,1,66,0,6,100,ultimate,faith,knockdown on final hit
+13,Søren Kierkegaard,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+13,Søren Kierkegaard,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+13,Søren Kierkegaard,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,knockdown on final hit
+14,Confucius,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,27,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+14,Confucius,MP,Straight,MP,strike,mid,7,8,3,1,0,11,21,61,0,0,35,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+14,Confucius,HP,Hook,HP,strike,mid,11,12,4,1,0,17,32,93,0,0,39,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+14,Confucius,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,33,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+14,Confucius,MK,Side,MK,strike,mid,8,9,3,1,0,12,23,64,0,0,41,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+14,Confucius,HK,Roundhouse,HK,strike,mid,13,14,4,1,0,18,35,98,0,0,46,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+14,Confucius,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,27,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+14,Confucius,CMP,Low Straight,Down + MP,strike,mid,8,9,3,1,0,11,22,58,0,0,35,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+14,Confucius,CHP,Low Hook,Down + HP,strike,mid,12,13,4,1,0,17,33,90,4,0,28,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+14,Confucius,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,36,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+14,Confucius,CMK,Low Side,Down + MK,strike,low,9,10,3,1,0,12,24,61,0,0,44,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+14,Confucius,CHK,Low Roundhouse,Down + HK,strike,low,14,15,4,1,0,22,40,95,0,0,49,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+14,Confucius,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,27,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+14,Confucius,JMP,Jump Straight,Air + MP,strike,overhead,6,7,6,1,0,11,23,61,0,0,35,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+14,Confucius,JHP,Jump Hook,Air + HP,strike,overhead,9,10,7,1,0,17,33,93,0,0,39,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+14,Confucius,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,33,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+14,Confucius,JMK,Jump Side,Air + MK,strike,overhead,7,8,6,1,0,12,25,64,0,0,41,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+14,Confucius,JHK,Jump Roundhouse,Air + HK,strike,overhead,11,12,7,1,0,18,36,98,0,0,46,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+14,Confucius,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,24,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+14,Confucius,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+14,Confucius,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+14,Confucius,S1,Harmony Wave,ART,shot,mid,14,15,1,1,0,23,38,79,0,0,14,0,17,48,17,10,6,,,5,0,42,4,0,cast,harmony,spawn timing only
+14,Confucius,S2,Five Relationships,Forward + ART,strike,mid,9,10,3,5,6,18,54,34,0,0,43,12,17,48,16,10,6,-5,-11,1,0,0,4,0,flurry,,
+14,Confucius,S3,Ritual Guard,Back + ART,ward,mid,2,3,14,1,0,9,25,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,guard,ritual,
+14,Confucius,S4,Rectification of Names,Down + ART,strike,mid,6,7,4,1,0,16,26,96,0,0,44,0,17,48,17,10,6,-3,-10,3,0,0,4,0,mp,punish,
+14,Confucius,Super,Five Virtues,SP,strike,mid,8,9,3,5,5,24,55,41,8,0,60,22,1,64,18,10,6,,-17,1,52,0,5,50,super,super14,knockdown on final hit
+14,Confucius,Ult,Mandate of Heaven,ULT,strike,mid,15,16,4,5,8,34,85,71,16,0,77,30,0,75,20,10,6,,-28,1,60,0,6,100,ultimate,mandate,knockdown on final hit
+14,Confucius,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+14,Confucius,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+14,Confucius,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+15,Laozi,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,27,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+15,Laozi,MP,Straight,MP,strike,mid,7,8,3,1,0,11,21,61,0,0,35,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+15,Laozi,HP,Hook,HP,strike,mid,11,12,4,1,0,17,32,93,0,0,39,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+15,Laozi,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,33,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+15,Laozi,MK,Side,MK,strike,mid,8,9,3,1,0,12,23,64,0,0,41,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+15,Laozi,HK,Roundhouse,HK,strike,mid,13,14,4,1,0,18,35,98,0,0,46,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+15,Laozi,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,27,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+15,Laozi,CMP,Low Straight,Down + MP,strike,mid,8,9,3,1,0,11,22,58,0,0,35,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+15,Laozi,CHP,Low Hook,Down + HP,strike,mid,12,13,4,1,0,17,33,90,4,0,28,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+15,Laozi,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,36,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+15,Laozi,CMK,Low Side,Down + MK,strike,low,9,10,3,1,0,12,24,61,0,0,44,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+15,Laozi,CHK,Low Roundhouse,Down + HK,strike,low,14,15,4,1,0,22,40,95,0,0,49,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+15,Laozi,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,27,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+15,Laozi,JMP,Jump Straight,Air + MP,strike,overhead,6,7,6,1,0,11,23,61,0,0,35,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+15,Laozi,JHP,Jump Hook,Air + HP,strike,overhead,9,10,7,1,0,17,33,93,0,0,39,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+15,Laozi,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,33,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+15,Laozi,JMK,Jump Side,Air + MK,strike,overhead,7,8,6,1,0,12,25,64,0,0,41,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+15,Laozi,JHK,Jump Roundhouse,Air + HK,strike,overhead,11,12,7,1,0,18,36,98,0,0,46,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+15,Laozi,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,24,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+15,Laozi,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+15,Laozi,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+15,Laozi,S1,Wu Wei,ART,counter,mid,1,2,13,1,0,23,37,120,0,0,52,0,17,48,17,10,6,,,3,0,0,4,0,read,force,
+15,Laozi,S2,Water Form,Forward + ART,shift,mid,4,5,14,1,0,7,25,0,15,0,0,73,17,48,17,10,6,,,3,0,0,4,0,shift,water,
+15,Laozi,S3,Yin-Yang Palm,Back + ART,strike,mid,8,9,3,2,9,18,38,70,0,0,51,12,17,48,16,10,6,-5,-11,1,0,0,4,0,cast,dual,
+15,Laozi,S4,Empty Vessel,Down + ART,shift,mid,1,2,9,1,0,8,18,0,12,0,0,-35,17,48,17,10,6,,,3,0,0,4,0,feint,,
+15,Laozi,Super,The Uncarved Block,SP,strike,mid,7,8,3,2,10,24,44,90,7,0,63,23,1,64,18,10,10,,-17,1,49,0,5,50,super,super15,knockdown on final hit
+15,Laozi,Ult,The Nameless Tao,ULT,strike,mid,13,14,4,8,6,34,93,47,14,0,79,27,0,75,20,10,6,,-28,1,50,0,6,100,ultimate,circle,knockdown on final hit
+15,Laozi,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+15,Laozi,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+15,Laozi,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+16,Jean-Paul Sartre,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,27,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+16,Jean-Paul Sartre,MP,Straight,MP,strike,mid,7,8,3,1,0,11,21,61,0,0,35,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+16,Jean-Paul Sartre,HP,Hook,HP,strike,mid,11,12,4,1,0,17,32,93,0,0,39,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+16,Jean-Paul Sartre,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,33,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+16,Jean-Paul Sartre,MK,Side,MK,strike,mid,8,9,3,1,0,12,23,64,0,0,41,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+16,Jean-Paul Sartre,HK,Roundhouse,HK,strike,mid,13,14,4,1,0,18,35,98,0,0,46,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+16,Jean-Paul Sartre,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,27,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+16,Jean-Paul Sartre,CMP,Low Straight,Down + MP,strike,mid,8,9,3,1,0,11,22,58,0,0,35,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+16,Jean-Paul Sartre,CHP,Low Hook,Down + HP,strike,mid,12,13,4,1,0,17,33,90,4,0,28,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+16,Jean-Paul Sartre,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,36,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+16,Jean-Paul Sartre,CMK,Low Side,Down + MK,strike,low,9,10,3,1,0,12,24,61,0,0,44,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+16,Jean-Paul Sartre,CHK,Low Roundhouse,Down + HK,strike,low,14,15,4,1,0,22,40,95,0,0,49,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+16,Jean-Paul Sartre,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,27,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+16,Jean-Paul Sartre,JMP,Jump Straight,Air + MP,strike,overhead,6,7,6,1,0,11,23,61,0,0,35,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+16,Jean-Paul Sartre,JHP,Jump Hook,Air + HP,strike,overhead,9,10,7,1,0,17,33,93,0,0,39,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+16,Jean-Paul Sartre,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,33,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+16,Jean-Paul Sartre,JMK,Jump Side,Air + MK,strike,overhead,7,8,6,1,0,12,25,64,0,0,41,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+16,Jean-Paul Sartre,JHK,Jump Roundhouse,Air + HK,strike,overhead,11,12,7,1,0,18,36,98,0,0,46,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+16,Jean-Paul Sartre,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,24,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+16,Jean-Paul Sartre,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+16,Jean-Paul Sartre,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+16,Jean-Paul Sartre,S1,Radical Freedom,ART,stance,mid,5,6,5,1,0,8,18,0,0,0,44,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+16,Jean-Paul Sartre,S2,Bad Faith,Forward + ART,illusion,mid,6,7,5,1,0,10,21,0,7,0,0,0,17,48,17,10,6,,,3,0,0,4,0,feint,badfaith,
+16,Jean-Paul Sartre,S3,Being and Nothingness,Back + ART,strike,mid,12,13,4,1,0,16,32,106,0,0,58,0,17,48,17,10,6,,-10,3,45,0,4,0,summon,void,knockdown on final hit
+16,Jean-Paul Sartre,S4,The Look,Down + ART,shot,mid,13,14,1,1,0,17,31,78,0,0,14,0,17,48,17,15,6,,,5,0,44,4,0,cast,look,spawn timing only
+16,Jean-Paul Sartre,Super,No Alibi,SP,strike,mid,8,9,3,3,7,24,49,64,8,0,59,27,1,64,18,10,6,,-17,1,54,0,5,50,super,super16,knockdown on final hit
+16,Jean-Paul Sartre,Ult,Condemned to Be Free,ULT,strike,mid,12,13,4,4,10,34,80,87,13,0,78,21,0,75,20,10,6,,-28,1,59,0,6,100,ultimate,freedom,knockdown on final hit
+16,Jean-Paul Sartre,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+16,Jean-Paul Sartre,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+16,Jean-Paul Sartre,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+17,Simone de Beauvoir,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,26,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+17,Simone de Beauvoir,MP,Straight,MP,strike,mid,6,7,3,1,0,11,20,61,0,0,34,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+17,Simone de Beauvoir,HP,Hook,HP,strike,mid,10,11,4,1,0,17,31,93,0,0,38,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+17,Simone de Beauvoir,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,32,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+17,Simone de Beauvoir,MK,Side,MK,strike,mid,7,8,3,1,0,12,22,64,0,0,40,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+17,Simone de Beauvoir,HK,Roundhouse,HK,strike,mid,12,13,4,1,0,18,34,98,0,0,45,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+17,Simone de Beauvoir,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,26,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+17,Simone de Beauvoir,CMP,Low Straight,Down + MP,strike,mid,7,8,3,1,0,11,21,58,0,0,34,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+17,Simone de Beauvoir,CHP,Low Hook,Down + HP,strike,mid,11,12,4,1,0,17,32,90,4,0,27,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+17,Simone de Beauvoir,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,35,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+17,Simone de Beauvoir,CMK,Low Side,Down + MK,strike,low,8,9,3,1,0,12,23,61,0,0,43,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+17,Simone de Beauvoir,CHK,Low Roundhouse,Down + HK,strike,low,13,14,4,1,0,22,39,95,0,0,48,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+17,Simone de Beauvoir,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,26,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+17,Simone de Beauvoir,JMP,Jump Straight,Air + MP,strike,overhead,5,6,6,1,0,11,22,61,0,0,34,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+17,Simone de Beauvoir,JHP,Jump Hook,Air + HP,strike,overhead,8,9,7,1,0,17,32,93,0,0,38,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+17,Simone de Beauvoir,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,32,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+17,Simone de Beauvoir,JMK,Jump Side,Air + MK,strike,overhead,6,7,6,1,0,12,24,64,0,0,40,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+17,Simone de Beauvoir,JHK,Jump Roundhouse,Air + HK,strike,overhead,10,11,7,1,0,18,35,98,0,0,45,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+17,Simone de Beauvoir,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,23,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+17,Simone de Beauvoir,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+17,Simone de Beauvoir,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+17,Simone de Beauvoir,S1,The Second Sex,ART,strike,mid,7,8,3,3,7,18,42,43,0,0,43,17,17,48,16,10,6,-5,-11,1,0,0,4,0,flurry,,
+17,Simone de Beauvoir,S2,Transcendence,Forward + ART,strike,mid,7,8,4,1,0,20,31,113,5,0,31,0,4,85,17,10,6,,-14,3,69,0,4,0,chp,,knockdown on final hit
+17,Simone de Beauvoir,S3,Breaking Immanence,Back + ART,strike,mid,8,9,7,1,0,23,38,87,8,0,36,35,17,48,17,10,6,,-20,3,32,0,4,0,rush,escape,knockdown on final hit
+17,Simone de Beauvoir,S4,Ethics of Ambiguity,Down + ART,strike,overhead,11,12,4,1,0,16,31,97,0,0,44,14,17,48,17,10,6,-3,-10,3,0,0,4,0,feint,branch,
+17,Simone de Beauvoir,Super,Open Future,SP,strike,mid,6,7,3,5,5,24,53,40,6,0,55,32,1,64,18,10,6,,-17,1,61,0,5,50,super,super17,knockdown on final hit
+17,Simone de Beauvoir,Ult,Becoming,ULT,strike,mid,11,12,4,8,6,34,91,47,12,0,63,46,0,75,20,10,6,,-28,1,69,0,6,100,ultimate,becoming,knockdown on final hit
+17,Simone de Beauvoir,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+17,Simone de Beauvoir,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+17,Simone de Beauvoir,Fork,Break Away,Branch + kick,strike,low,6,7,4,1,0,19,29,84,3,0,39,22,1,16,15,10,6,,-13,3,38,0,4,0,slide,other,knockdown on final hit
+18,Michel Foucault,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,27,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+18,Michel Foucault,MP,Straight,MP,strike,mid,7,8,3,1,0,11,21,61,0,0,35,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+18,Michel Foucault,HP,Hook,HP,strike,mid,11,12,4,1,0,17,32,93,0,0,39,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+18,Michel Foucault,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,33,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+18,Michel Foucault,MK,Side,MK,strike,mid,8,9,3,1,0,12,23,64,0,0,41,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+18,Michel Foucault,HK,Roundhouse,HK,strike,mid,13,14,4,1,0,18,35,98,0,0,46,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+18,Michel Foucault,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,27,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+18,Michel Foucault,CMP,Low Straight,Down + MP,strike,mid,8,9,3,1,0,11,22,58,0,0,35,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+18,Michel Foucault,CHP,Low Hook,Down + HP,strike,mid,12,13,4,1,0,17,33,90,4,0,28,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+18,Michel Foucault,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,36,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+18,Michel Foucault,CMK,Low Side,Down + MK,strike,low,9,10,3,1,0,12,24,61,0,0,44,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+18,Michel Foucault,CHK,Low Roundhouse,Down + HK,strike,low,14,15,4,1,0,22,40,95,0,0,49,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+18,Michel Foucault,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,27,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+18,Michel Foucault,JMP,Jump Straight,Air + MP,strike,overhead,6,7,6,1,0,11,23,61,0,0,35,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+18,Michel Foucault,JHP,Jump Hook,Air + HP,strike,overhead,9,10,7,1,0,17,33,93,0,0,39,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+18,Michel Foucault,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,33,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+18,Michel Foucault,JMK,Jump Side,Air + MK,strike,overhead,7,8,6,1,0,12,25,64,0,0,41,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+18,Michel Foucault,JHK,Jump Roundhouse,Air + HK,strike,overhead,11,12,7,1,0,18,36,98,0,0,46,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+18,Michel Foucault,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,24,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+18,Michel Foucault,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+18,Michel Foucault,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+18,Michel Foucault,S1,Panopticon,ART,trap,mid,13,14,1,1,0,24,38,78,0,0,12,0,17,48,17,10,6,,,3,34,0,4,0,cast,eye,knockdown on final hit
+18,Michel Foucault,S2,Discipline and Punish,Forward + ART,counter,mid,2,3,12,1,0,23,37,134,0,0,52,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+18,Michel Foucault,S3,Power/Knowledge,Back + ART,shot,mid,14,15,1,1,0,23,38,83,0,0,14,0,17,48,17,10,6,,,5,0,47,4,0,cast,watch,spawn timing only
+18,Michel Foucault,S4,Archaeology of Knowledge,Down + ART,trap,mid,20,21,1,1,0,24,45,84,0,0,12,0,17,48,17,10,6,,,3,34,0,4,0,summon,layer,knockdown on final hit
+18,Michel Foucault,Super,The Examination,SP,strike,mid,10,11,3,4,6,24,55,48,8,0,89,0,1,64,18,10,6,,-17,1,51,0,5,50,super,super18,knockdown on final hit
+18,Michel Foucault,Ult,The Disciplinary Society,ULT,strike,mid,15,16,4,6,7,34,88,61,16,0,117,0,0,75,20,10,6,,-28,1,57,0,6,100,ultimate,discipline,knockdown on final hit
+18,Michel Foucault,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+18,Michel Foucault,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+18,Michel Foucault,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+19,Slavoj Žižek,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,28,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+19,Slavoj Žižek,MP,Straight,MP,strike,mid,7,8,3,1,0,11,21,61,0,0,36,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+19,Slavoj Žižek,HP,Hook,HP,strike,mid,11,12,4,1,0,17,32,93,0,0,40,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+19,Slavoj Žižek,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,34,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+19,Slavoj Žižek,MK,Side,MK,strike,mid,8,9,3,1,0,12,23,64,0,0,42,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+19,Slavoj Žižek,HK,Roundhouse,HK,strike,mid,13,14,4,1,0,18,35,98,0,0,47,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+19,Slavoj Žižek,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,28,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+19,Slavoj Žižek,CMP,Low Straight,Down + MP,strike,mid,8,9,3,1,0,11,22,58,0,0,36,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+19,Slavoj Žižek,CHP,Low Hook,Down + HP,strike,mid,12,13,4,1,0,17,33,90,4,0,29,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+19,Slavoj Žižek,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,37,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+19,Slavoj Žižek,CMK,Low Side,Down + MK,strike,low,9,10,3,1,0,12,24,61,0,0,45,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+19,Slavoj Žižek,CHK,Low Roundhouse,Down + HK,strike,low,14,15,4,1,0,22,40,95,0,0,50,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+19,Slavoj Žižek,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,28,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+19,Slavoj Žižek,JMP,Jump Straight,Air + MP,strike,overhead,6,7,6,1,0,11,23,61,0,0,36,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+19,Slavoj Žižek,JHP,Jump Hook,Air + HP,strike,overhead,9,10,7,1,0,17,33,93,0,0,40,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+19,Slavoj Žižek,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,34,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+19,Slavoj Žižek,JMK,Jump Side,Air + MK,strike,overhead,7,8,6,1,0,12,25,64,0,0,42,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+19,Slavoj Žižek,JHK,Jump Roundhouse,Air + HK,strike,overhead,11,12,7,1,0,18,36,98,0,0,47,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+19,Slavoj Žižek,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,25,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+19,Slavoj Žižek,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+19,Slavoj Žižek,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+19,Slavoj Žižek,S1,Ideology Critique,ART,strike,mid,5,6,4,1,0,16,25,67,0,0,40,0,17,48,23,10,6,3,-10,3,0,0,4,0,lp,silence,
+19,Slavoj Žižek,S2,Parallax Punch,Forward + ART,strike,mid,17,18,4,1,0,16,37,110,0,0,44,40,17,48,17,10,6,-3,-10,3,0,0,4,0,feint,parallax,
+19,Slavoj Žižek,S3,Lacanian Real,Back + ART,shot,mid,14,15,1,1,0,23,38,80,0,0,14,0,17,48,17,10,6,,,5,0,45,4,0,cast,real,spawn timing only
+19,Slavoj Žižek,S4,And So On,Down + ART,strike,overhead,12,13,3,2,9,18,42,67,0,0,43,12,17,48,16,10,6,-5,-11,1,0,0,4,0,flurry,branch,
+19,Slavoj Žižek,Super,The Cut,SP,strike,mid,8,9,3,3,9,24,53,64,8,0,65,27,1,64,18,10,6,,-17,1,49,0,5,50,super,super19,knockdown on final hit
+19,Slavoj Žižek,Ult,The Pervert's Guide,ULT,strike,mid,14,15,4,5,9,34,88,71,15,0,83,30,0,75,20,10,6,,-28,1,43,0,6,100,ultimate,film,knockdown on final hit
+19,Slavoj Žižek,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+19,Slavoj Žižek,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+19,Slavoj Žižek,Fork,Jump Cut,Branch + kick,strike,low,11,12,4,1,0,14,29,104,0,0,50,0,1,17,17,10,6,,-8,3,31,0,4,0,cmk,other,knockdown on final hit
+20,Friedrich Engels,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,29,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+20,Friedrich Engels,MP,Straight,MP,strike,mid,7,8,3,1,0,11,21,61,0,0,37,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+20,Friedrich Engels,HP,Hook,HP,strike,mid,11,12,4,1,0,17,32,93,0,0,41,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+20,Friedrich Engels,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,35,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+20,Friedrich Engels,MK,Side,MK,strike,mid,8,9,3,1,0,12,23,64,0,0,43,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+20,Friedrich Engels,HK,Roundhouse,HK,strike,mid,13,14,4,1,0,18,35,98,0,0,48,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+20,Friedrich Engels,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,29,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+20,Friedrich Engels,CMP,Low Straight,Down + MP,strike,mid,8,9,3,1,0,11,22,58,0,0,37,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+20,Friedrich Engels,CHP,Low Hook,Down + HP,strike,mid,12,13,4,1,0,17,33,90,4,0,30,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+20,Friedrich Engels,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,38,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+20,Friedrich Engels,CMK,Low Side,Down + MK,strike,low,9,10,3,1,0,12,24,61,0,0,46,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+20,Friedrich Engels,CHK,Low Roundhouse,Down + HK,strike,low,14,15,4,1,0,22,40,95,0,0,51,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+20,Friedrich Engels,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,29,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+20,Friedrich Engels,JMP,Jump Straight,Air + MP,strike,overhead,6,7,6,1,0,11,23,61,0,0,37,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+20,Friedrich Engels,JHP,Jump Hook,Air + HP,strike,overhead,9,10,7,1,0,17,33,93,0,0,41,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+20,Friedrich Engels,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,35,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+20,Friedrich Engels,JMK,Jump Side,Air + MK,strike,overhead,7,8,6,1,0,12,25,64,0,0,43,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+20,Friedrich Engels,JHK,Jump Roundhouse,Air + HK,strike,overhead,11,12,7,1,0,18,36,98,0,0,48,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+20,Friedrich Engels,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,26,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+20,Friedrich Engels,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+20,Friedrich Engels,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+20,Friedrich Engels,S1,Mill Shift,ART,strike,mid,12,13,7,1,0,19,38,108,0,0,36,46,17,48,17,10,6,,-16,3,32,0,4,0,rush,,knockdown on final hit
+20,Friedrich Engels,S2,Joint Draft,Forward + ART,strike,mid,8,9,3,2,14,18,43,77,0,0,44,12,17,48,16,10,6,-5,-11,1,0,0,4,0,flurry,ally,
+20,Friedrich Engels,S3,Housing Question,Back + ART,trap,mid,16,17,1,1,0,24,41,75,0,0,12,0,17,48,17,10,6,,,3,34,0,4,0,cast,housing,knockdown on final hit
+20,Friedrich Engels,S4,Class Alliance,Down + ART,counter,mid,2,3,12,1,0,23,37,134,0,0,52,0,17,48,17,10,6,,,3,0,0,4,0,read,ally,
+20,Friedrich Engels,Super,Two Signatures,SP,strike,mid,8,9,3,2,11,24,46,93,8,0,53,28,1,64,18,10,10,,-17,1,58,0,5,50,super,super20,knockdown on final hit
+20,Friedrich Engels,Ult,United Front,ULT,strike,mid,13,14,4,4,11,34,84,88,14,0,70,32,0,75,20,10,6,,-28,1,65,0,6,100,ultimate,union,knockdown on final hit
+20,Friedrich Engels,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+20,Friedrich Engels,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+20,Friedrich Engels,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+21,Pythagoras,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,27,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+21,Pythagoras,MP,Straight,MP,strike,mid,7,8,3,1,0,11,21,61,0,0,35,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+21,Pythagoras,HP,Hook,HP,strike,mid,11,12,4,1,0,17,32,93,0,0,39,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+21,Pythagoras,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,33,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+21,Pythagoras,MK,Side,MK,strike,mid,8,9,3,1,0,12,23,64,0,0,41,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+21,Pythagoras,HK,Roundhouse,HK,strike,mid,13,14,4,1,0,18,35,98,0,0,46,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+21,Pythagoras,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,27,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+21,Pythagoras,CMP,Low Straight,Down + MP,strike,mid,8,9,3,1,0,11,22,58,0,0,35,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+21,Pythagoras,CHP,Low Hook,Down + HP,strike,mid,12,13,4,1,0,17,33,90,4,0,28,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+21,Pythagoras,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,36,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+21,Pythagoras,CMK,Low Side,Down + MK,strike,low,9,10,3,1,0,12,24,61,0,0,44,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+21,Pythagoras,CHK,Low Roundhouse,Down + HK,strike,low,14,15,4,1,0,22,40,95,0,0,49,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+21,Pythagoras,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,27,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+21,Pythagoras,JMP,Jump Straight,Air + MP,strike,overhead,6,7,6,1,0,11,23,61,0,0,35,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+21,Pythagoras,JHP,Jump Hook,Air + HP,strike,overhead,9,10,7,1,0,17,33,93,0,0,39,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+21,Pythagoras,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,33,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+21,Pythagoras,JMK,Jump Side,Air + MK,strike,overhead,7,8,6,1,0,12,25,64,0,0,41,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+21,Pythagoras,JHK,Jump Roundhouse,Air + HK,strike,overhead,11,12,7,1,0,18,36,98,0,0,46,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+21,Pythagoras,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,24,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+21,Pythagoras,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+21,Pythagoras,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+21,Pythagoras,S1,Tetractys,ART,shot,mid,14,15,1,1,0,23,38,84,0,0,14,0,17,48,17,10,6,,,5,0,50,4,0,cast,triangle,spawn timing only
+21,Pythagoras,S2,Octave,Forward + ART,strike,mid,8,9,3,2,8,18,37,72,0,0,43,12,17,48,16,10,6,-5,-11,1,0,0,4,0,flurry,,
+21,Pythagoras,S3,Transmigration,Back + ART,shift,mid,4,5,12,1,0,9,25,0,14,0,0,76,17,48,17,10,6,,,3,0,0,4,0,shift,number,
+21,Pythagoras,S4,Harmonic Ratio,Down + ART,ward,mid,4,5,20,1,0,9,33,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,guard,ratio,
+21,Pythagoras,Super,Perfect Fifth,SP,strike,mid,9,10,3,5,6,24,60,40,8,0,81,0,1,64,18,10,6,,-17,1,54,0,5,50,super,super21,knockdown on final hit
+21,Pythagoras,Ult,Music of the Spheres,ULT,strike,mid,16,17,4,8,6,34,96,47,16,0,114,0,0,75,20,10,6,,-28,1,49,0,6,100,ultimate,spheres,knockdown on final hit
+21,Pythagoras,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+21,Pythagoras,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+21,Pythagoras,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+22,Heraclitus,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,27,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+22,Heraclitus,MP,Straight,MP,strike,mid,6,7,3,1,0,11,20,61,0,0,35,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+22,Heraclitus,HP,Hook,HP,strike,mid,10,11,4,1,0,17,31,93,0,0,39,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+22,Heraclitus,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,33,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+22,Heraclitus,MK,Side,MK,strike,mid,7,8,3,1,0,12,22,64,0,0,41,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+22,Heraclitus,HK,Roundhouse,HK,strike,mid,12,13,4,1,0,18,34,98,0,0,46,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+22,Heraclitus,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,27,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+22,Heraclitus,CMP,Low Straight,Down + MP,strike,mid,7,8,3,1,0,11,21,58,0,0,35,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+22,Heraclitus,CHP,Low Hook,Down + HP,strike,mid,11,12,4,1,0,17,32,90,4,0,28,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+22,Heraclitus,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,36,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+22,Heraclitus,CMK,Low Side,Down + MK,strike,low,8,9,3,1,0,12,23,61,0,0,44,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+22,Heraclitus,CHK,Low Roundhouse,Down + HK,strike,low,13,14,4,1,0,22,39,95,0,0,49,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+22,Heraclitus,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,27,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+22,Heraclitus,JMP,Jump Straight,Air + MP,strike,overhead,5,6,6,1,0,11,22,61,0,0,35,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+22,Heraclitus,JHP,Jump Hook,Air + HP,strike,overhead,8,9,7,1,0,17,32,93,0,0,39,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+22,Heraclitus,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,33,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+22,Heraclitus,JMK,Jump Side,Air + MK,strike,overhead,6,7,6,1,0,12,24,64,0,0,41,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+22,Heraclitus,JHK,Jump Roundhouse,Air + HK,strike,overhead,10,11,7,1,0,18,35,98,0,0,46,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+22,Heraclitus,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,24,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+22,Heraclitus,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+22,Heraclitus,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+22,Heraclitus,S1,Kindled Fire,ART,shot,mid,12,13,1,1,0,23,36,79,0,0,14,0,17,48,17,10,6,,,5,0,54,4,0,cast,flame,spawn timing only
+22,Heraclitus,S2,River Step,Forward + ART,strike,mid,8,9,7,1,0,19,34,100,0,0,36,55,17,48,17,10,6,,-16,3,32,0,4,0,rush,river,knockdown on final hit
+22,Heraclitus,S3,Bow and Lyre,Back + ART,counter,mid,2,3,12,1,0,23,37,129,0,0,52,0,17,48,17,10,6,,,3,0,0,4,0,read,bow,
+22,Heraclitus,S4,Exchange,Down + ART,strike,mid,8,9,3,2,10,18,39,67,0,0,43,12,17,48,16,10,6,-5,-11,1,0,0,4,0,flurry,exchange,
+22,Heraclitus,Super,Opposing Currents,SP,strike,mid,7,8,3,4,5,24,49,49,7,0,57,32,1,64,18,10,6,,-17,1,49,0,5,50,super,super22,knockdown on final hit
+22,Heraclitus,Ult,Everliving Fire,ULT,strike,mid,13,14,4,6,6,34,81,61,14,0,72,38,0,75,20,10,6,,-28,1,56,0,6,100,ultimate,fire,knockdown on final hit
+22,Heraclitus,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+22,Heraclitus,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+22,Heraclitus,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+23,Parmenides,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,30,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+23,Parmenides,MP,Straight,MP,strike,mid,8,9,3,1,0,11,22,61,0,0,38,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+23,Parmenides,HP,Hook,HP,strike,mid,12,13,4,1,0,17,33,93,0,0,42,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+23,Parmenides,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,36,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+23,Parmenides,MK,Side,MK,strike,mid,9,10,3,1,0,12,24,64,0,0,44,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+23,Parmenides,HK,Roundhouse,HK,strike,mid,14,15,4,1,0,18,36,98,0,0,49,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+23,Parmenides,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,30,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+23,Parmenides,CMP,Low Straight,Down + MP,strike,mid,9,10,3,1,0,11,23,58,0,0,38,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+23,Parmenides,CHP,Low Hook,Down + HP,strike,mid,13,14,4,1,0,17,34,90,4,0,31,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+23,Parmenides,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,39,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+23,Parmenides,CMK,Low Side,Down + MK,strike,low,10,11,3,1,0,12,25,61,0,0,47,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+23,Parmenides,CHK,Low Roundhouse,Down + HK,strike,low,15,16,4,1,0,22,41,95,0,0,52,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+23,Parmenides,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,30,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+23,Parmenides,JMP,Jump Straight,Air + MP,strike,overhead,7,8,6,1,0,11,24,61,0,0,38,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+23,Parmenides,JHP,Jump Hook,Air + HP,strike,overhead,10,11,7,1,0,17,34,93,0,0,42,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+23,Parmenides,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,36,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+23,Parmenides,JMK,Jump Side,Air + MK,strike,overhead,8,9,6,1,0,12,26,64,0,0,44,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+23,Parmenides,JHK,Jump Roundhouse,Air + HK,strike,overhead,12,13,7,1,0,18,37,98,0,0,49,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+23,Parmenides,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,27,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+23,Parmenides,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+23,Parmenides,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+23,Parmenides,S1,Way of Truth,ART,strike,mid,14,15,4,1,0,16,34,127,0,1,51,11,17,48,17,10,6,,-10,6,43,0,4,0,hp,,knockdown on final hit
+23,Parmenides,S2,No Passage,Forward + ART,ward,mid,3,4,22,1,0,9,34,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,guard,law,
+23,Parmenides,S3,Mortal Opinion,Back + ART,illusion,mid,5,6,5,1,0,10,20,0,8,0,0,0,17,48,17,10,6,,,3,0,0,4,0,feint,opinion,
+23,Parmenides,S4,Unshaken,Down + ART,counter,mid,2,3,14,1,0,23,39,146,0,0,52,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+23,Parmenides,Super,Being Is,SP,strike,mid,11,12,5,1,0,24,40,179,8,0,56,24,1,64,18,10,10,,-19,1,69,0,5,50,super,super23,knockdown on final hit
+23,Parmenides,Ult,Unbroken Being,ULT,strike,mid,17,18,6,1,0,34,57,330,16,0,64,30,0,75,20,10,14,,-30,1,70,0,6,100,ultimate,unity,knockdown on final hit
+23,Parmenides,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+23,Parmenides,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+23,Parmenides,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+24,Niccolò Machiavelli,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,27,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+24,Niccolò Machiavelli,MP,Straight,MP,strike,mid,7,8,3,1,0,11,21,61,0,0,35,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+24,Niccolò Machiavelli,HP,Hook,HP,strike,mid,11,12,4,1,0,17,32,93,0,0,39,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+24,Niccolò Machiavelli,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,33,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+24,Niccolò Machiavelli,MK,Side,MK,strike,mid,8,9,3,1,0,12,23,64,0,0,41,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+24,Niccolò Machiavelli,HK,Roundhouse,HK,strike,mid,13,14,4,1,0,18,35,98,0,0,46,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+24,Niccolò Machiavelli,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,27,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+24,Niccolò Machiavelli,CMP,Low Straight,Down + MP,strike,mid,8,9,3,1,0,11,22,58,0,0,35,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+24,Niccolò Machiavelli,CHP,Low Hook,Down + HP,strike,mid,12,13,4,1,0,17,33,90,4,0,28,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+24,Niccolò Machiavelli,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,36,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+24,Niccolò Machiavelli,CMK,Low Side,Down + MK,strike,low,9,10,3,1,0,12,24,61,0,0,44,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+24,Niccolò Machiavelli,CHK,Low Roundhouse,Down + HK,strike,low,14,15,4,1,0,22,40,95,0,0,49,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+24,Niccolò Machiavelli,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,27,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+24,Niccolò Machiavelli,JMP,Jump Straight,Air + MP,strike,overhead,6,7,6,1,0,11,23,61,0,0,35,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+24,Niccolò Machiavelli,JHP,Jump Hook,Air + HP,strike,overhead,9,10,7,1,0,17,33,93,0,0,39,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+24,Niccolò Machiavelli,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,33,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+24,Niccolò Machiavelli,JMK,Jump Side,Air + MK,strike,overhead,7,8,6,1,0,12,25,64,0,0,41,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+24,Niccolò Machiavelli,JHK,Jump Roundhouse,Air + HK,strike,overhead,11,12,7,1,0,18,36,98,0,0,46,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+24,Niccolò Machiavelli,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,24,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+24,Niccolò Machiavelli,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+24,Niccolò Machiavelli,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+24,Niccolò Machiavelli,S1,Fox Snare,ART,trap,mid,13,14,1,1,0,24,38,79,0,0,12,0,17,48,17,10,6,,,3,34,0,4,0,cast,snare,knockdown on final hit
+24,Niccolò Machiavelli,S2,Lion Strike,Forward + ART,strike,mid,9,10,7,1,0,19,35,106,0,0,36,54,17,48,17,10,6,,-16,3,32,0,4,0,rush,,knockdown on final hit
+24,Niccolò Machiavelli,S3,Borrowed Arms,Back + ART,illusion,mid,6,7,5,1,0,10,21,78,6,0,0,0,17,48,15,10,6,,,4,0,0,4,0,cast,arms,
+24,Niccolò Machiavelli,S4,Fortuna,Down + ART,shift,mid,2,3,11,1,0,9,22,0,13,0,0,-47,17,48,17,10,6,,,3,0,0,4,0,shift,,
+24,Niccolò Machiavelli,Super,Force and Fortune,SP,strike,mid,8,9,3,2,11,24,46,90,8,0,77,14,1,64,18,10,10,,-17,1,52,0,5,50,super,super24,knockdown on final hit
+24,Niccolò Machiavelli,Ult,New Orders,ULT,strike,mid,13,14,4,4,9,34,78,86,14,0,104,0,0,75,20,10,6,,-28,1,52,0,6,100,ultimate,orders,knockdown on final hit
+24,Niccolò Machiavelli,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+24,Niccolò Machiavelli,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+24,Niccolò Machiavelli,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved
+25,The Void,LP,Jab,LP,strike,high,4,5,3,1,0,7,14,37,0,0,28,0,36,57,13,8,4,3,-2,2,0,0,1,0,lp,,
+25,The Void,MP,Straight,MP,strike,mid,7,8,3,1,0,11,21,61,0,0,36,0,13,57,18,11,6,4,-3,3,0,0,2,0,mp,,
+25,The Void,HP,Hook,HP,strike,mid,11,12,4,1,0,17,32,93,0,0,40,6,13,57,22,13,9,1,-8,5,0,0,3,0,hp,,
+25,The Void,LK,Snap,LK,strike,mid,5,6,3,1,0,8,16,40,0,0,34,0,13,38,13,8,4,2,-3,2,0,0,1,0,lk,,
+25,The Void,MK,Side,MK,strike,mid,8,9,3,1,0,12,23,64,0,0,42,0,13,38,18,11,6,3,-4,3,0,0,2,0,mk,,
+25,The Void,HK,Roundhouse,HK,strike,mid,13,14,4,1,0,18,35,98,0,0,47,0,13,57,22,13,9,0,-9,5,0,0,3,0,hk,,
+25,The Void,CLP,Low Jab,Down + LP,strike,high,5,6,3,1,0,7,15,34,0,0,28,0,2,34,13,8,4,3,-2,2,0,0,1,0,clp,,
+25,The Void,CMP,Low Straight,Down + MP,strike,mid,8,9,3,1,0,11,22,58,0,0,36,0,2,34,18,11,6,4,-3,3,0,0,2,0,cmp,,
+25,The Void,CHP,Low Hook,Down + HP,strike,mid,12,13,4,1,0,17,33,90,4,0,29,6,2,81,22,13,9,,-8,5,67,0,3,0,chp,,knockdown on final hit
+25,The Void,CLK,Low Snap,Down + LK,strike,low,6,7,3,1,0,8,17,37,0,0,37,0,2,17,13,8,4,2,-3,2,0,0,1,0,clk,,
+25,The Void,CMK,Low Side,Down + MK,strike,low,9,10,3,1,0,12,24,61,0,0,45,0,2,17,18,11,6,3,-4,3,0,0,2,0,cmk,,
+25,The Void,CHK,Low Roundhouse,Down + HK,strike,low,14,15,4,1,0,22,40,95,0,0,50,0,2,17,22,13,9,,-13,5,32,0,3,0,chk,,knockdown on final hit
+25,The Void,JLP,Jump Jab,Air + LP,strike,overhead,4,5,6,1,0,7,17,37,0,0,28,0,-5,31,13,8,4,0,-5,2,0,0,1,0,jlp,,landing dependent
+25,The Void,JMP,Jump Straight,Air + MP,strike,overhead,6,7,6,1,0,11,23,61,0,0,36,0,-5,31,18,11,6,1,-6,3,0,0,2,0,jmp,,landing dependent
+25,The Void,JHP,Jump Hook,Air + HP,strike,overhead,9,10,7,1,0,17,33,93,0,0,40,0,-5,31,22,13,9,-2,-11,5,0,0,3,0,jhp,,landing dependent
+25,The Void,JLK,Jump Snap,Air + LK,strike,overhead,5,6,6,1,0,8,19,40,0,0,34,0,-5,31,13,8,4,-1,-6,2,0,0,1,0,jlk,,landing dependent
+25,The Void,JMK,Jump Side,Air + MK,strike,overhead,7,8,6,1,0,12,25,64,0,0,42,0,-5,31,18,11,6,0,-7,3,0,0,2,0,jmk,,landing dependent
+25,The Void,JHK,Jump Roundhouse,Air + HK,strike,overhead,11,12,7,1,0,18,36,98,0,0,47,0,-5,31,22,13,9,-3,-12,5,0,0,3,0,jhk,,landing dependent
+25,The Void,Throw,Throw,Grab,throw,grab,5,6,3,1,0,22,30,109,0,0,25,0,17,48,17,10,6,,,3,40,0,4,0,grab,,knockdown on final hit
+25,The Void,Read,Contradiction,Counter,counter,mid,2,3,8,1,0,24,34,104,0,0,42,0,17,48,17,10,6,,,3,0,0,4,0,read,,
+25,The Void,Taunt,Taunt,Taunt,taunt,mid,9,10,22,1,0,12,43,0,0,0,0,0,17,48,17,10,6,,,3,0,0,4,0,taunt,,
+25,The Void,S1,Negative Space,ART,shot,mid,14,15,1,1,0,23,38,89,0,0,14,0,17,48,17,10,6,,,5,0,42,4,0,cast,void,spawn timing only
+25,The Void,S2,Event Horizon,Forward + ART,throw,grab,7,8,3,1,0,26,36,146,0,0,31,0,17,48,17,10,6,,,3,54,0,4,0,grab,,knockdown on final hit
+25,The Void,S3,Nothing Remains,Back + ART,shift,mid,4,5,12,1,0,9,25,0,14,0,0,83,17,48,17,10,6,,,3,0,0,4,0,shift,warp,
+25,The Void,S4,Eclipse,Down + ART,trap,mid,16,17,1,1,0,24,41,80,0,0,12,0,17,48,17,10,6,,,3,34,0,4,0,cast,shadow,knockdown on final hit
+25,The Void,Super,Vanishing Point,SP,strike,mid,9,10,3,4,6,24,54,49,8,0,84,0,1,64,18,10,6,,-17,1,59,0,5,50,super,super25,knockdown on final hit
+25,The Void,Ult,Zero Meaning,ULT,strike,mid,16,17,4,7,7,34,96,53,16,0,110,0,0,75,20,10,6,,-28,1,66,0,6,100,ultimate,nothing,knockdown on final hit
+25,The Void,Riposte,Rebuttal,Counter trigger,strike,mid,2,3,5,1,0,14,21,118,10,0,66,0,0,72,25,10,10,6,-9,6,0,0,4,0,riposte,,damage from counter
+25,The Void,Toss,Release,Grab follow-up,strike,mid,4,5,2,1,0,16,22,110,15,0,42,0,17,48,17,10,6,,,3,53,0,4,0,throw,,damage from grab
+25,The Void,Fork,Other Path,Branch + kick,strike,low,7,8,5,1,0,17,29,96,0,0,48,0,1,17,17,10,6,,-12,3,32,0,4,0,cmk,other,reserved

@@ -1,0 +1,132 @@
+{
+  "title": "Announcer Pack - Dragon",
+  "credit": "VoiceBosch (SoundBiter / SoundBiterSFX)",
+  "source": "https://freesound.org/people/SoundBiterSFX/sounds/730453/",
+  "license": "Creative Commons Attribution 4.0 International",
+  "terms": "https://creativecommons.org/licenses/by/4.0/",
+  "master": "https://cdn.freesound.org/previews/730/730453_15857333-hq.mp3",
+  "sha256": "1fc6a5efd18b1a67537d5ec522bfb213b2783756095bd2bd4eeab464652a2b76",
+  "modifications": "Selected excerpts, trimmed and downmixed to mono, filtered, resampled to 22050 Hz, leveled and faded. Original English voice, no speech synthesis.",
+  "clips": [
+    {
+      "id": "choose",
+      "track": 1,
+      "line": "Select your champion",
+      "start": 0.46,
+      "end": 2.43,
+      "path": "audio/dragon/choose.wav"
+    },
+    {
+      "id": "debate",
+      "track": 2,
+      "line": "Fight",
+      "start": 4.48,
+      "end": 5.4,
+      "path": "audio/dragon/debate.wav"
+    },
+    {
+      "id": "fury",
+      "track": 3,
+      "line": "Embrace the fury",
+      "start": 7.24,
+      "end": 9.27,
+      "path": "audio/dragon/fury.wav"
+    },
+    {
+      "id": "round1",
+      "track": 9,
+      "line": "First round",
+      "start": 28.3,
+      "end": 29.56,
+      "path": "audio/dragon/round1.wav"
+    },
+    {
+      "id": "round2",
+      "track": 10,
+      "line": "Second round",
+      "start": 31.79,
+      "end": 33.07,
+      "path": "audio/dragon/round2.wav"
+    },
+    {
+      "id": "round3",
+      "track": 11,
+      "line": "Third round",
+      "start": 35.39,
+      "end": 36.67,
+      "path": "audio/dragon/round3.wav"
+    },
+    {
+      "id": "death",
+      "track": 12,
+      "line": "Death round",
+      "start": 38.81,
+      "end": 40.08,
+      "path": "audio/dragon/death.wav"
+    },
+    {
+      "id": "boss",
+      "track": 13,
+      "line": "Deathmatch",
+      "start": 42,
+      "end": 43.28,
+      "path": "audio/dragon/boss.wav"
+    },
+    {
+      "id": "victory",
+      "track": 14,
+      "line": "Victor",
+      "start": 45.36,
+      "end": 46.5,
+      "path": "audio/dragon/victory.wav"
+    },
+    {
+      "id": "final",
+      "track": 15,
+      "line": "Sudden death",
+      "start": 48.48,
+      "end": 49.75,
+      "path": "audio/dragon/final.wav"
+    },
+    {
+      "id": "knockout",
+      "track": 16,
+      "line": "Knockout",
+      "start": 51.74,
+      "end": 52.94,
+      "path": "audio/dragon/knockout.wav"
+    },
+    {
+      "id": "ko",
+      "track": 17,
+      "line": "K.O.",
+      "start": 54.87,
+      "end": 56.17,
+      "path": "audio/dragon/ko.wav"
+    },
+    {
+      "id": "finish",
+      "track": 23,
+      "line": "Finality",
+      "start": 75.32,
+      "end": 76.86,
+      "path": "audio/dragon/finish.wav"
+    },
+    {
+      "id": "vicious",
+      "track": 27,
+      "line": "Vicious",
+      "start": 89.32,
+      "end": 90.45,
+      "path": "audio/dragon/vicious.wav"
+    },
+    {
+      "id": "over",
+      "track": 28,
+      "line": "Game over",
+      "start": 92.27,
+      "end": 94.19,
+      "path": "audio/dragon/over.wav"
+    }
+  ]
+}

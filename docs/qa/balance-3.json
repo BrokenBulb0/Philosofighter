@@ -1,0 +1,247 @@
+{
+  "level": 3,
+  "seeds": 12,
+  "matches": 8112,
+  "frames": 8014168,
+  "draw": 16,
+  "timeouts": 0,
+  "longest": 11,
+  "averageSeconds": 16.466,
+  "errors": 0,
+  "bySchool": [
+    {
+      "name": "Socrates",
+      "win": 332,
+      "loss": 291,
+      "tie": 1,
+      "winRate": 53.2,
+      "avgDamage": 818,
+      "chain": 9
+    },
+    {
+      "name": "Plato",
+      "win": 298,
+      "loss": 326,
+      "tie": 0,
+      "winRate": 47.8,
+      "avgDamage": 807,
+      "chain": 7
+    },
+    {
+      "name": "Aristotle",
+      "win": 333,
+      "loss": 289,
+      "tie": 2,
+      "winRate": 53.4,
+      "avgDamage": 831,
+      "chain": 7
+    },
+    {
+      "name": "Diogenes of Sinope",
+      "win": 286,
+      "loss": 335,
+      "tie": 3,
+      "winRate": 45.8,
+      "avgDamage": 794,
+      "chain": 6
+    },
+    {
+      "name": "René Descartes",
+      "win": 316,
+      "loss": 307,
+      "tie": 1,
+      "winRate": 50.6,
+      "avgDamage": 845,
+      "chain": 8
+    },
+    {
+      "name": "Baruch Spinoza",
+      "win": 311,
+      "loss": 311,
+      "tie": 2,
+      "winRate": 49.8,
+      "avgDamage": 815,
+      "chain": 11
+    },
+    {
+      "name": "David Hume",
+      "win": 317,
+      "loss": 304,
+      "tie": 3,
+      "winRate": 50.8,
+      "avgDamage": 840,
+      "chain": 7
+    },
+    {
+      "name": "Immanuel Kant",
+      "win": 294,
+      "loss": 327,
+      "tie": 3,
+      "winRate": 47.1,
+      "avgDamage": 804,
+      "chain": 6
+    },
+    {
+      "name": "Jean-Jacques Rousseau",
+      "win": 337,
+      "loss": 285,
+      "tie": 2,
+      "winRate": 54,
+      "avgDamage": 849,
+      "chain": 8
+    },
+    {
+      "name": "G. W. F. Hegel",
+      "win": 303,
+      "loss": 319,
+      "tie": 2,
+      "winRate": 48.6,
+      "avgDamage": 811,
+      "chain": 7
+    },
+    {
+      "name": "Karl Marx",
+      "win": 313,
+      "loss": 309,
+      "tie": 2,
+      "winRate": 50.2,
+      "avgDamage": 811,
+      "chain": 7
+    },
+    {
+      "name": "Friedrich Nietzsche",
+      "win": 319,
+      "loss": 304,
+      "tie": 1,
+      "winRate": 51.1,
+      "avgDamage": 836,
+      "chain": 11
+    },
+    {
+      "name": "Arthur Schopenhauer",
+      "win": 307,
+      "loss": 317,
+      "tie": 0,
+      "winRate": 49.2,
+      "avgDamage": 816,
+      "chain": 6
+    },
+    {
+      "name": "Søren Kierkegaard",
+      "win": 305,
+      "loss": 319,
+      "tie": 0,
+      "winRate": 48.9,
+      "avgDamage": 809,
+      "chain": 4
+    },
+    {
+      "name": "Confucius",
+      "win": 324,
+      "loss": 300,
+      "tie": 0,
+      "winRate": 51.9,
+      "avgDamage": 837,
+      "chain": 9
+    },
+    {
+      "name": "Laozi",
+      "win": 303,
+      "loss": 320,
+      "tie": 1,
+      "winRate": 48.6,
+      "avgDamage": 813,
+      "chain": 10
+    },
+    {
+      "name": "Jean-Paul Sartre",
+      "win": 308,
+      "loss": 315,
+      "tie": 1,
+      "winRate": 49.4,
+      "avgDamage": 808,
+      "chain": 7
+    },
+    {
+      "name": "Simone de Beauvoir",
+      "win": 351,
+      "loss": 272,
+      "tie": 1,
+      "winRate": 56.3,
+      "avgDamage": 857,
+      "chain": 11
+    },
+    {
+      "name": "Michel Foucault",
+      "win": 274,
+      "loss": 349,
+      "tie": 1,
+      "winRate": 43.9,
+      "avgDamage": 784,
+      "chain": 9
+    },
+    {
+      "name": "Slavoj Žižek",
+      "win": 305,
+      "loss": 318,
+      "tie": 1,
+      "winRate": 48.9,
+      "avgDamage": 822,
+      "chain": 7
+    },
+    {
+      "name": "Friedrich Engels",
+      "win": 293,
+      "loss": 329,
+      "tie": 2,
+      "winRate": 47,
+      "avgDamage": 814,
+      "chain": 7
+    },
+    {
+      "name": "Pythagoras",
+      "win": 274,
+      "loss": 349,
+      "tie": 1,
+      "winRate": 43.9,
+      "avgDamage": 802,
+      "chain": 10
+    },
+    {
+      "name": "Heraclitus",
+      "win": 339,
+      "loss": 285,
+      "tie": 0,
+      "winRate": 54.3,
+      "avgDamage": 857,
+      "chain": 9
+    },
+    {
+      "name": "Parmenides",
+      "win": 327,
+      "loss": 296,
+      "tie": 1,
+      "winRate": 52.4,
+      "avgDamage": 848,
+      "chain": 5
+    },
+    {
+      "name": "Niccolò Machiavelli",
+      "win": 345,
+      "loss": 278,
+      "tie": 1,
+      "winRate": 55.3,
+      "avgDamage": 866,
+      "chain": 6
+    },
+    {
+      "name": "The Void",
+      "win": 282,
+      "loss": 342,
+      "tie": 0,
+      "winRate": 45.2,
+      "avgDamage": 795,
+      "chain": 9
+    }
+  ]
+}

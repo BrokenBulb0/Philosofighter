@@ -1,0 +1,444 @@
+{
+  "locales": [
+    "en",
+    "es"
+  ],
+  "layerSize": [
+    384,
+    180
+  ],
+  "arenas": [
+    {
+      "id": 0,
+      "title": [
+        "Agora of Athens",
+        "Ágora de Atenas"
+      ],
+      "air": "crowd",
+      "weather": "embers",
+      "color": "#ffb869",
+      "layers": [
+        "art/stages/0-0.png",
+        "art/stages/0-1.png",
+        "art/stages/0-2.png"
+      ],
+      "ambient": "audio/fx/crowd.wav"
+    },
+    {
+      "id": 1,
+      "title": [
+        "Plato's Cave",
+        "Caverna de Platón"
+      ],
+      "air": "fire",
+      "weather": "cave",
+      "color": "#7be8ff",
+      "layers": [
+        "art/stages/1-0.png",
+        "art/stages/1-1.png",
+        "art/stages/1-2.png"
+      ],
+      "ambient": "audio/fx/fire.wav"
+    },
+    {
+      "id": 2,
+      "title": [
+        "Lyceum gardens",
+        "Jardines del Liceo"
+      ],
+      "air": "water",
+      "weather": "leaf",
+      "color": "#d1d957",
+      "layers": [
+        "art/stages/2-0.png",
+        "art/stages/2-1.png",
+        "art/stages/2-2.png"
+      ],
+      "ambient": "audio/fx/water.wav"
+    },
+    {
+      "id": 3,
+      "title": [
+        "Streets of Corinth",
+        "Calles de Corinto"
+      ],
+      "air": "crowd",
+      "weather": "embers",
+      "color": "#ffca6c",
+      "layers": [
+        "art/stages/3-0.png",
+        "art/stages/3-1.png",
+        "art/stages/3-2.png"
+      ],
+      "ambient": "audio/fx/crowd.wav"
+    },
+    {
+      "id": 4,
+      "title": [
+        "The winter study",
+        "Estudio de invierno"
+      ],
+      "air": "fire",
+      "weather": "dust",
+      "color": "#d99b61",
+      "layers": [
+        "art/stages/4-0.png",
+        "art/stages/4-1.png",
+        "art/stages/4-2.png"
+      ],
+      "ambient": "audio/fx/fire.wav"
+    },
+    {
+      "id": 5,
+      "title": [
+        "Lens workshop · The Hague",
+        "Taller de lentes · La Haya"
+      ],
+      "air": "machinery",
+      "weather": "dust",
+      "color": "#99e8d0",
+      "layers": [
+        "art/stages/5-0.png",
+        "art/stages/5-1.png",
+        "art/stages/5-2.png"
+      ],
+      "ambient": "audio/fx/machinery.wav"
+    },
+    {
+      "id": 6,
+      "title": [
+        "Edinburgh · Old Town",
+        "Edimburgo · Ciudad vieja"
+      ],
+      "air": "wind",
+      "weather": "smoke",
+      "color": "#c19686",
+      "layers": [
+        "art/stages/6-0.png",
+        "art/stages/6-1.png",
+        "art/stages/6-2.png"
+      ],
+      "ambient": "audio/fx/wind.wav"
+    },
+    {
+      "id": 7,
+      "title": [
+        "Königsberg in snow",
+        "Königsberg bajo la nieve"
+      ],
+      "air": "wind",
+      "weather": "snow",
+      "color": "#f2f6ff",
+      "layers": [
+        "art/stages/7-0.png",
+        "art/stages/7-1.png",
+        "art/stages/7-2.png"
+      ],
+      "ambient": "audio/fx/wind.wav"
+    },
+    {
+      "id": 8,
+      "title": [
+        "Alpine forest",
+        "Bosque alpino"
+      ],
+      "air": "water",
+      "weather": "leaf",
+      "color": "#b7d35a",
+      "layers": [
+        "art/stages/8-0.png",
+        "art/stages/8-1.png",
+        "art/stages/8-2.png"
+      ],
+      "ambient": "audio/fx/water.wav"
+    },
+    {
+      "id": 9,
+      "title": [
+        "Berlin in the storm",
+        "Berlín en la tormenta"
+      ],
+      "air": "rain",
+      "weather": "storm",
+      "color": "#a99df0",
+      "layers": [
+        "art/stages/9-0.png",
+        "art/stages/9-1.png",
+        "art/stages/9-2.png"
+      ],
+      "ambient": "audio/fx/rain.wav"
+    },
+    {
+      "id": 10,
+      "title": [
+        "Industrial London",
+        "Londres industrial"
+      ],
+      "air": "machinery",
+      "weather": "smoke",
+      "color": "#ff7e56",
+      "layers": [
+        "art/stages/10-0.png",
+        "art/stages/10-1.png",
+        "art/stages/10-2.png"
+      ],
+      "ambient": "audio/fx/machinery.wav"
+    },
+    {
+      "id": 11,
+      "title": [
+        "Sils Maria",
+        "Sils Maria"
+      ],
+      "air": "wind",
+      "weather": "storm",
+      "color": "#89caff",
+      "layers": [
+        "art/stages/11-0.png",
+        "art/stages/11-1.png",
+        "art/stages/11-2.png"
+      ],
+      "ambient": "audio/fx/wind.wav"
+    },
+    {
+      "id": 12,
+      "title": [
+        "Frankfurt in rain",
+        "Fráncfort bajo la lluvia"
+      ],
+      "air": "rain",
+      "weather": "rain",
+      "color": "#779baf",
+      "layers": [
+        "art/stages/12-0.png",
+        "art/stages/12-1.png",
+        "art/stages/12-2.png"
+      ],
+      "ambient": "audio/fx/rain.wav"
+    },
+    {
+      "id": 13,
+      "title": [
+        "Copenhagen by night",
+        "Copenhague nocturna"
+      ],
+      "air": "water",
+      "weather": "stars",
+      "color": "#9cc5f0",
+      "layers": [
+        "art/stages/13-0.png",
+        "art/stages/13-1.png",
+        "art/stages/13-2.png"
+      ],
+      "ambient": "audio/fx/water.wav"
+    },
+    {
+      "id": 14,
+      "title": [
+        "Academy of Lu",
+        "Academia de Lu"
+      ],
+      "air": "crowd",
+      "weather": "leaf",
+      "color": "#ff9d77",
+      "layers": [
+        "art/stages/14-0.png",
+        "art/stages/14-1.png",
+        "art/stages/14-2.png"
+      ],
+      "ambient": "audio/fx/crowd.wav"
+    },
+    {
+      "id": 15,
+      "title": [
+        "Cloud mountains",
+        "Montañas entre nubes"
+      ],
+      "air": "water",
+      "weather": "leaf",
+      "color": "#9ce2cb",
+      "layers": [
+        "art/stages/15-0.png",
+        "art/stages/15-1.png",
+        "art/stages/15-2.png"
+      ],
+      "ambient": "audio/fx/water.wav"
+    },
+    {
+      "id": 16,
+      "title": [
+        "Left Bank café",
+        "Café de la orilla izquierda"
+      ],
+      "air": "crowd",
+      "weather": "dust",
+      "color": "#c87d69",
+      "layers": [
+        "art/stages/16-0.png",
+        "art/stages/16-1.png",
+        "art/stages/16-2.png"
+      ],
+      "ambient": "audio/fx/crowd.wav"
+    },
+    {
+      "id": 17,
+      "title": [
+        "Paris · The Seine",
+        "París · El Sena"
+      ],
+      "air": "water",
+      "weather": "leaf",
+      "color": "#ffc17f",
+      "layers": [
+        "art/stages/17-0.png",
+        "art/stages/17-1.png",
+        "art/stages/17-2.png"
+      ],
+      "ambient": "audio/fx/water.wav"
+    },
+    {
+      "id": 18,
+      "title": [
+        "The Panopticon",
+        "El Panóptico"
+      ],
+      "air": "machinery",
+      "weather": "dust",
+      "color": "#85c7cf",
+      "layers": [
+        "art/stages/18-0.png",
+        "art/stages/18-1.png",
+        "art/stages/18-2.png"
+      ],
+      "ambient": "audio/fx/machinery.wav"
+    },
+    {
+      "id": 19,
+      "title": [
+        "Ljubljana cinema",
+        "Cine de Liubliana"
+      ],
+      "air": "wind",
+      "weather": "dust",
+      "color": "#ffc099",
+      "layers": [
+        "art/stages/19-0.png",
+        "art/stages/19-1.png",
+        "art/stages/19-2.png"
+      ],
+      "ambient": "audio/fx/wind.wav"
+    },
+    {
+      "id": 20,
+      "title": [
+        "The Manchester mill",
+        "Fábrica de Mánchester"
+      ],
+      "air": "machinery",
+      "weather": "smoke",
+      "color": "#ffae59",
+      "layers": [
+        "art/stages/20-0.png",
+        "art/stages/20-1.png",
+        "art/stages/20-2.png"
+      ],
+      "ambient": "audio/fx/machinery.wav"
+    },
+    {
+      "id": 21,
+      "title": [
+        "The hall of intervals",
+        "Sala de los intervalos"
+      ],
+      "air": "wind",
+      "weather": "stars",
+      "color": "#ffe391",
+      "layers": [
+        "art/stages/21-0.png",
+        "art/stages/21-1.png",
+        "art/stages/21-2.png"
+      ],
+      "ambient": "audio/fx/wind.wav"
+    },
+    {
+      "id": 22,
+      "title": [
+        "Ephesus · River of fire",
+        "Éfeso · Río de fuego"
+      ],
+      "air": "fire",
+      "weather": "embers",
+      "color": "#ff9b45",
+      "layers": [
+        "art/stages/22-0.png",
+        "art/stages/22-1.png",
+        "art/stages/22-2.png"
+      ],
+      "ambient": "audio/fx/fire.wav"
+    },
+    {
+      "id": 23,
+      "title": [
+        "Gate of Elea",
+        "Puerta de Elea"
+      ],
+      "air": "wind",
+      "weather": "stars",
+      "color": "#c2afff",
+      "layers": [
+        "art/stages/23-0.png",
+        "art/stages/23-1.png",
+        "art/stages/23-2.png"
+      ],
+      "ambient": "audio/fx/wind.wav"
+    },
+    {
+      "id": 24,
+      "title": [
+        "Florence at dusk",
+        "Florencia al anochecer"
+      ],
+      "air": "crowd",
+      "weather": "leaf",
+      "color": "#f2a863",
+      "layers": [
+        "art/stages/24-0.png",
+        "art/stages/24-1.png",
+        "art/stages/24-2.png"
+      ],
+      "ambient": "audio/fx/crowd.wav"
+    },
+    {
+      "id": 25,
+      "title": [
+        "The end of meaning",
+        "El fin del sentido"
+      ],
+      "air": "wind",
+      "weather": "stars",
+      "color": "#f57bd0",
+      "layers": [
+        "art/stages/25-0.png",
+        "art/stages/25-1.png",
+        "art/stages/25-2.png"
+      ],
+      "ambient": "audio/fx/wind.wav"
+    },
+    {
+      "id": 26,
+      "title": [
+        "The Eternal Agora",
+        "El Ágora eterna"
+      ],
+      "air": "water",
+      "weather": "stars",
+      "color": "#ffdd90",
+      "layers": [
+        "art/stages/26-0.png",
+        "art/stages/26-1.png",
+        "art/stages/26-2.png"
+      ],
+      "ambient": "audio/fx/water.wav"
+    }
+  ]
+}

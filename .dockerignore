@@ -1,0 +1,15 @@
+.git
+.openai
+.sites-runtime
+.DS_Store
+.env*
+node_modules
+artifacts
+preview
+release
+coverage
+dist
+build
+*.log
+*.zip
+*.bundle

@@ -1,0 +1,212 @@
+[
+  {
+    "rank": "Novice",
+    "probe": "idle",
+    "rounds": 104,
+    "wins": 0,
+    "draws": 0,
+    "meanSeconds": 17.38,
+    "meanHarm": 0,
+    "firstDamageOrEnd": 2.15
+  },
+  {
+    "rank": "Novice",
+    "probe": "walk and heavy every 36 ticks",
+    "rounds": 104,
+    "wins": 89,
+    "draws": 0,
+    "meanSeconds": 17.13,
+    "meanHarm": 981.33,
+    "firstDamageOrEnd": 2.98
+  },
+  {
+    "rank": "Novice",
+    "probe": "walk and alternate medium and sweep every 36 ticks",
+    "rounds": 104,
+    "wins": 96,
+    "draws": 0,
+    "meanSeconds": 18.34,
+    "meanHarm": 997.13,
+    "firstDamageOrEnd": 4.38
+  },
+  {
+    "rank": "Student",
+    "probe": "idle",
+    "rounds": 104,
+    "wins": 0,
+    "draws": 0,
+    "meanSeconds": 14.32,
+    "meanHarm": 0,
+    "firstDamageOrEnd": 1.72
+  },
+  {
+    "rank": "Student",
+    "probe": "walk and heavy every 36 ticks",
+    "rounds": 104,
+    "wins": 23,
+    "draws": 0,
+    "meanSeconds": 17.01,
+    "meanHarm": 702.38,
+    "firstDamageOrEnd": 2.55
+  },
+  {
+    "rank": "Student",
+    "probe": "walk and alternate medium and sweep every 36 ticks",
+    "rounds": 104,
+    "wins": 48,
+    "draws": 0,
+    "meanSeconds": 18.92,
+    "meanHarm": 844.04,
+    "firstDamageOrEnd": 3.45
+  },
+  {
+    "rank": "Scholar",
+    "probe": "idle",
+    "rounds": 104,
+    "wins": 0,
+    "draws": 0,
+    "meanSeconds": 11.78,
+    "meanHarm": 0,
+    "firstDamageOrEnd": 1.39
+  },
+  {
+    "rank": "Scholar",
+    "probe": "walk and heavy every 36 ticks",
+    "rounds": 104,
+    "wins": 2,
+    "draws": 0,
+    "meanSeconds": 14.39,
+    "meanHarm": 470.02,
+    "firstDamageOrEnd": 2.26
+  },
+  {
+    "rank": "Scholar",
+    "probe": "walk and alternate medium and sweep every 36 ticks",
+    "rounds": 104,
+    "wins": 26,
+    "draws": 0,
+    "meanSeconds": 17.88,
+    "meanHarm": 683.41,
+    "firstDamageOrEnd": 2.93
+  },
+  {
+    "rank": "Master",
+    "probe": "idle",
+    "rounds": 104,
+    "wins": 0,
+    "draws": 0,
+    "meanSeconds": 10.85,
+    "meanHarm": 0,
+    "firstDamageOrEnd": 1.19
+  },
+  {
+    "rank": "Master",
+    "probe": "walk and heavy every 36 ticks",
+    "rounds": 104,
+    "wins": 1,
+    "draws": 0,
+    "meanSeconds": 13.41,
+    "meanHarm": 407.65,
+    "firstDamageOrEnd": 2.09
+  },
+  {
+    "rank": "Master",
+    "probe": "walk and alternate medium and sweep every 36 ticks",
+    "rounds": 104,
+    "wins": 22,
+    "draws": 0,
+    "meanSeconds": 15.99,
+    "meanHarm": 596.98,
+    "firstDamageOrEnd": 2.78
+  },
+  {
+    "rank": "Philosopher",
+    "probe": "idle",
+    "rounds": 104,
+    "wins": 0,
+    "draws": 0,
+    "meanSeconds": 9.89,
+    "meanHarm": 0,
+    "firstDamageOrEnd": 1.09
+  },
+  {
+    "rank": "Philosopher",
+    "probe": "walk and heavy every 36 ticks",
+    "rounds": 104,
+    "wins": 1,
+    "draws": 0,
+    "meanSeconds": 12.39,
+    "meanHarm": 354.18,
+    "firstDamageOrEnd": 1.89
+  },
+  {
+    "rank": "Philosopher",
+    "probe": "walk and alternate medium and sweep every 36 ticks",
+    "rounds": 104,
+    "wins": 2,
+    "draws": 0,
+    "meanSeconds": 13.36,
+    "meanHarm": 343.26,
+    "firstDamageOrEnd": 1.92
+  },
+  {
+    "rank": "Übermensch",
+    "probe": "idle",
+    "rounds": 104,
+    "wins": 0,
+    "draws": 0,
+    "meanSeconds": 9.55,
+    "meanHarm": 0,
+    "firstDamageOrEnd": 1.01
+  },
+  {
+    "rank": "Übermensch",
+    "probe": "walk and heavy every 36 ticks",
+    "rounds": 104,
+    "wins": 0,
+    "draws": 0,
+    "meanSeconds": 11.2,
+    "meanHarm": 238.63,
+    "firstDamageOrEnd": 1.42
+  },
+  {
+    "rank": "Übermensch",
+    "probe": "walk and alternate medium and sweep every 36 ticks",
+    "rounds": 104,
+    "wins": 0,
+    "draws": 0,
+    "meanSeconds": 11.93,
+    "meanHarm": 226.19,
+    "firstDamageOrEnd": 1.39
+  },
+  {
+    "rank": "Abyss",
+    "probe": "idle",
+    "rounds": 104,
+    "wins": 0,
+    "draws": 0,
+    "meanSeconds": 9.35,
+    "meanHarm": 0,
+    "firstDamageOrEnd": 0.95
+  },
+  {
+    "rank": "Abyss",
+    "probe": "walk and heavy every 36 ticks",
+    "rounds": 104,
+    "wins": 0,
+    "draws": 0,
+    "meanSeconds": 11.01,
+    "meanHarm": 193.18,
+    "firstDamageOrEnd": 1.43
+  },
+  {
+    "rank": "Abyss",
+    "probe": "walk and alternate medium and sweep every 36 ticks",
+    "rounds": 104,
+    "wins": 0,
+    "draws": 0,
+    "meanSeconds": 10.42,
+    "meanHarm": 105.12,
+    "firstDamageOrEnd": 1.01
+  }
+]

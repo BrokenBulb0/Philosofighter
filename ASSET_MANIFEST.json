@@ -1,0 +1,2001 @@
+{
+  "title": "PHILOSOFIGHTER",
+  "version": "0.9.0",
+  "build": "npm run assets",
+  "provenance": [
+    "LICENSES.md",
+    "docs/SOURCES.md",
+    "docs/MUSIC.md",
+    "art/PROMPTS.md"
+  ],
+  "virtualScreen": [
+    320,
+    180
+  ],
+  "baseCell": [
+    128,
+    104
+  ],
+  "anchor": [
+    60,
+    92
+  ],
+  "clips": 63,
+  "framesPerSchool": 409,
+  "counts": {
+    "original": 8,
+    "interface": 4,
+    "fighter": 26,
+    "metadata": 1,
+    "background": 81,
+    "techniques": 26,
+    "announcer": 15,
+    "sound": 38,
+    "score": 7,
+    "regions": 2
+  },
+  "sources": {
+    "original": "art/PROMPTS.md",
+    "regions": [
+      "scripts/sprites.ts",
+      "scripts/coordinates.ts"
+    ],
+    "metadata": "scripts/sprites.ts",
+    "fighter": [
+      "scripts/figures.ts",
+      "scripts/costumes.ts",
+      "scripts/choreo.ts",
+      "scripts/gestures.ts",
+      "scripts/wardrobe/anatomy.ts",
+      "scripts/wardrobe/heads.ts",
+      "scripts/wardrobe/weave.ts",
+      "scripts/wardrobe/cloth.ts",
+      "scripts/wardrobe/props.ts",
+      "src/art/motifs.ts",
+      "src/art/techniques.ts"
+    ],
+    "background": [
+      "scripts/stages.ts",
+      "src/art/arena.ts"
+    ],
+    "interface": [
+      "scripts/icon.ts",
+      "scripts/panoramas.ts",
+      "scripts/sheets.ts",
+      "src/art/font.ts",
+      "src/art/wordmark.ts"
+    ],
+    "score": [
+      "src/audio/partitura.ts",
+      "src/audio/score.ts"
+    ],
+    "sound": "src/audio/effects.ts",
+    "techniques": [
+      "src/audio/cuepoints.ts",
+      "src/audio/signatures.ts"
+    ],
+    "announcer": [
+      "docs/VOICE.json",
+      "scripts/voice-source.ts",
+      "src/audio/announcer.ts"
+    ]
+  },
+  "files": [
+    {
+      "file": "art/original/codex0.png",
+      "bytes": 1669083,
+      "sha256": "e6d47cadecaf286d1db076dfcbafbc6241f225e2112f29cb6920b09358b5147b",
+      "role": "original",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "file": "art/original/codex1.png",
+      "bytes": 1692576,
+      "sha256": "d3d2cdb3f26720eab0919a1c4c4ef14d0f328033ab1ff4a8528eeab1541a65ca",
+      "role": "original",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "file": "art/original/codex2.png",
+      "bytes": 1675011,
+      "sha256": "92aa040c2f6123145b62f0c5d160eb5e516c4a8ae8227d9ee36f19f8ec111ad3",
+      "role": "original",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "file": "art/original/codex3.png",
+      "bytes": 1736379,
+      "sha256": "d3c2462570088d5bdb977b2899bac6cde69ec7ed2002b2d652008745ad148f00",
+      "role": "original",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "file": "art/original/codex4.png",
+      "bytes": 1678130,
+      "sha256": "1c6ccbaf370289b1ed0b9d999f62c5e318ca2127c47d100266892394022031b0",
+      "role": "original",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "file": "art/original/codex5.png",
+      "bytes": 1712009,
+      "sha256": "be4e83865e14c18aeaaec8280be776b57cbac286937a6527e90d74c4a3ff2eaa",
+      "role": "original",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "file": "art/original/codex6.png",
+      "bytes": 1035358,
+      "sha256": "f3e0b47eedac41be95c1010df0c704b90f33475cb77c83a662ec9f1c19299e35",
+      "role": "original",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "file": "art/original/eclipse.png",
+      "bytes": 2049382,
+      "sha256": "4120ebce6521998964adbe236777e711567184a4fefd1f0da22eab9aa2dc7afc",
+      "role": "original",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "file": "public/art/eclipse.png",
+      "bytes": 14970,
+      "sha256": "f66d3da1d3752cf5c5499c7dbffb2a128c3024b1092f61b2dddaab509d77d62c",
+      "role": "interface",
+      "width": 320,
+      "height": 180
+    },
+    {
+      "file": "public/art/icon.png",
+      "bytes": 403,
+      "sha256": "a681f3124719c2e2f1b41b75573dbb89d928d2e77b5773d49525c5e02e7c8afe",
+      "role": "interface",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "public/art/panoramas.png",
+      "bytes": 88515,
+      "sha256": "a5086139273fdee74cebed232d0c4ced750e5ced604a1f13fdac330552cda04f",
+      "role": "interface",
+      "width": 1056,
+      "height": 480
+    },
+    {
+      "file": "public/art/portraits.png",
+      "bytes": 146440,
+      "sha256": "dd55e745069d664c56d4dc13759e329c4f8b7c5a50f5c60ae3b302c657acd5ca",
+      "role": "interface",
+      "width": 240,
+      "height": 240
+    },
+    {
+      "file": "public/art/spirits/0.png",
+      "bytes": 190873,
+      "sha256": "4ed7e9946de9afe0a5cb933023936eb7ec4b80098b1a8c450ef321d47aac867f",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1242
+    },
+    {
+      "file": "public/art/spirits/1.png",
+      "bytes": 210211,
+      "sha256": "39f42e97b257896d5e219e4599c00c00898fb91ee3edad7ae2ec0fecda065a7d",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1318
+    },
+    {
+      "file": "public/art/spirits/10.png",
+      "bytes": 211008,
+      "sha256": "97a97759e2356b53000e67c5829064fdc266765daec300614953a7bb9faf661c",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1358
+    },
+    {
+      "file": "public/art/spirits/11.png",
+      "bytes": 231230,
+      "sha256": "730bbb42045f4d96d3a5ce050f8f70bd32b40f941513b53ef8bd8de40e9f05db",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1421
+    },
+    {
+      "file": "public/art/spirits/12.png",
+      "bytes": 227243,
+      "sha256": "ffbc520618dae49f3ff5ef42afba0421386565733d483f68c0853fc78740c23d",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1325
+    },
+    {
+      "file": "public/art/spirits/13.png",
+      "bytes": 240046,
+      "sha256": "4dda815693bc155859b462f230e536f6f954d6839118e9f6affcfe97e111f266",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1474
+    },
+    {
+      "file": "public/art/spirits/14.png",
+      "bytes": 214024,
+      "sha256": "20266f2b2a2ecacac13b6a0f278c54d02ea7648fee5ea132800f7cc446373fef",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1323
+    },
+    {
+      "file": "public/art/spirits/15.png",
+      "bytes": 209571,
+      "sha256": "a608caebde8aca890a71ba979516423b29555c6d192665f381fbd61ebc7f7b8e",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1173
+    },
+    {
+      "file": "public/art/spirits/16.png",
+      "bytes": 172026,
+      "sha256": "6fde44f8d429dae850528c94c83f348c5ea617ee7491c0666835e84fb6d57123",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1218
+    },
+    {
+      "file": "public/art/spirits/17.png",
+      "bytes": 219253,
+      "sha256": "62eeaaa48da8a407d6274f6640cd03e504f6ae9e56e2141ebc1511e61abd2970",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1376
+    },
+    {
+      "file": "public/art/spirits/18.png",
+      "bytes": 189347,
+      "sha256": "e22332f741b1859aecd8c444b20ba6b8644fba33175fb79fab4dbb92f3875fcd",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1221
+    },
+    {
+      "file": "public/art/spirits/19.png",
+      "bytes": 177181,
+      "sha256": "19e75a94afe75ed0a2286bb2fd7f7f7cd23312c23cb13d3162546f20e4b42eca",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1240
+    },
+    {
+      "file": "public/art/spirits/2.png",
+      "bytes": 199143,
+      "sha256": "b000658dd18fbc574d8ca47fc364c961fc0e7ab15698dd755d6e95961f54a35a",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1304
+    },
+    {
+      "file": "public/art/spirits/20.png",
+      "bytes": 193874,
+      "sha256": "d6d802105c57d1c0b66a697a33bab37b99cd6a83639ac28d47a9ba91a3024441",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1228
+    },
+    {
+      "file": "public/art/spirits/21.png",
+      "bytes": 207136,
+      "sha256": "d4d7f38750eac32569dbf99c2c556cfe2c2228c51c7c13702f2c2e1c87653804",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1278
+    },
+    {
+      "file": "public/art/spirits/22.png",
+      "bytes": 206298,
+      "sha256": "5a9882dad8eea68bf663fa8c153a0fd41b5d64c4a2edcc4c497cb57cf6adf8fb",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1397
+    },
+    {
+      "file": "public/art/spirits/23.png",
+      "bytes": 206997,
+      "sha256": "c901d96fcef6675993706114da64971fd04b8c6247301afd15dc7f9f68c796d7",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1393
+    },
+    {
+      "file": "public/art/spirits/24.png",
+      "bytes": 239118,
+      "sha256": "bfb4853fa581f0662956dd86f42f1e491c08a1ec548e078d0bf573931519b729",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1434
+    },
+    {
+      "file": "public/art/spirits/25.png",
+      "bytes": 309487,
+      "sha256": "a400a6b98be28416de5306c9338cb2ea024a19b77fd3ed1c613595751c410a72",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1723
+    },
+    {
+      "file": "public/art/spirits/3.png",
+      "bytes": 189469,
+      "sha256": "bb06d4c8738a04e1b7c356327a5feba7748a7480b6dc5794b69e6ed30edd7279",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1235
+    },
+    {
+      "file": "public/art/spirits/4.png",
+      "bytes": 197186,
+      "sha256": "c710efd0b9af3ea7d35cda51747e0ef3ecf37ded7f6204f105fefa828036058d",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1317
+    },
+    {
+      "file": "public/art/spirits/5.png",
+      "bytes": 166708,
+      "sha256": "ffe8363623c6980a0845d64dc90783864520b1906e3a50c3446589452778949b",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1076
+    },
+    {
+      "file": "public/art/spirits/6.png",
+      "bytes": 202408,
+      "sha256": "739b8a805d47b185d1122edbcead6eda9025419daacfc502b8da515a0a99fd08",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1264
+    },
+    {
+      "file": "public/art/spirits/7.png",
+      "bytes": 185913,
+      "sha256": "c6ea5659e41a53053bc79a26c4ce98d60eb15f7821c1250eed7571316110eea0",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1210
+    },
+    {
+      "file": "public/art/spirits/8.png",
+      "bytes": 237510,
+      "sha256": "09182952597d2476832fe865e741a9ff240d3500ec1e338e2a62ea0c15d267e5",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1391
+    },
+    {
+      "file": "public/art/spirits/9.png",
+      "bytes": 189012,
+      "sha256": "37cb8fd4c5ce26db3e2f96b71fe790d3e7f7ac279543cbeb3ac9856bf206f6ee",
+      "role": "fighter",
+      "width": 1024,
+      "height": 1281
+    },
+    {
+      "file": "public/art/spirits/atlas.json",
+      "bytes": 256154,
+      "sha256": "3050d52af44b09dde61cb5817a05c40983a04ea4789425e2f49b70b55e3a4d21",
+      "role": "metadata"
+    },
+    {
+      "file": "public/art/stages/0-0.png",
+      "bytes": 6553,
+      "sha256": "7840b3059592e7b11b88ec6a130069d20ca6efc584bf811936b88cff946f7477",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/0-1.png",
+      "bytes": 5534,
+      "sha256": "cd416189230c6b4545266355eeb3170e52d1cea2ee9d8481bd9f9e6671bc217e",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/0-2.png",
+      "bytes": 5518,
+      "sha256": "57e86f06e803df2637cc362ccd70275d0640d9bc5a3c8dc8768d54596eda9280",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/1-0.png",
+      "bytes": 5880,
+      "sha256": "68598eb856a36aa40f904fad4c3a58cf2b4e1c4c5fde8bd91a5b2f8bf140a0f2",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/1-1.png",
+      "bytes": 6195,
+      "sha256": "aa995f443e701d4ae42240c2528145cad087d2594fa39aac1999beac527d0a0c",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/1-2.png",
+      "bytes": 7133,
+      "sha256": "8bf2fed63f07450b44d8998728e377dac3f2053942bb5d05f74406e3efc010e8",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/10-0.png",
+      "bytes": 4944,
+      "sha256": "7f10181007be3c670899b5b723f3ff123c35bb2d6fa0bbc72febff7ccd6d6747",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/10-1.png",
+      "bytes": 10477,
+      "sha256": "f9c4f62362f5f2858b40037bbe3d2dba0c8b4af169af6a6daa6b1e0883eaac7b",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/10-2.png",
+      "bytes": 5105,
+      "sha256": "e53e14083450787b6cbc68ea5c5bea859864d8b5a1e685dcfb55c9790f9db0a1",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/11-0.png",
+      "bytes": 10220,
+      "sha256": "315aff144c002e209a5bb2308b08969e1d18d518be7dd832507cfedb5ceff432",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/11-1.png",
+      "bytes": 5397,
+      "sha256": "2ac1df8972f6b7ec84bf65cd08bd1786e46f1f6fc6ebb4d7586f1f1abac79dec",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/11-2.png",
+      "bytes": 10183,
+      "sha256": "3fe4cb2ba1d823186e31085dc1ac0689dea8fd027fb3179f846c930bce89585e",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/12-0.png",
+      "bytes": 5001,
+      "sha256": "0293011a72cd1a2f4d2e60de3be2709d8527d6af6565fc15a78cc2ae734181cd",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/12-1.png",
+      "bytes": 4170,
+      "sha256": "ae84bfa49ed071c4d2b237fce373922b4078f3e98b0a802304b6499ab5feeedc",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/12-2.png",
+      "bytes": 1601,
+      "sha256": "aa853259979768236c44bc3285dc6321929d85c53e9fb449b35bcd5556e09541",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/13-0.png",
+      "bytes": 4444,
+      "sha256": "ce49546c0035542464f3f63f6976b25269bbfb7da0606f79c88a25444511d2a2",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/13-1.png",
+      "bytes": 2382,
+      "sha256": "a791b5e39a71bcb8943944983b67bd021a6ee9bcbe169a09b0abaea6e30bced1",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/13-2.png",
+      "bytes": 1088,
+      "sha256": "5cc68cff76936f69af44a120875b1128e65f57d956a5a6e97e658a04866e15f0",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/14-0.png",
+      "bytes": 5561,
+      "sha256": "8bb53346efe74091b56f3d852569413aa8a74785bb80a0401a75ba82901f691d",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/14-1.png",
+      "bytes": 2352,
+      "sha256": "10927904b12fcdaaa8f9059727e7c180e13e8e40107a8eddc6fee6e905f3f06b",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/14-2.png",
+      "bytes": 1676,
+      "sha256": "b932b42868e1aa829f1686cda29f285db637f2fbb6f5076ffed087800e93f878",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/15-0.png",
+      "bytes": 4073,
+      "sha256": "b9d4530168faa47dcecd7ba5f9c8dc5077a693acf2f00ff5d196048b98f20f05",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/15-1.png",
+      "bytes": 4220,
+      "sha256": "261968a66bcb6be8c949288fe2dc27043002cd075f1402bc634c0146231ee632",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/15-2.png",
+      "bytes": 2408,
+      "sha256": "0522dd6bd6813bf6f1aed81190ede897f25b0c09b84424b2ee48a8b2ad1b9b5f",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/16-0.png",
+      "bytes": 4152,
+      "sha256": "c44b8396d67abecc0f2f10565311359da61c8fe66017180810e729318d9bceca",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/16-1.png",
+      "bytes": 2367,
+      "sha256": "2fffc189880a5702495380b9bfd15f4af4dc03dca204713c29ed54a1c6ece88c",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/16-2.png",
+      "bytes": 1087,
+      "sha256": "25c651749f701a038ad60b4534ab88e8aceacadcdb2f63d61de453d9d140ba71",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/17-0.png",
+      "bytes": 4357,
+      "sha256": "fbdbcd6cac8d72455a23687797f309cfcdccb38882a110c823218bf26f85f1b6",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/17-1.png",
+      "bytes": 4422,
+      "sha256": "db5c5eabc9c33138c3006248250f73db2f2926d069d80c71fd043c2a175cdc9c",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/17-2.png",
+      "bytes": 1584,
+      "sha256": "ab8a9c85f8cd4337c3b1daea3c4e8131acee4ba32f84f78444510a4ce78ec08c",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/18-0.png",
+      "bytes": 2680,
+      "sha256": "26510f28af6e722f0bd9f007b50b0ef1f9e107a670f9d65f6553453b34c225ff",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/18-1.png",
+      "bytes": 2194,
+      "sha256": "d4d2d833f9dd761ff72ec9f3f6dcc45d59c03f879103b7037c7e517199778bce",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/18-2.png",
+      "bytes": 1636,
+      "sha256": "8d20582abba0a5931a01ee15765556d15ba1450817cd2b110d1eaaf51eec9e86",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/19-0.png",
+      "bytes": 1682,
+      "sha256": "10a4f13a482d9e9e170d67d33afc0d8dc399a8e1ec43529c985caa2ad40271cb",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/19-1.png",
+      "bytes": 2625,
+      "sha256": "46b3580e9cc96aa76baca0bfd6dfdc7c10f6669fa0165499ced48276709d319e",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/19-2.png",
+      "bytes": 1102,
+      "sha256": "cdd7d42c73ade866311684dd2d2db60d5acdd93c6e59b88036b8250a0b88a947",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/2-0.png",
+      "bytes": 3957,
+      "sha256": "22e3fb812d4713f0f1e2335d49e1f3e606e90da8e31190582519901d12676f11",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/2-1.png",
+      "bytes": 6611,
+      "sha256": "c1fc72c644459fdd3ca345f3df4f4c0a298709bec0f997594715af39efdfba45",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/2-2.png",
+      "bytes": 1572,
+      "sha256": "034aabeeb2416ced750a11cac71db4f9e93e40e972bfbb2e1298df6dec936eed",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/20-0.png",
+      "bytes": 4286,
+      "sha256": "293d33b71ae84def73a3fc26979dab8d9c43eac05cf1d99d26067cdfd2a58f78",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/20-1.png",
+      "bytes": 4110,
+      "sha256": "68e747d5d1b79349bcb19c6a17c495888f1a89650223edc200f791e3d26ee607",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/20-2.png",
+      "bytes": 1627,
+      "sha256": "2385f1fb9eef911272c70b009edfa54313032de5010690fb3ec05a49c6d9d8ab",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/21-0.png",
+      "bytes": 4948,
+      "sha256": "21c75e7e3e396dbb40e0b56cf62bd0604860d70a5ff36c009cf915eaa02844eb",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/21-1.png",
+      "bytes": 2345,
+      "sha256": "37b71a971f8822e9c17b644b98d6f2403465447c2eb16eaebef0c8805191f08a",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/21-2.png",
+      "bytes": 1674,
+      "sha256": "22a1bc0efe73b806f338187319fd7140d49d464346f47f697dd9e21f49b6acb0",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/22-0.png",
+      "bytes": 6598,
+      "sha256": "6d7f6b41a41f78690c6e0293a8a009e2fb942f1b8dbfab1756b9a0ae2166e924",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/22-1.png",
+      "bytes": 3401,
+      "sha256": "f8187034c841e19203a17f1c8dc88298040286084151ed9abeb3d6969368ed76",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/22-2.png",
+      "bytes": 2294,
+      "sha256": "1442687f6bce3a1e8c006b46deac587efd19b6f1244336adeef62471e60d46c8",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/23-0.png",
+      "bytes": 3027,
+      "sha256": "c02b39f01192b1d44814072b4f1386067518235214bf6c6c1e2b2139fbd15439",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/23-1.png",
+      "bytes": 3890,
+      "sha256": "987bc59c2291666ec3668dc5fdcaa00e74d8ca9b2e1e4ad4d248804aa69ed8bc",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/23-2.png",
+      "bytes": 1664,
+      "sha256": "b49ec5885087f3747e102041d21442dee6cb74891bc7d4855cb7f7c75de2fea7",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/24-0.png",
+      "bytes": 4516,
+      "sha256": "491a1b0319890b99fd0639205a2bf1bca46a82cb3aa434d30e7e8f837ec64ba1",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/24-1.png",
+      "bytes": 4258,
+      "sha256": "09ee87ae81baacb84d6a039729752a6216ee817bc99131d9de7e02f53f0c13e3",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/24-2.png",
+      "bytes": 1631,
+      "sha256": "6ba36a58e0d8c56d399e2b3441c0017dec9118694709a42aea5bc9659cf20635",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/25-0.png",
+      "bytes": 6302,
+      "sha256": "0dcb0f33be90f556d1d3eef22a888927093f625b0827b7030239924a1910b698",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/25-1.png",
+      "bytes": 3380,
+      "sha256": "b91642876d55f9aad2898a1ae11df3212161657949a8dff1f64001a7e5a5098a",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/25-2.png",
+      "bytes": 2355,
+      "sha256": "96771b0779732787a8a7312e32c4a6c16e3e4ab069e7d1e3898a97fe393891be",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/26-0.png",
+      "bytes": 12652,
+      "sha256": "6d62f350953b88dd9f39345d1d47bf85e113bc03b2fadc73ff8618ad36c68e24",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/26-1.png",
+      "bytes": 9249,
+      "sha256": "ee0baa795bbad46818ff9553355084d9b55ff7207b4fe3d1068d42eaef874f04",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/26-2.png",
+      "bytes": 6962,
+      "sha256": "948a6572931a050fe14a64c8f1994a96568acc9894d238028a6be084d7e72438",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/3-0.png",
+      "bytes": 4655,
+      "sha256": "b187f3ea4f811a49148b6df9942dac35059a47b0f73106e60ad608410ab83d50",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/3-1.png",
+      "bytes": 4899,
+      "sha256": "e06b4a3be905a35803f48c28cf8b33fcb1b4a649e4615b3a9a37abfc0e80b647",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/3-2.png",
+      "bytes": 1699,
+      "sha256": "6f9c8b9ed7241392ae8c656416cac3a9f4a7766ce6a78b9909bc25ed066672f6",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/4-0.png",
+      "bytes": 4291,
+      "sha256": "043ce7ea36f330a5f7a1b81d291b4dee9e0a688f229856e3b57927e817a1589b",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/4-1.png",
+      "bytes": 5775,
+      "sha256": "234352605c08a679de2f63463d2242abfefedd82b26686838756542da2796ffc",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/4-2.png",
+      "bytes": 1083,
+      "sha256": "50ae79a65b666e262412ff0f34afccb07f364d8ead23adebfb487cef7711109e",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/5-0.png",
+      "bytes": 4699,
+      "sha256": "67c523a2f41d332a586bd12529e72d54fc242b28780354d7bf57fbe7c340acae",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/5-1.png",
+      "bytes": 5117,
+      "sha256": "70160e986ef11ac7a9334eee9f1cb94218b81ae7b4d966108981de2c52097a8c",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/5-2.png",
+      "bytes": 1102,
+      "sha256": "c075029067851b47c7920cc3e124b9744839c2c1f5a8a2e76b173b4268bdaa31",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/6-0.png",
+      "bytes": 3771,
+      "sha256": "30ac19f7c4fd9c725e36a6f7c86cc493235cbd812c071508ca3eee75e5a0dc75",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/6-1.png",
+      "bytes": 4621,
+      "sha256": "aa018776b25f60cfcf7d7d1c8f3b06157c631eb997b3ea1906e023fbe34e9f0c",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/6-2.png",
+      "bytes": 1649,
+      "sha256": "c4dc6a6bb6be0e96b69c2636e9206533bd35291b9c0785cfc42e7e3c09b35ed8",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/7-0.png",
+      "bytes": 7200,
+      "sha256": "e4b88ca034968a25cafd589bf41833950bd41d7a81878985ac897f5ad7925e4f",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/7-1.png",
+      "bytes": 5373,
+      "sha256": "911e610478c75436536e7bd7e8122e080e8513a3318974e37197fce4d0b53082",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/7-2.png",
+      "bytes": 1906,
+      "sha256": "968724e920f0bdd7170e2376b0bdefb9b101d3a076502c863f3631c043b7ecb1",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/8-0.png",
+      "bytes": 10399,
+      "sha256": "3df61407db108bf3386e7aee79009b22d4ffe7d0d0e329b52c149c8286c94522",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/8-1.png",
+      "bytes": 7770,
+      "sha256": "edb6e2c39149055039bd37fe39917b8b6dccbab4a08b157186355bce15d34146",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/8-2.png",
+      "bytes": 2175,
+      "sha256": "65e5a1b8b04cb5a10fb97278d22400cfaf06623ebe3a1a05113ef15942276305",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/9-0.png",
+      "bytes": 4908,
+      "sha256": "476d1099472787b05d5acc2817436527b3fad1841fc0c69d548d4bdf0b439c27",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/9-1.png",
+      "bytes": 3571,
+      "sha256": "1c5be3f6c25ce79fa4b872d1360f859ffd06267019ed7813fad53259839caf8f",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/art/stages/9-2.png",
+      "bytes": 1649,
+      "sha256": "9f438bd69c823ea1962a33c659f5ff76f8e743def7747d9c23a155e6882b904c",
+      "role": "background",
+      "width": 384,
+      "height": 180
+    },
+    {
+      "file": "public/audio/arts/0.wav",
+      "bytes": 114704,
+      "sha256": "776c23d23a54e497f75d3bca01751ba7f2899db24d5da446384e450f820f0a32",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/1.wav",
+      "bytes": 114704,
+      "sha256": "7b7eadfd5e7fae706bc5438bdd1427783214a7a6313c1c1b22ff3928433e3300",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/10.wav",
+      "bytes": 114704,
+      "sha256": "713bc75e22d32f0dd0143c932f6fa7ada9899f75a568516d4d421bf819a2fba9",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/11.wav",
+      "bytes": 114704,
+      "sha256": "70138a190efe14e52fc1a48ebb544cff5d60e475866d0c13b9973575c494d8ba",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/12.wav",
+      "bytes": 114704,
+      "sha256": "9a3b7541a0be2112be10476333c11ed0616dd2d6f04bf29042ac3ec8b4ad82ac",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/13.wav",
+      "bytes": 114704,
+      "sha256": "3b38e84e20604c3a98b8133347e684bb8c20b948f7876bee99f40beae81533f7",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/14.wav",
+      "bytes": 114704,
+      "sha256": "66959bb72cbdeed5176a699120a0ff7ba5dd84ab9e987cfd3e71992f13fbdee1",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/15.wav",
+      "bytes": 114704,
+      "sha256": "6d7d9555a9aa51f5773fe85e138bd0f10e0873c53e5bafba634a83e2ed170b27",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/16.wav",
+      "bytes": 114704,
+      "sha256": "b9cf4ae167dcfb7957ef0aa984fbaa9bbc613649bae95f861b67eceaf24a22d1",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/17.wav",
+      "bytes": 114704,
+      "sha256": "8680686ebbe0217ec3c854d61db9fd5cf5b54fd05ef7fddf90bef2da60825288",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/18.wav",
+      "bytes": 114704,
+      "sha256": "7d8976666a3abcad20d96c18934c3292cf7c7b1c9e09c49bbfc21283ae5ac19b",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/19.wav",
+      "bytes": 114704,
+      "sha256": "53630dffe1534b09e2d5e0a86492856619b6d7dea257b9ee1c9ca335b1db277a",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/2.wav",
+      "bytes": 114704,
+      "sha256": "05275ba057a87056f2704f60f25ecc1cabdea3e46b0c6463615516620e85857b",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/20.wav",
+      "bytes": 114704,
+      "sha256": "9b3dc41ab911ac4772e70c10b8198c2528689f951afa5ca68bb99641b2deaadd",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/21.wav",
+      "bytes": 114704,
+      "sha256": "c2415f2c2bf4dc9447b48dc017e35eacd2ccce2a6244359d7535211cc4f6e37e",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/22.wav",
+      "bytes": 114704,
+      "sha256": "f368e2e891001583fb3335503b0b4b3d11bf1e9d2082b8961f2fffec2b385c0d",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/23.wav",
+      "bytes": 114704,
+      "sha256": "e407931ef3eca5832178655dac8dd8b1f4b4a37e960d1aed810187a84e5abff5",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/24.wav",
+      "bytes": 114704,
+      "sha256": "7e9cc5cb396f89fa319ac479e1d2d5cbb7267337bacc0c893605a88690ad6916",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/25.wav",
+      "bytes": 114704,
+      "sha256": "367c89b71e103dad3db7b7264a55c77514f433a229319e8104ebbea7bdae60d1",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/3.wav",
+      "bytes": 114704,
+      "sha256": "a8aa999d81fb42cb32861af0380768e4e995799d9d175f2a490cf268c2d7652c",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/4.wav",
+      "bytes": 114704,
+      "sha256": "4f34930de223651282c86d30ab3d2eec2c3b0dbfe3d3794d5dabebdab8b20dc3",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/5.wav",
+      "bytes": 114704,
+      "sha256": "e182023e1d25c9ad8b12486fb52a1e8a59f46bf8caee26da6737436ae2fb6125",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/6.wav",
+      "bytes": 114704,
+      "sha256": "7e6906cfaaeeae16786d8a001e031a71587e93eba988609c87c8b08c1ac3c79a",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/7.wav",
+      "bytes": 114704,
+      "sha256": "cbc7d1fec070d0f6c6b243ddfa420e35e944c34ce451df885c3fc9cbe34257c9",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/8.wav",
+      "bytes": 114704,
+      "sha256": "039eeac6796756e87cefadd7ff07b3035b956f3784d44cc023c5018396f556c1",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/arts/9.wav",
+      "bytes": 114704,
+      "sha256": "425d8300f0d0be1a2909be183977092fe9c732b16e3770946466a586ccd2a7b9",
+      "role": "techniques",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 57330,
+      "seconds": 2.6
+    },
+    {
+      "file": "public/audio/dragon/boss.wav",
+      "bytes": 56492,
+      "sha256": "03f1c3bbc0f086083e7d148b3d6e52d1e4b734fe7a969b9408a1209d04795957",
+      "role": "announcer",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 28224,
+      "seconds": 1.28
+    },
+    {
+      "file": "public/audio/dragon/choose.wav",
+      "bytes": 86922,
+      "sha256": "474a4072b14e9a3964bd27ac30929717e0582755ef5e81369f6658836fa1092d",
+      "role": "announcer",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 43439,
+      "seconds": 1.97
+    },
+    {
+      "file": "public/audio/dragon/death.wav",
+      "bytes": 56050,
+      "sha256": "be08311e685f60c5b831c47fc5adef0fa559ed94e5f47dd3cd2bf1ddc0815985",
+      "role": "announcer",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 28003,
+      "seconds": 1.27
+    },
+    {
+      "file": "public/audio/dragon/debate.wav",
+      "bytes": 40616,
+      "sha256": "a8dedef51d8929f3ddac1d5cf78a211d66c2958338cd186f67c7198b98db4e70",
+      "role": "announcer",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 20286,
+      "seconds": 0.92
+    },
+    {
+      "file": "public/audio/dragon/final.wav",
+      "bytes": 56052,
+      "sha256": "8bdaab36da719682c5076343d5550949b2e21e6a073af54eeb693f9c426dde5b",
+      "role": "announcer",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 28004,
+      "seconds": 1.27
+    },
+    {
+      "file": "public/audio/dragon/finish.wav",
+      "bytes": 67958,
+      "sha256": "8b9bb98c56f31889f9f6ca78a45570a7142f714c3138bdbbdad2c45b09ec6d36",
+      "role": "announcer",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 33957,
+      "seconds": 1.54
+    },
+    {
+      "file": "public/audio/dragon/fury.wav",
+      "bytes": 89566,
+      "sha256": "e9fa361e87b307d83106d6d7b8ea42092189ea009638c02c84aa9afad7084184",
+      "role": "announcer",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 44761,
+      "seconds": 2.03
+    },
+    {
+      "file": "public/audio/dragon/knockout.wav",
+      "bytes": 52964,
+      "sha256": "ce3ce478e740a00bde5f89dbba9f0172317c25f107f6bddae06aed5653ad4b8a",
+      "role": "announcer",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 26460,
+      "seconds": 1.2
+    },
+    {
+      "file": "public/audio/dragon/ko.wav",
+      "bytes": 57374,
+      "sha256": "91e694322875e096b416213507d56604d77d2f7b0b52ca7d7992994fa20ecbb7",
+      "role": "announcer",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 28665,
+      "seconds": 1.3
+    },
+    {
+      "file": "public/audio/dragon/over.wav",
+      "bytes": 84716,
+      "sha256": "2550f3dcbd99012d5e2a710d524cdbff59b3d6fbfb76231089dd16ed66c3d010",
+      "role": "announcer",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 42336,
+      "seconds": 1.92
+    },
+    {
+      "file": "public/audio/dragon/round1.wav",
+      "bytes": 55610,
+      "sha256": "0f155df3b02149dae1393e2eb302bd48875e133263c5d609958ffb31e504999c",
+      "role": "announcer",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 27783,
+      "seconds": 1.26
+    },
+    {
+      "file": "public/audio/dragon/round2.wav",
+      "bytes": 56492,
+      "sha256": "f04290dfbe63479bd2c1abca392ef8904e3c743c2f7b882cc1fa9680d3b886ba",
+      "role": "announcer",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 28224,
+      "seconds": 1.28
+    },
+    {
+      "file": "public/audio/dragon/round3.wav",
+      "bytes": 56492,
+      "sha256": "0b90296cd997a5e5abba7400e37471eb7bce354da4cff961d9fa9b75d706f9f0",
+      "role": "announcer",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 28224,
+      "seconds": 1.28
+    },
+    {
+      "file": "public/audio/dragon/vicious.wav",
+      "bytes": 49878,
+      "sha256": "3958041530afb2229d03b12edf1ade012e882ceef7840a83ed992ff5ccef6fa0",
+      "role": "announcer",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 24917,
+      "seconds": 1.13
+    },
+    {
+      "file": "public/audio/dragon/victory.wav",
+      "bytes": 50318,
+      "sha256": "39a15bfdd5054580848df091d79c2df04741d265066eac8b2c50e9f5fb6b66f6",
+      "role": "announcer",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 25137,
+      "seconds": 1.14
+    },
+    {
+      "file": "public/audio/fx/armor.wav",
+      "bytes": 8556,
+      "sha256": "3d1ddde03ece01abbf1312d4b3e15ecfa78a25bb30614397699d6610589a48b8",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 4256,
+      "seconds": 0.193
+    },
+    {
+      "file": "public/audio/fx/bell.wav",
+      "bytes": 39072,
+      "sha256": "396f0fa968d681e728a67a143506b02c1f7015580c69a135ac90169738729ca1",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 19514,
+      "seconds": 0.885
+    },
+    {
+      "file": "public/audio/fx/block.wav",
+      "bytes": 5910,
+      "sha256": "655566a1e9385215f2aa725e1c32e534481913f98073b392fbf793cfce0ca1e8",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 2933,
+      "seconds": 0.133
+    },
+    {
+      "file": "public/audio/fx/cancel.wav",
+      "bytes": 6570,
+      "sha256": "e6165bc337a63e689f943ff15948b2b7a78a72579a5ab5d0927b221c793cfd7b",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 3263,
+      "seconds": 0.148
+    },
+    {
+      "file": "public/audio/fx/clash.wav",
+      "bytes": 12878,
+      "sha256": "bc56b67bf1a85caf109ba3f119abc3e8a12639a0637895b4a1225ddfbc0fc743",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 6417,
+      "seconds": 0.291
+    },
+    {
+      "file": "public/audio/fx/countdown.wav",
+      "bytes": 6394,
+      "sha256": "d65ce3c96af3638d91ec6500375c31c6334e50fa818e77e20267319d562c2225",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 3175,
+      "seconds": 0.144
+    },
+    {
+      "file": "public/audio/fx/counter.wav",
+      "bytes": 16272,
+      "sha256": "35f053cc774fa41544fadf793bd4f874d46b1d4dbfcfc7eabc585a90e1ac5d4c",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 8114,
+      "seconds": 0.368
+    },
+    {
+      "file": "public/audio/fx/crowd.wav",
+      "bytes": 429138,
+      "sha256": "a0464746eaa5a0d34dce36d9aa0a309f6fb2a90dcb36f98f4af41deaffe26cef",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 214547,
+      "seconds": 9.73
+    },
+    {
+      "file": "public/audio/fx/dash.wav",
+      "bytes": 6130,
+      "sha256": "8d02b72ffb4fa7cde80bf7d52886ef1fa96bc4d069d3af8b6e106040450c2819",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 3043,
+      "seconds": 0.138
+    },
+    {
+      "file": "public/audio/fx/fall.wav",
+      "bytes": 13892,
+      "sha256": "1d07390790c9a4edd560861d83503f0b6242fbd727c325fc707adedca7718659",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 6924,
+      "seconds": 0.314
+    },
+    {
+      "file": "public/audio/fx/fire.wav",
+      "bytes": 322416,
+      "sha256": "13cf40244baddd9c8efa26ab986f3db26371c8e9dfc58c97f06f44870de894b4",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 161186,
+      "seconds": 7.31
+    },
+    {
+      "file": "public/audio/fx/flawless.wav",
+      "bytes": 54288,
+      "sha256": "910adca6238f79dea5329b9f4f3695be40244f34f36a7aba620f39a814f78d62",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 27122,
+      "seconds": 1.23
+    },
+    {
+      "file": "public/audio/fx/focus.wav",
+      "bytes": 11246,
+      "sha256": "42f976b3ba1bfc5e0a6a7dfde8d497beae00b58fb9f00c25ea6adadc20b6117a",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 5601,
+      "seconds": 0.254
+    },
+    {
+      "file": "public/audio/fx/grab.wav",
+      "bytes": 6042,
+      "sha256": "7e74c59f12babfaa557501339297c2f7ddc477d414da5ee5eef30b2909e9d45f",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 2999,
+      "seconds": 0.136
+    },
+    {
+      "file": "public/audio/fx/heavy.wav",
+      "bytes": 12084,
+      "sha256": "3c8d445120ad22425d78493db482d1d865b758b03eb7f156d2ee30027df75e57",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 6020,
+      "seconds": 0.273
+    },
+    {
+      "file": "public/audio/fx/jump.wav",
+      "bytes": 7894,
+      "sha256": "ab8fe5eb540425322d791c17a0857edd51f589e5820ebbdf14f4f2515f285284",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 3925,
+      "seconds": 0.178
+    },
+    {
+      "file": "public/audio/fx/kick.wav",
+      "bytes": 8334,
+      "sha256": "2d9ea363a9bbc6763020d56bd3c8b87df19da2bc4f307fad248d24c95a83ceb1",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 4145,
+      "seconds": 0.188
+    },
+    {
+      "file": "public/audio/fx/ko.wav",
+      "bytes": 48114,
+      "sha256": "7eabc3792343d60deff1caad0f89fb85559d93eab71f8da7f5b464fc11afdf2a",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 24035,
+      "seconds": 1.09
+    },
+    {
+      "file": "public/audio/fx/land.wav",
+      "bytes": 5248,
+      "sha256": "dc33030a4f8f0b0bffb32e5a49e69e3bfe5320d071006157351f2f6ad6379e8a",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 2602,
+      "seconds": 0.118
+    },
+    {
+      "file": "public/audio/fx/light.wav",
+      "bytes": 3792,
+      "sha256": "75bd84b4a16f92283c1ed0f87c13b8ad353656f46c0c217049f2b68f82a19124",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 1874,
+      "seconds": 0.085
+    },
+    {
+      "file": "public/audio/fx/machinery.wav",
+      "bytes": 352844,
+      "sha256": "608c044533eb38ab9d4643ea7252e83e59cb6f7870ff865a2d83f680f8a9ead7",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 176400,
+      "seconds": 8
+    },
+    {
+      "file": "public/audio/fx/move.wav",
+      "bytes": 2602,
+      "sha256": "07609a2ac5d23671592f2638023a7a4626045ac5e532a2b94ce1351cb21150db",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 1279,
+      "seconds": 0.058
+    },
+    {
+      "file": "public/audio/fx/perfect.wav",
+      "bytes": 16978,
+      "sha256": "aceecbf451fc3650e6f70a636b22665c8281f9c6dd2f5bc1a72f09caacf48d5a",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 8467,
+      "seconds": 0.384
+    },
+    {
+      "file": "public/audio/fx/phase.wav",
+      "bytes": 51774,
+      "sha256": "dddcff24712964f3b505657eac790c018dc356ce7123c8667a3c1a1130137566",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 25865,
+      "seconds": 1.173
+    },
+    {
+      "file": "public/audio/fx/punch.wav",
+      "bytes": 6704,
+      "sha256": "c6959daa4eea1f20f7f6f9964783cd289177ad3afd9ff06eeeb6e013b367a8b3",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 3330,
+      "seconds": 0.151
+    },
+    {
+      "file": "public/audio/fx/rain.wav",
+      "bytes": 322416,
+      "sha256": "57460201de4a2cc870ad8151cab1d1e9db4dd4fab8b98025e3956ee0937ee957",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 161186,
+      "seconds": 7.31
+    },
+    {
+      "file": "public/audio/fx/round.wav",
+      "bytes": 22050,
+      "sha256": "7cd0d17118eadc31fa0776fe19044bc02391dafc3b818fe80691c6404425a47e",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 11003,
+      "seconds": 0.499
+    },
+    {
+      "file": "public/audio/fx/select.wav",
+      "bytes": 8512,
+      "sha256": "f041cc722dd9dad237b813ef36a379a50e20badf90d7e947d8b6319468622776",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 4234,
+      "seconds": 0.192
+    },
+    {
+      "file": "public/audio/fx/shot.wav",
+      "bytes": 12922,
+      "sha256": "1af535cfde3593202f570aa14ce20fab8323c841d3708da1016591b69983d272",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 6439,
+      "seconds": 0.292
+    },
+    {
+      "file": "public/audio/fx/special.wav",
+      "bytes": 18390,
+      "sha256": "634d3444ba518e6089c447f8f71a36dce5c2f8fbfe46dfe3c3fcda4a16dff830",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 9173,
+      "seconds": 0.416
+    },
+    {
+      "file": "public/audio/fx/super.wav",
+      "bytes": 32192,
+      "sha256": "bb826092a1d1845cde92d31eb051d2081d474dd250d80c425ad7511c1451c410",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 16074,
+      "seconds": 0.729
+    },
+    {
+      "file": "public/audio/fx/taunt.wav",
+      "bytes": 12436,
+      "sha256": "9986775c1e879b615f86ab079f50c79217747793cb8e185c0081f7bda19e2f5c",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 6196,
+      "seconds": 0.281
+    },
+    {
+      "file": "public/audio/fx/tech.wav",
+      "bytes": 11246,
+      "sha256": "4eed2a07b861da260f6419ea3a38239e5b660fca02ec209a4c7651c186e153a7",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 5601,
+      "seconds": 0.254
+    },
+    {
+      "file": "public/audio/fx/throw.wav",
+      "bytes": 16096,
+      "sha256": "88b7f6d8d8ee890d0c7dcaedfce7b788c8b265773f53d65c44e15e03e6d004a9",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 8026,
+      "seconds": 0.364
+    },
+    {
+      "file": "public/audio/fx/ultimate.wav",
+      "bytes": 56052,
+      "sha256": "1e5574b02de9b61ce23340010193fbdde13df75a49bae76cfb3de7f6f10bb17a",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 28004,
+      "seconds": 1.27
+    },
+    {
+      "file": "public/audio/fx/unlock.wav",
+      "bytes": 49612,
+      "sha256": "f3efd2c54cc58785aeac17346e5c572182167a203bf22daa72b3614b78e957b5",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 24784,
+      "seconds": 1.124
+    },
+    {
+      "file": "public/audio/fx/water.wav",
+      "bytes": 322416,
+      "sha256": "b0382544dd2dd44f62d57ade46204009e1fb0b759154a25846442f33f392148a",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 161186,
+      "seconds": 7.31
+    },
+    {
+      "file": "public/audio/fx/wind.wav",
+      "bytes": 322416,
+      "sha256": "009177d4f350a7b1eed5cde4e23b6bc15de09381fbd399b9917b9baa77405fed",
+      "role": "sound",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 161186,
+      "seconds": 7.31
+    },
+    {
+      "file": "public/audio/music/battle.wav",
+      "bytes": 4043370,
+      "sha256": "24d9d71e944762504c48275655eaa75c5f3ce24d5d3f2692bda4b1b4b0ec4b7d",
+      "role": "score",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 2021663,
+      "seconds": 91.685
+    },
+    {
+      "file": "public/audio/music/boss.wav",
+      "bytes": 2741224,
+      "sha256": "f3c97e8aa7b779268d863eb8df41ee77c7cb84b1c99bd06b69340d6a1967eab2",
+      "role": "score",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 1370590,
+      "seconds": 62.158
+    },
+    {
+      "file": "public/audio/music/final.wav",
+      "bytes": 2285630,
+      "sha256": "a3eb9080b45771e4972fde5c451300f0d5315e54669c22f2112b3aa1a02f31de",
+      "role": "score",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 1142793,
+      "seconds": 51.827
+    },
+    {
+      "file": "public/audio/music/menu.wav",
+      "bytes": 2646044,
+      "sha256": "1963120dbd3cc5cf0e583d5e9b16ccad464a2bb2af08697cebe0ffcbc20aeb60",
+      "role": "score",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 1323000,
+      "seconds": 60
+    },
+    {
+      "file": "public/audio/music/over.wav",
+      "bytes": 1114150,
+      "sha256": "338833e14f27f6dd1b0f6feede64619c7104a3e5365094116ec1ff39c33625bd",
+      "role": "score",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 557053,
+      "seconds": 25.263
+    },
+    {
+      "file": "public/audio/music/select.wav",
+      "bytes": 1138108,
+      "sha256": "a29a1e1c09d415833377cfa35e1a0803c293bd523efb234641a566463997ceca",
+      "role": "score",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 569032,
+      "seconds": 25.806
+    },
+    {
+      "file": "public/audio/music/victory.wav",
+      "bytes": 510116,
+      "sha256": "c0c9501306e06e520c8e67c173425a9566681810641e2961cf0360e6ccf0e823",
+      "role": "score",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "samples": 255036,
+      "seconds": 11.566
+    },
+    {
+      "file": "src/assets/dyes.json",
+      "bytes": 9414,
+      "sha256": "31224b628920ee7c5d4c907b43d2ba6d0713bd461ba907dbb26cd288bef9201a",
+      "role": "regions"
+    },
+    {
+      "file": "src/assets/regions.json",
+      "bytes": 113544,
+      "sha256": "577a473f19acd70007d672f04e882a0be001870c7f566512314eb3b95da05efa",
+      "role": "regions"
+    }
+  ]
+}

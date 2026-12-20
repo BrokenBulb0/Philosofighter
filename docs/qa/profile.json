@@ -1,0 +1,526 @@
+{
+  "environment": "Node / sharp / RGBA. No browser or presentation layer.",
+  "runtime": "v20.19.5",
+  "platform": "darwin",
+  "arch": "x64",
+  "frames": 12960,
+  "unit": "ms",
+  "bothBotsAndSimulation": {
+    "median": 0.033,
+    "p95": 0.268,
+    "p99": 0.519,
+    "max": 4.502,
+    "over60HzBudget": 0
+  },
+  "raster": {
+    "median": 1.332,
+    "p95": 4.509,
+    "p99": 6.814,
+    "max": 59.588,
+    "over60HzBudget": 7
+  },
+  "includingRaster": {
+    "median": 1.375,
+    "p95": 4.722,
+    "p99": 7.076,
+    "max": 64.09,
+    "over60HzBudget": 7
+  },
+  "loadStages": {
+    "median": 40.387,
+    "p95": 63.373,
+    "p99": 69.197,
+    "max": 69.197,
+    "over60HzBudget": 27
+  },
+  "peakSourceTextureBytes": 28545024,
+  "textures": 16,
+  "perStage": [
+    {
+      "stage": 0,
+      "ids": [
+        0,
+        7
+      ],
+      "palette": [
+        0,
+        1
+      ],
+      "contrast": false,
+      "debug": true,
+      "median": 1.192,
+      "p95": 4.659,
+      "p99": 9.997,
+      "max": 64.09,
+      "over60HzBudget": 2
+    },
+    {
+      "stage": 1,
+      "ids": [
+        1,
+        8
+      ],
+      "palette": [
+        1,
+        2
+      ],
+      "contrast": true,
+      "debug": false,
+      "median": 1.9,
+      "p95": 5.565,
+      "p99": 6.731,
+      "max": 13.096,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 2,
+      "ids": [
+        2,
+        9
+      ],
+      "palette": [
+        2,
+        3
+      ],
+      "contrast": false,
+      "debug": false,
+      "median": 0.987,
+      "p95": 4.062,
+      "p99": 5.446,
+      "max": 9.463,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 3,
+      "ids": [
+        3,
+        10
+      ],
+      "palette": [
+        3,
+        0
+      ],
+      "contrast": true,
+      "debug": false,
+      "median": 1.644,
+      "p95": 4.747,
+      "p99": 6.518,
+      "max": 18.721,
+      "over60HzBudget": 1
+    },
+    {
+      "stage": 4,
+      "ids": [
+        4,
+        11
+      ],
+      "palette": [
+        0,
+        1
+      ],
+      "contrast": false,
+      "debug": false,
+      "median": 1.069,
+      "p95": 3.482,
+      "p99": 4.894,
+      "max": 10.239,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 5,
+      "ids": [
+        5,
+        12
+      ],
+      "palette": [
+        1,
+        2
+      ],
+      "contrast": true,
+      "debug": true,
+      "median": 1.84,
+      "p95": 5.712,
+      "p99": 8.311,
+      "max": 19.602,
+      "over60HzBudget": 1
+    },
+    {
+      "stage": 6,
+      "ids": [
+        6,
+        13
+      ],
+      "palette": [
+        2,
+        3
+      ],
+      "contrast": false,
+      "debug": false,
+      "median": 0.824,
+      "p95": 3.062,
+      "p99": 4.395,
+      "max": 13.814,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 7,
+      "ids": [
+        7,
+        14
+      ],
+      "palette": [
+        3,
+        0
+      ],
+      "contrast": true,
+      "debug": false,
+      "median": 1.533,
+      "p95": 4.554,
+      "p99": 6.249,
+      "max": 14.648,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 8,
+      "ids": [
+        8,
+        15
+      ],
+      "palette": [
+        0,
+        1
+      ],
+      "contrast": false,
+      "debug": false,
+      "median": 0.858,
+      "p95": 3.78,
+      "p99": 6.605,
+      "max": 9.481,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 9,
+      "ids": [
+        9,
+        16
+      ],
+      "palette": [
+        1,
+        2
+      ],
+      "contrast": true,
+      "debug": false,
+      "median": 1.623,
+      "p95": 5.036,
+      "p99": 8.078,
+      "max": 10.069,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 10,
+      "ids": [
+        10,
+        17
+      ],
+      "palette": [
+        2,
+        3
+      ],
+      "contrast": false,
+      "debug": true,
+      "median": 1.587,
+      "p95": 7.261,
+      "p99": 11.367,
+      "max": 24.91,
+      "over60HzBudget": 1
+    },
+    {
+      "stage": 11,
+      "ids": [
+        11,
+        18
+      ],
+      "palette": [
+        3,
+        0
+      ],
+      "contrast": true,
+      "debug": false,
+      "median": 1.629,
+      "p95": 5.021,
+      "p99": 8.011,
+      "max": 9.516,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 12,
+      "ids": [
+        12,
+        19
+      ],
+      "palette": [
+        0,
+        1
+      ],
+      "contrast": false,
+      "debug": false,
+      "median": 0.902,
+      "p95": 3.841,
+      "p99": 7.477,
+      "max": 9.45,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 13,
+      "ids": [
+        13,
+        20
+      ],
+      "palette": [
+        1,
+        2
+      ],
+      "contrast": true,
+      "debug": false,
+      "median": 1.717,
+      "p95": 5.154,
+      "p99": 6.121,
+      "max": 8.483,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 14,
+      "ids": [
+        14,
+        21
+      ],
+      "palette": [
+        2,
+        3
+      ],
+      "contrast": false,
+      "debug": false,
+      "median": 0.754,
+      "p95": 3.147,
+      "p99": 4.679,
+      "max": 6.251,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 15,
+      "ids": [
+        15,
+        22
+      ],
+      "palette": [
+        3,
+        0
+      ],
+      "contrast": true,
+      "debug": true,
+      "median": 1.73,
+      "p95": 5.368,
+      "p99": 10.68,
+      "max": 13.857,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 16,
+      "ids": [
+        16,
+        23
+      ],
+      "palette": [
+        0,
+        1
+      ],
+      "contrast": false,
+      "debug": false,
+      "median": 0.874,
+      "p95": 3.222,
+      "p99": 4.453,
+      "max": 11.906,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 17,
+      "ids": [
+        17,
+        24
+      ],
+      "palette": [
+        1,
+        2
+      ],
+      "contrast": true,
+      "debug": false,
+      "median": 1.617,
+      "p95": 5.279,
+      "p99": 7.076,
+      "max": 30.408,
+      "over60HzBudget": 1
+    },
+    {
+      "stage": 18,
+      "ids": [
+        18,
+        25
+      ],
+      "palette": [
+        2,
+        3
+      ],
+      "contrast": false,
+      "debug": false,
+      "median": 0.999,
+      "p95": 3.535,
+      "p99": 5.509,
+      "max": 7.983,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 19,
+      "ids": [
+        19,
+        0
+      ],
+      "palette": [
+        3,
+        0
+      ],
+      "contrast": true,
+      "debug": false,
+      "median": 1.562,
+      "p95": 4.836,
+      "p99": 6.905,
+      "max": 9.897,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 20,
+      "ids": [
+        20,
+        1
+      ],
+      "palette": [
+        0,
+        1
+      ],
+      "contrast": false,
+      "debug": true,
+      "median": 0.901,
+      "p95": 4.429,
+      "p99": 6.722,
+      "max": 12.853,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 21,
+      "ids": [
+        21,
+        2
+      ],
+      "palette": [
+        1,
+        2
+      ],
+      "contrast": true,
+      "debug": false,
+      "median": 1.5,
+      "p95": 4.719,
+      "p99": 5.864,
+      "max": 7.896,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 22,
+      "ids": [
+        22,
+        3
+      ],
+      "palette": [
+        2,
+        3
+      ],
+      "contrast": false,
+      "debug": false,
+      "median": 0.905,
+      "p95": 4.88,
+      "p99": 7.906,
+      "max": 14.793,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 23,
+      "ids": [
+        23,
+        4
+      ],
+      "palette": [
+        3,
+        0
+      ],
+      "contrast": true,
+      "debug": false,
+      "median": 1.606,
+      "p95": 5.512,
+      "p99": 7.693,
+      "max": 19.166,
+      "over60HzBudget": 1
+    },
+    {
+      "stage": 24,
+      "ids": [
+        24,
+        5
+      ],
+      "palette": [
+        0,
+        1
+      ],
+      "contrast": false,
+      "debug": false,
+      "median": 0.935,
+      "p95": 3.085,
+      "p99": 5.42,
+      "max": 7.185,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 25,
+      "ids": [
+        25,
+        6
+      ],
+      "palette": [
+        1,
+        2
+      ],
+      "contrast": true,
+      "debug": true,
+      "median": 1.861,
+      "p95": 5.275,
+      "p99": 7.314,
+      "max": 12.56,
+      "over60HzBudget": 0
+    },
+    {
+      "stage": 26,
+      "ids": [
+        0,
+        7
+      ],
+      "palette": [
+        0,
+        1
+      ],
+      "contrast": false,
+      "debug": true,
+      "median": 1.05,
+      "p95": 3.39,
+      "p99": 4.102,
+      "max": 5.095,
+      "over60HzBudget": 0
+    }
+  ]
+}

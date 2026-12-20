@@ -1,0 +1,91 @@
+{
+  "vs": "Master",
+  "seeds": 2,
+  "offsets": [
+    0,
+    3,
+    7,
+    13,
+    19,
+    23
+  ],
+  "reports": [
+    {
+      "rank": "Novice",
+      "level": 0,
+      "reaction": 34,
+      "total": 624,
+      "wins": 9,
+      "losses": 615,
+      "ties": 0,
+      "winPct": 1.44,
+      "averageDamage": 273
+    },
+    {
+      "rank": "Student",
+      "level": 1,
+      "reaction": 24,
+      "total": 624,
+      "wins": 125,
+      "losses": 499,
+      "ties": 0,
+      "winPct": 20.03,
+      "averageDamage": 617
+    },
+    {
+      "rank": "Scholar",
+      "level": 2,
+      "reaction": 18,
+      "total": 624,
+      "wins": 194,
+      "losses": 430,
+      "ties": 0,
+      "winPct": 31.09,
+      "averageDamage": 713
+    },
+    {
+      "rank": "Master",
+      "level": 3,
+      "reaction": 13,
+      "total": 624,
+      "wins": 304,
+      "losses": 320,
+      "ties": 0,
+      "winPct": 48.72,
+      "averageDamage": 826
+    },
+    {
+      "rank": "Philosopher",
+      "level": 4,
+      "reaction": 9,
+      "total": 624,
+      "wins": 418,
+      "losses": 206,
+      "ties": 0,
+      "winPct": 66.99,
+      "averageDamage": 912
+    },
+    {
+      "rank": "Übermensch",
+      "level": 5,
+      "reaction": 6,
+      "total": 624,
+      "wins": 520,
+      "losses": 104,
+      "ties": 0,
+      "winPct": 83.33,
+      "averageDamage": 974
+    },
+    {
+      "rank": "Abyss",
+      "level": 6,
+      "reaction": 4,
+      "total": 624,
+      "wins": 587,
+      "losses": 37,
+      "ties": 0,
+      "winPct": 94.07,
+      "averageDamage": 1018
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+node_modules
+dist
+build/
+.DS_Store
+.env*
+*.log
+.sites-runtime/
+coverage/
+artifacts/
+*.zip
+.openai/
+*.bundle
+preview/
+release/
