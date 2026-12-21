@@ -13,34 +13,16 @@ html,body{height:100%;margin:0;background:#070512;color:#ffeaa8;overflow:hidden;
 body{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);touch-action:none;user-select:none;-webkit-user-select:none}
 canvas{display:block;image-rendering:pixelated;image-rendering:crisp-edges;outline:0;touch-action:none;max-width:100%}
 #loading{font:700 14px monospace;position:absolute;letter-spacing:3px;text-align:center;padding:12px}
-#touch{display:none;flex-shrink:0;justify-content:space-between;align-items:center;width:min(100%,800px);height:clamp(115px,26dvh,198px);padding:3px 6px;gap:4px}
-body.touch #touch{display:flex}
-#touch div{display:grid;gap:3px;height:100%;align-content:center}
-#arrows{grid-template-columns:repeat(3,1fr);width:34%;grid-template-rows:repeat(3,30%)}
-#middle{width:11%;grid-template-rows:repeat(3,30%)}
-#punches{grid-template-columns:repeat(4,1fr);width:52%;grid-template-rows:repeat(3,30%)}
-button{background:#231a41;color:#fff3d9;min-width:0;font:700 clamp(10px,2.5vw,15px) monospace;border:1px solid #745884;box-shadow:inset 0 -3px #130b27;touch-action:none;border-radius:4px;padding:0}
-button:active,button.held{border-color:#ffeeaf;background:#ba3d53}
-#arrows button{font-size:20px}
-#touch button[data-act]{color:#ffc65f}
+#game{flex-shrink:0;z-index:1}
+#loading{z-index:3;pointer-events:none}
+#touch{display:none;position:absolute;pointer-events:none;touch-action:none;isolation:isolate}
+#deck{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+body.touch #game{position:absolute}
+body.touch #touch{display:block}
+#touch button{position:absolute;background:transparent;color:transparent;border:none;outline:none;cursor:pointer;pointer-events:auto;touch-action:none;padding:0;margin:0;font-size:0;line-height:0;appearance:none;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
+#touch button:focus-visible{outline:2px solid #ffea92;outline-offset:-4px}
+#touch button[hidden]{display:none}
 .sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
-#game{flex-shrink:0}
-#touch button{background:#24193e;box-shadow:inset 0 2px #573864,inset 0 -4px #120b27;border:1px solid #694573;border-radius:2px;text-shadow:1px 1px #100716}
-#touch #arrows button{background:#161331;border-color:#3c4669;box-shadow:inset 0 2px #2a3454,inset 0 -4px #100922;color:#83f6f5}
-#touch #punches button:nth-child(4n){color:#ffd379;border-color:#a46154}
-#touch #middle button{color:#ffe197;background:#521e41;box-shadow:inset 0 2px #983c50,inset 0 -4px #300b24}
-#touch #arrows button:active,#touch #arrows button.held,#touch button:active,#touch button.held,#touch #middle button:active,#touch #middle button.held{border-color:#fff3b7;background:#ac354d;color:#fffbea;box-shadow:inset 0 3px #702040}
-body.rails canvas{margin-bottom:56px}
-body.rails #touch{display:contents}
-body.rails #touch div{position:fixed;width:calc(var(--rail) - 7px);height:min(60dvh,207px);top:50%;transform:translateY(-50%)}
-body.rails #arrows{left:calc(env(safe-area-inset-left) + 3px)}
-body.rails #punches{right:calc(env(safe-area-inset-right) + 3px)}
-body.rails #touch #middle{height:50px;top:auto;bottom:calc(env(safe-area-inset-bottom) + 2px);left:50%;width:min(38%,265px);transform:translateX(-50%);grid-template-columns:repeat(3,1fr);grid-template-rows:1fr}
-body.rails #touch button{font-size:clamp(9px,1.65vw,14px)}
-body.rails #touch #arrows button{font-size:18px}
-@media(orientation:landscape) and (max-height:560px) and (min-width:552px){
- body.touch:not(.playing) #touch{display:none}
-}
 </style>
 </head>
 <body>
@@ -48,6 +30,6 @@ body.rails #touch #arrows button{font-size:18px}
 <canvas id="game" width="320" height="180" tabindex="0" aria-describedby="guide" aria-label="PHILOSOFIGHTER"></canvas>
 <div id="guide" class="sr">Enter to start. Use arrows to navigate and Esc to pause. Player one uses WASD, J K L, U I O, H for arts, N to throw, M to counter, Y for super and P for ultimate. Press F11 for fullscreen.</div>
 <div id="state" class="sr" role="status" aria-live="polite"></div>
-<div id="touch"><div id="arrows"></div><div id="middle"></div><div id="punches"></div></div>
+<div id="touch"><canvas id="deck" aria-hidden="true"></canvas><div id="navKeys"></div><div id="arrows"></div><div id="middle"></div><div id="punches"></div></div>
 <script type="module" src="/src/main.ts"></script>
 </body></html>

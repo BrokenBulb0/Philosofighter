@@ -33,6 +33,8 @@ export type Problem =
   | 'sync'
   | 'full'
   | 'offline'
+  | 'direct'
+  | 'signal'
   | 'unsupported'
   | 'assets'
 export type ServerMessage =

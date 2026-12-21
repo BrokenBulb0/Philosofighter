@@ -35,6 +35,9 @@ function scripts() {
     const html = upload ? request(home).toString() : readFileSync('release/PHILOSOFIGHTER.html', 'utf8')
     const source = [...html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)].map((match) => match[1])
     assert.equal(source.length, 2)
+    assert.ok(html.includes('Michelle Bu and Eric Zhang'))
+    const peer = JSON.parse(source[0].replace('window.PHILO_FILES=', ''))['net/peerjs.min.js']
+    assert.ok(readAsset(peer, 'application/javascript').equals(readFileSync('public/net/peerjs.min.js')))
     if (upload) {
       const map = JSON.parse(source[0].replace('window.PHILO_FILES=', ''))
       const assets = JSON.parse(readFileSync('ASSET_MANIFEST.json', 'utf8')).files.filter(
@@ -98,6 +101,9 @@ class Host {
   relList = { supports: () => true }
   children = []
   setPointerCapture() {}
+  setAttribute(k, v) {
+    this[k] = v
+  }
   appendChild(child) {
     child.parentElement = this
     this.children.push(child)
@@ -116,7 +122,8 @@ class Host {
       getImageData: () => ({ data: buffer }),
       createImageData: (w, h) => ({ data: new Uint8ClampedArray(w * h * 4) }),
       putImageData: (im) => {
-        canvasPixels = im.data
+        if (this.id === 'deck') this.rgba = im.data
+        else canvasPixels = im.data
       },
     }
   }
@@ -358,6 +365,17 @@ is('pause')
 pads.push({ connected: true, id: 'Pad B', buttons: [{ pressed: true }], axes: [0, 0] })
 run(1)
 is('fight')
+// Change from the controller to a real multi-contact input sequence on the
+// compiled build. We supply DOM events and the CSS geometry, not a browser.
+target.navigator.maxTouchPoints = 5
+target.innerWidth = 390
+target.innerHeight = 780
+target.dispatch('resize')
+run(2)
+assert.equal(elements.deck.rgba.length, 390 * 780 * 4)
+assert.equal(elements.arrows.children[5].hidden, false)
+assert.equal(elements.navKeys.children[0].hidden, true)
+assert.equal(elements.punches.children[7]['aria-label'], 'Arte potenciado · 25 Logos')
 assert.equal(elements.arrows.children.length, 9)
 assert.equal(elements.punches.children.length, 12)
 const right = elements.arrows.children[5],
@@ -377,11 +395,49 @@ assert.equal(state().keys[0], 1024)
 art.dispatch('lostpointercapture', { pointerId: 7 })
 run()
 assert.equal(state().keys[0], 0)
+const ex = elements.punches.children[7]
+ex.dispatch('pointerdown', { pointerId: 8 })
+ex.dispatch('pointerup', { pointerId: 8 })
+ex.dispatch('lostpointercapture', { pointerId: 8 })
+run()
+assert.equal(state().keys[0], 1024 | 65536, 'one tap sends an empowered art')
+run()
+assert.equal(state().keys[0], 0)
+right.dispatch('pointerdown', { pointerId: 5 })
+over = undefined
+right.dispatch('pointermove', { pointerId: 5, clientX: 1000, clientY: 1200 })
+run()
+assert.equal(state().keys[0], 0, 'moving outside releases the direction')
+right.dispatch('pointerup', { pointerId: 5 })
+right.dispatch('pointerdown', { pointerId: 6 })
+art.dispatch('pointerdown', { pointerId: 7 })
+run()
+assert.equal(state().keys[0], 2 | 1024)
+target.innerWidth = 844
+target.innerHeight = 390
+target.dispatch('resize')
+run()
+assert.equal(state().keys[0], 0, 'rotation clears contacts')
+assert.equal(elements.deck.rgba.length, 844 * 390 * 4)
+assert.ok(parseInt(elements.screen.style.left) > 120)
 elements.middle.children[0].dispatch('pointerdown', { pointerId: 2 })
 is('pause')
 run(6)
+assert.equal(elements.arrows.children[5].hidden, true)
+assert.equal(elements.navKeys.children[9].hidden, false)
+elements.navKeys.children[9].dispatch('pointerdown', { pointerId: 9, pointerType: 'touch' })
+elements.navKeys.children[9].dispatch('pointerup', { pointerId: 9, pointerType: 'touch' })
+is('fight')
+target.navigator.maxTouchPoints = 0
+target.innerWidth = 960
+target.innerHeight = 540
+target.dispatch('resize')
+run(2)
+push('Escape')
+is('pause')
 elements.screen.dispatch('pointerdown', { clientX: 163, clientY: 64, button: 0 })
 is('fight')
+console.log('Phone controller: slide, two fingers, EX tap, cancel, rotation, pause and touch navigation OK')
 push('Escape')
 is('pause')
 push('ArrowUp')

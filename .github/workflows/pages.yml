@@ -89,3 +89,7 @@ jobs:
         env:
           PF_URL: ${{ needs.publish.outputs.page_url }}
         run: npm run e2e
+      - name: Test a shared link and a WebRTC duel between two mobile Chromium browsers
+        env:
+          PF_URL: ${{ needs.publish.outputs.page_url }}
+        run: npm run e2e:mobile

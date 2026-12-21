@@ -3,7 +3,13 @@ import { readFileSync } from 'node:fs'
 import { setTimeout as pause } from 'node:timers/promises'
 import { fileURLToPath } from 'node:url'
 
-const paths = ['art/portraits.png', 'art/spirits/0.png', 'audio/music/menu.wav', 'audio/dragon/debate.wav']
+const paths = [
+  'art/portraits.png',
+  'art/spirits/0.png',
+  'audio/music/menu.wav',
+  'audio/dragon/debate.wav',
+  'net/peerjs.min.js',
+]
 const assets = JSON.parse(readFileSync(new URL('../ASSET_MANIFEST.json', import.meta.url), 'utf8')).files
 const expected = new Map(assets.map((a) => [a.file.slice('public/'.length), a.sha256]))
 

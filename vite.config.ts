@@ -1,7 +1,17 @@
 import { defineConfig } from 'vite'
+import { readFileSync } from 'node:fs'
+const notices = readFileSync(new URL('./docs/PEERJS-LICENSES.txt', import.meta.url), 'utf8')
 
 export default defineConfig(({ isSsrBuild }) => ({
   base: './',
+  plugins: [
+    {
+      name: 'network-licenses',
+      transformIndexHtml(html) {
+        return html.replace('</head>', () => '<!--\n' + notices + '\n-->\n</head>')
+      },
+    },
+  ],
   build: {
     target: 'es2022',
     // The Node host serves dist/ directly. A second copy of each atlas and WAV

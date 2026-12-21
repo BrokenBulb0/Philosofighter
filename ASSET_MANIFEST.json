@@ -1,6 +1,6 @@
 {
   "title": "PHILOSOFIGHTER",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "build": "npm run assets",
   "provenance": [
     "LICENSES.md",
@@ -32,6 +32,7 @@
     "announcer": 15,
     "sound": 38,
     "score": 7,
+    "network": 1,
     "regions": 2
   },
   "sources": {
@@ -1984,6 +1985,12 @@
       "bits": 16,
       "samples": 255036,
       "seconds": 11.566
+    },
+    {
+      "file": "public/net/peerjs.min.js",
+      "bytes": 86948,
+      "sha256": "7604d8c31bec4f134b0d15c2d80b1d095ea18af005354f439f14291fcd7b4168",
+      "role": "network"
     },
     {
       "file": "src/assets/dyes.json",

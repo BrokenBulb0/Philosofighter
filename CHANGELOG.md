@@ -41,3 +41,10 @@ Atlas compactos, animaciones de invocación, efectos de agarre, choque y fase, p
 - Publicador de macOS con acceso web asistido de GitHub CLI, comprobación de identidad antes de enviar y recuperación ante el rechazo de permisos de Actions. Conserva el mismo commit en el reintento.
 - El servidor utiliza los recursos públicos de la versión web y evita duplicar los gráficos y el audio durante la compilación.
 - Los resultados y bloqueos de esta edición están en [QA_REPORT.md](QA_REPORT.md). La publicación pública sigue pendiente.
+
+## 0.9.1 · 20 de diciembre de 2026
+
+- Pruebas de navegador en TypeScript y regresión del argumento de espera que causó el fallo de la primera publicación.
+- Mando táctil de píxeles, controles por orientación, guardia central, gestos simultáneos, EX con un toque y costes de Logos.
+- Invitaciones privadas desde GitHub Pages con WebRTC y PeerJS. Botones para compartir, copiar, aceptar y rechazar. Código manual, reconexión del invitado y revancha.
+- Verificación del archivo de PeerJS, sus avisos de licencia y el flujo móvil de dos navegadores. El publicador guarda los fallos de Actions y distingue el resultado de la validación posterior al despliegue.

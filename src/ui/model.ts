@@ -63,12 +63,14 @@ export type Key =
   | 'more'
 export const labels: Record<string, Pair> = {
   difficulty: ['Difficulty', 'Dificultad'],
-  online: ['Online', 'En línea'],
+  online: ['Online 1v1', '1v1 en línea'],
   network: ['Online', 'En línea'],
   lobby: ['Online room', 'Sala en línea'],
   onlineExit: ['Leave room', 'Salir de sala'],
-  create: ['Create room', 'Crear sala'],
-  join: ['Join room', 'Entrar en sala'],
+  create: ['Invite a friend', 'Invitar a un amigo'],
+  join: ['Enter a code', 'Ingresar código'],
+  acceptDuel: ['Accept 1v1', 'Aceptar 1v1'],
+  dismissDuel: ['Decline', 'Rechazar'],
   casual: ['Casual match', 'Partida casual'],
   server: ['Server address', 'Servidor'],
   classroom: ['Choose lesson', 'Elige una lección'],

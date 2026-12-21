@@ -77,7 +77,7 @@ El jefe pierde integridad al cruzar dos tercios y un tercio de su vida. La arena
 - **Torneo** admite cuatro u ocho puestos locales y eliminación directa. **Versus local** usa dos esquemas de entrada en el mismo equipo.
 - **Práctica** incluye un rival manipulable, historial, cajas, daño, ventaja, grabación de diez segundos y cuatro rutas comprobadas contra el plantel. **Retos filosóficos** plantea una misión por escuela.
 - **Filosopedia** abre inicialmente cuatro fichas. Encontrar escuelas y desbloquear secretos amplía el archivo. Hay 25 fichas históricas. El Vacío pertenece a la ficción.
-- **En línea** ofrece códigos privados, invitación, cola casual, latencia, reconexión y revancha acordada cuando hay servidor. La versión pública necesita un anfitrión WebSocket externo a Pages.
+- **1v1 en línea** ofrece invitación privada por enlace o código, latencia, reconexión y revancha acordada. WebRTC permite jugar entre dos navegadores desde Pages. La cola casual y el alojamiento dedicado utilizan WebSocket.
 
 ## Dirección visual y sonora
 

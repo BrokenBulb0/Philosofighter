@@ -50,13 +50,14 @@ function checksum(file: string) {
         : file.includes('arts/')
           ? 'techniques'
           : 'announcer'
-  } else if (file.endsWith('/atlas.json')) role = 'metadata'
+  } else if (file === 'public/net/peerjs.min.js') role = 'network'
+  else if (file.endsWith('/atlas.json')) role = 'metadata'
   return { file, bytes: bytes.length, sha256, role, ...meta }
 }
 function assets(root: string) {
   return readdirSync(root, { recursive: true })
     .map((path) => root + '/' + String(path).replaceAll('\\', '/'))
-    .filter((path) => /\.(png|json|wav)$/.test(path))
+    .filter((path) => /\.(png|json|wav)$/.test(path) || path === 'public/net/peerjs.min.js')
 }
 const raw = [...assets('art/original'), ...assets('public'), 'src/assets/regions.json', 'src/assets/dyes.json']
 const files = raw.sort().map(checksum)
@@ -64,6 +65,7 @@ const byFile = new Set(raw)
 const requireAsset = (file: string) => {
   if (!byFile.has('public/' + file)) throw Error('Missing asset ' + file)
 }
+requireAsset('net/peerjs.min.js')
 for (const s of schools) {
   requireAsset('art/spirits/' + s.id + '.png')
   requireAsset('audio/arts/' + s.id + '.wav')

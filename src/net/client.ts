@@ -10,6 +10,7 @@ import {
   grace,
 } from './protocol'
 import { Timeline } from './timeline'
+import { browserDial, directPrefix } from './direct'
 
 export type NetState =
   | 'idle'
@@ -75,7 +76,7 @@ export class Link {
   }
   constructor(
     private hooks: NetHooks = empty,
-    private dial: Dial = (url) => new WebSocket(url),
+    private dial: Dial = browserDial,
     private now = () => performance.now(),
   ) {}
   private change(state: NetState) {
@@ -252,7 +253,8 @@ export class Link {
       this.connect()
       return
     }
-    if (this.socket && time - this.lastMessage > 9000) {
+    const connecting = this.address.startsWith(directPrefix) && this.socket?.readyState === 0
+    if (this.socket && time - this.lastMessage > (connecting ? 20000 : 9000)) {
       this.lost()
       return
     }

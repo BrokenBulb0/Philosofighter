@@ -85,6 +85,7 @@ describe('Academy', () => {
     expect(binding(a, B.LP)).toBe('Z')
     a.device = 'touch'
     expect(binding(a, B.LP)).toBe('LP')
+    expect(binding(a, B.Art | B.Ex)).toBe('EX')
     a.device = 'pad'
     expect(binding(a, B.Ex | B.Art)).toBe('RT + LB')
     a.academy.lesson = 10

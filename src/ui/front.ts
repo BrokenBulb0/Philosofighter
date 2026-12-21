@@ -43,8 +43,8 @@ export const summaries: Record<Item, Pair> = {
     'Reta a un amigo en este equipo con dos mandos o un solo teclado.',
   ],
   online: [
-    'Join a friend by code or find a rival on an arena server.',
-    'Usa un código de sala o busca rival en un servidor de juego.',
+    'Invite a friend with a link or enter a private room code.',
+    'Envía un enlace para un duelo o entra con el código de tu amigo.',
   ],
   academy: [
     'Learn to block, counter and land your first combo, step by step.',
@@ -319,7 +319,7 @@ function preview(s: Surface, a: Arcade, mode: Item) {
       detail = 'P1   VS   P2'
       break
     case 'online':
-      detail = a.t('Private / Casual', 'Privada / Casual')
+      detail = a.t('Invite / Join', 'Invitar / Entrar')
       break
     case 'academy':
       detail = completedLessons(a.save.lessons) + ' / ' + lessons.length + '   ' + a.t('Lessons', 'Lecciones')

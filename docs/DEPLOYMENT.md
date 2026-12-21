@@ -54,7 +54,7 @@ Si la verificación posterior falla, abre la consola de Actions y comprueba el �
 
 ## Servidor de partidas
 
-GitHub Pages sirve el cliente estático. Las salas requieren un proceso Node con conexiones WebSocket persistentes. El juego permite jugar en local sin contratar un servidor. La configuración inicial deja el servicio vacío al abrir el archivo o una página `github.io` sin dirección configurada.
+GitHub Pages sirve el cliente estático con duelos privados mediante WebRTC. Por defecto en `github.io` y en archivo local, el primer jugador mantiene la sala en su navegador. [PeerJS Cloud](https://peerjs.com/client/getting-started) coordina el encuentro y se usa un servidor STUN de Google. No se incluye servicio TURN. Para redes restrictivas, emparejamiento casual o una autoridad independiente de los jugadores, instala el servicio Node. En alojamientos propios también se puede elegir **DIRECT** desde **Servidor**.
 
 ```sh
 npm ci
@@ -74,3 +74,9 @@ Para exponerlo en Internet, conecta un proxy con certificado TLS a `/arena`, per
 Configura en el repositorio la variable de Actions `VITE_ARENA_URL` con la dirección real `wss://tu-servidor/arena` y vuelve a desplegar. También puedes escribirla en **En línea → Servidor**. La dirección se incorpora al enlace de invitación y debe ser pública. Evita incluir secretos. Para páginas HTTPS se exige WSS. El servicio de desarrollo de Vite y el proceso de salas son independientes.
 
 Para el lanzamiento público de red quedan por medir carga concurrente, reconexión tras suspensión móvil y calidad bajo pérdida o latencia real. El modo casual requiere dos participantes. La versión actual no ofrece cuentas, clasificación persistente ni migración entre servidores.
+
+## Validación desde el teléfono
+
+La prueba `npm run e2e:mobile` usa dos procesos de Chromium con perfiles de móvil, un enlace capturado localmente, señalización controlada por Playwright y canales de datos WebRTC del navegador. En local sirve los archivos de `dist/` desde rutas simuladas. Con `PF_URL` abre la página pública. El último trabajo de Actions la ejecuta después de la comprobación de escritorio. El servicio de señalización externo y dos dispositivos físicos necesitan verificación aparte.
+
+Cuando Actions comunica un fallo, el publicador intenta guardar las últimas 140 líneas de los pasos fallidos en `artifacts/gh-ID.log`, fuera del repositorio. Si el despliegue ya ha pasado y falla una prueba posterior, verifica de nuevo la revisión de Pages y muestra la advertencia junto a la URL.

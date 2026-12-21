@@ -67,7 +67,24 @@ Prueba **Aporia** de la escuela socrática contra un proyectil. Busca una trampa
 | Academia y retos | **R** vuelve al inicio del ejercicio. |
 | Diagnóstico | **F1** muestra el estado disponible del motor. **F11** solicita pantalla completa cuando el navegador lo permite. |
 
-En móvil, coloca la pantalla en horizontal para dejar espacio a los pulgares. Puedes deslizar sobre la cruceta y tocar otro botón a la vez. Los controles táctiles de combate corresponden a J1. El menú de opciones permite reducir destellos y vibración visual, subir el contraste y separar música, efectos y voz.
+## Mando en el celular
+
+La opción **Opciones → Controles táctiles → Auto** detecta las pantallas táctiles. También se puede activar a mano. Los botones de menú y los de combate cambian según la pantalla. Toca el elemento que quieras elegir o navega con las flechas y pulsa **OK**. **?** abre la ayuda y **C** cambia de color o de página.
+
+![Mando en horizontal](images/touch.png)
+
+| Control | Uso |
+| --- | --- |
+| Cruceta | Desliza el pulgar hacia una dirección o diagonal. El centro ◆ mantiene la guardia. Atrás y abajo sirve para cubrirse agachado. |
+| LP, MP, HP | Puño ligero, medio y fuerte. |
+| LK, MK, HK | Patada ligera, media y fuerte. |
+| ART y EX | Arte según dirección. EX combina arte y potenciador en un solo toque. Con menos de 25 Logos sale la versión normal. |
+| GR y CTR | Agarre o escape y contraataque. |
+| SP y ULT | Súper con 50 Logos y definitiva con 100. Las teclas cambian de color al disponer del recurso. |
+| DASH y T | Impulso y provocación. |
+| II y las cuatro esquinas | Pausa o menú de salida en línea. El botón de pantalla completa aparece si el navegador lo admite. |
+
+En [vertical](images/phone.png) el mando queda debajo de la imagen. Al girar el teléfono, levanta los dedos y vuelve a apoyarlos. El modo local de dos jugadores sigue necesitando un segundo mando o teclado. En línea cada uno juega con su propio teléfono.
 
 ## Pasar del archivo local a la web
 
@@ -81,6 +98,13 @@ La clave solo contiene progreso de juego. El volumen, los controles y el servido
 
 ## Partidas en red
 
-En **En línea**, selecciona **Crear sala** o **Partida casual**. Confirma tu escuela. En la espera de una sala, usa **Intro** para compartir el enlace o comunica el código de seis caracteres. El otro jugador puede elegir **Entrar en sala**. Cada participante controla su lado con las órdenes locales de J1. Ambos deben votar la revancha. Salir de la pestaña puede interrumpir el combate y da un margen de reconexión. Usa **Salir de sala** si quieres abandonarlo.
+1. En la página del juego abre **1v1 en línea → Invitar a un amigo**. Elige tu escuela. Al confirmar la sala aparecerá un código de seis caracteres.
+2. Toca **Compartir** para elegir una aplicación de tu teléfono o usa **Copiar enlace**. El juego no elige destinatarios. Conserva esta pestaña abierta. Si abres un archivo local, comparte el código.
+3. Tu rival abre el enlace, toca el título, pulsa **Aceptar 1v1** y confirma su luchador. También puede abrir la misma versión del juego y usar **Ingresar código**. No se establece conexión por el mero hecho de abrir el enlace.
+4. El duelo empieza cuando se hayan cargado ambos juegos. Cada participante usa su mando habitual, incluso si ocupa el lado derecho. Los dos deben votar la revancha. **II → Abandonar** cierra la sala.
 
-El cliente de GitHub Pages necesita una dirección WSS en **Servidor** si el proyecto no se compiló con una. Puedes seguir usando todos los modos locales sin ese servicio. Para montar un punto de encuentro consulta [despliegue](DEPLOYMENT.md).
+![Ejemplo de invitación. El código es ilustrativo](images/invite.png)
+
+**Conexión directa.** En GitHub Pages, sin un servidor configurado, se usa [PeerJS](https://peerjs.com/client/getting-started) para presentar los navegadores. El juego emplea un canal WebRTC de datos y el navegador que invita resuelve el combate. El otro jugador puede conocer tu dirección IP. Comparte el enlace solo con personas de confianza. El juego no solicita cámara ni micrófono. La pestaña anfitriona debe permanecer abierta. Una sala vacía caduca a los cinco minutos. Hay un margen de 30 segundos para volver durante el duelo, aunque el sistema móvil puede cerrar la pestaña.
+
+**Si no conecta.** Comprueba que ambos tengan la misma versión, abre el enlace en un navegador normal y vuelve a intentar con otra red. Las redes que impiden WebRTC directo pueden requerir un [servidor WebSocket](DEPLOYMENT.md#servidor-de-partidas). Para usarlo, introduce su URL WSS en **Servidor**. Elige el mismo servidor para entrar por código. La dirección se incluye en las invitaciones y se muestra antes de aceptar. No introduzcas contraseñas ni tokens. Escribe **DIRECT** para volver a WebRTC o deja vacío para restaurar el valor predeterminado. **Partida casual** requiere un servidor y un segundo jugador real.

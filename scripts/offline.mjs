@@ -12,8 +12,9 @@ mkdirSync(directory, { recursive: true })
 // Keep all original bytes, including the edited English voice recordings.
 for (const name of readdirSync(root, { recursive: true }).sort()) {
   const path = name.replaceAll('\\', '/')
-  if (!/\.(wav|png)$/i.test(path)) continue
-  const mime = path.endsWith('.wav') ? 'audio/wav' : 'image/png'
+  const peer = path === 'net/peerjs.min.js'
+  if (!peer && !/\.(wav|png)$/i.test(path)) continue
+  const mime = peer ? 'application/javascript' : path.endsWith('.wav') ? 'audio/wav' : 'image/png'
   const bytes = readFileSync(root + name)
   files[path] = 'data:' + mime + ';base64,' + bytes.toString('base64')
   if (/^(audio\/(music|arts|fx)|art\/spirits)\//.test(path)) {

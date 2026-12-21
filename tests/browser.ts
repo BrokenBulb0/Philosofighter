@@ -1,3 +1,5 @@
+import { screen as waitForScreen, checkPage, inspect } from './screen'
+import type { Screen } from '../src/ui/model'
 import { chromium } from 'playwright-core'
 import { strict as assert } from 'node:assert'
 import { pathToFileURL } from 'node:url'
@@ -11,13 +13,9 @@ const browser = await chromium.launch({
 })
 try {
   for (const backend of ['2d', 'webgl']) {
-    const errors = []
+    const errors: string[] = []
     const tab = await browser.newPage({ viewport: { width: 960, height: 540 }, locale: 'es-ES' })
-    tab.setDefaultTimeout(16000)
-    tab.on('pageerror', (e) => errors.push(e.message))
-    tab.on('response', (r) => {
-      if (!r.ok()) errors.push(String(r.status()) + ' ' + r.url())
-    })
+    checkPage(tab, errors)
     const root = new URL(process.env.PF_URL || pathToFileURL(resolve('release/PHILOSOFIGHTER.html')).href)
     if (process.env.PF_URL && !root.pathname.endsWith('/') && !root.pathname.endsWith('.html'))
       root.pathname += '/'
@@ -25,9 +23,9 @@ try {
     root.searchParams.set('canvas', backend)
     if (process.env.GITHUB_SHA) root.searchParams.set('pf', process.env.GITHUB_SHA)
     await tab.goto(root.href)
-    const screen = (n) => tab.waitForFunction((name) => window.__philo?.().screen === name, name)
-    const state = () => tab.evaluate(() => window.__philo())
-    const tap = async (key) => {
+    const screen = (target: Screen) => waitForScreen(tab, target)
+    const state = () => inspect(tab)
+    const tap = async (key: string) => {
       await tab.keyboard.press(key)
       await tab.waitForTimeout(65)
     }
@@ -88,7 +86,7 @@ try {
     await tap('Escape')
     await screen('fight')
     await tab.waitForFunction((t) => window.__philo().frame > t + 3, frame)
-    console.log('Browser', backend, await state())
+    console.log('Browser', backend, 'pause and resume passed', (await state()).frame)
     assert.deepEqual(errors, [])
     await tab.close()
   }

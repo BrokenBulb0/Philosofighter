@@ -4,6 +4,16 @@
 
 ![Eclipse sobre el Ágora. Pantalla de inicio de PHILOSOFIGHTER](docs/images/title.png)
 
+[Jugar en GitHub Pages](https://brokenbulb0.github.io/Philosofighter/) · [Estado de publicación](https://github.com/BrokenBulb0/Philosofighter/actions/workflows/pages.yml)
+
+## Desde el celular
+
+El mando aparece automáticamente. En horizontal, desliza el pulgar izquierdo sobre la cruceta y usa el derecho para atacar. En vertical, los controles quedan debajo. **ART** elige la técnica según la dirección. **EX** intenta potenciarla con 25 de Logos. **II** abre el menú.
+
+![Combate en horizontal con cruceta, guardia y seis golpes normales](docs/images/touch.png)
+
+Para desafiar a otra persona, abre **1v1 en línea → Invitar a un amigo**. Elige tu escuela, espera a que aparezca el código y toca **Compartir** o **Copiar enlace**. Mantén la partida abierta. Tu rival abre el enlace, elige **Aceptar 1v1** y selecciona su escuela. Si no hay enlace, puede emplear **Ingresar código**. [Detalles, privacidad y límites de conexión](docs/CONTROLS.md#partidas-en-red).
+
 ## Primera partida
 
 En la edición descargable, abre **`release/PHILOSOFIGHTER.html`** directamente. Es un archivo autónomo. Los recursos están integrados. En un clon del proyecto, sigue la sección de compilación.
@@ -21,7 +31,7 @@ En la edición descargable, abre **`release/PHILOSOFIGHTER.html`** directamente.
 
 - 20 escuelas iniciales, cinco guardianes y El Vacío. Cada escuela ofrece cuatro artes, un súper, una definitiva y una pasiva. Los retratos históricos son estáticos. Los combatientes son representaciones ficticias originales, con vestuario propio.
 - 27 arenas, cuatro paletas por combatiente, 16 lecciones, 26 retos, demostraciones interactivas, práctica con grabación, cuatro rutas de combo y siete dificultades.
-- Arcade de cinco capítulos, supervivencia, versus local, torneos de cuatro u ocho, duelo rápido, 25 entradas históricas y un servidor de partidas por WebSocket. Las salas en línea requieren un servicio Node activo.
+- Arcade de cinco capítulos, supervivencia, versus local, torneos de cuatro u ocho, duelo rápido, 25 entradas históricas y un servidor de partidas por WebSocket. Los duelos privados también funcionan por WebRTC. El emparejamiento casual utiliza el servidor Node.
 - Música de ocho bits, siete pistas, 156 señales de técnicas, 38 efectos y ambientes, 15 intervenciones en inglés de [VoiceBosch / SoundBiter](https://freesound.org/people/SoundBiterSFX/sounds/730453/) editadas para el juego bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). El idioma de los textos se ajusta por separado.
 - Teclado, mandos de mapeo estándar, controles multitáctiles, contraste, reducción de destellos y ajustes de pantalla. Cada origen del navegador guarda su propio progreso. En **Opciones → Transferir progreso** puedes llevar tus logros del archivo local a la página web mediante una clave.
 
@@ -47,7 +57,7 @@ Abre `http://127.0.0.1:5173/`. Para generar la entrega y ejecutar la batería si
 
 En el Mac del propietario, **Comprobar GitHub.command** consulta solo la identidad y el acceso al repositorio. **Publicar en GitHub.command** utiliza la sesión de GitHub CLI del Mac y, si hace falta, pide iniciar sesión en el navegador. La guía de [despliegue](docs/DEPLOYMENT.md) detalla cómo se conserva el historial.
 
-La ubicación prevista para el proyecto es `https://brokenbulb0.github.io/Philosofighter/`. Verifica la entrega en [Actions](https://github.com/BrokenBulb0/Philosofighter/actions) y [Pages](https://github.com/BrokenBulb0/Philosofighter/settings/pages). La existencia del repositorio por sí sola no confirma una publicación.
+La dirección de proyecto de GitHub Pages es `https://brokenbulb0.github.io/Philosofighter/`. Verifica la entrega en [Actions](https://github.com/BrokenBulb0/Philosofighter/actions) y [Pages](https://github.com/BrokenBulb0/Philosofighter/settings/pages). La existencia del repositorio por sí sola no confirma una publicación.
 
 ## Desarrollo y pruebas
 
@@ -56,6 +66,7 @@ La ubicación prevista para el proyecto es `https://brokenbulb0.github.io/Philos
 | `npm run verify` | Tipos, Vitest, compilación, ejecución de tres distribuciones con el anfitrión de Node y simulación local de publicación. |
 | `npm run assets` | Reconstruye retratos derivados, atlas, escenarios, audio, fichas y manifiesto. Conserva las tomas de voz editadas. |
 | `npm run test:sheets` | Compara cada recorte del atlas con su dibujo de origen. |
+| `npm run screens:mobile` | Genera los controles en ocho tamaños y las invitaciones en ambos idiomas. |
 | `npm run screens` | Dibuja escenas reproducibles en `artifacts/`. |
 | `npm run balance -- 12 3` | Simula todos los cruces ordenados en Maestro con 12 semillas por pareja. |
 | `npm run difficulty` y `npm run onboarding` | Compara niveles con un rival común y con secuencias sencillas de entrada. |
@@ -69,6 +80,7 @@ node node_modules/playwright-core/cli.js install chromium
 npm run e2e
 npm run test:network
 npm run e2e:network
+npm run e2e:mobile
 ```
 
 ## Para continuar el proyecto

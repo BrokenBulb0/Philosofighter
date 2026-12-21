@@ -25,6 +25,27 @@ export function announcement(a: Arcade) {
         ) +
         (a.listening ? ' Mozart. Requiem K. 626. Dies irae.' : '')
       )
+    case 'network': {
+      if (a.online.invitation)
+        return (
+          a.t('Private 1v1. ', 'Reto 1v1. ') +
+          a.online.code.split('').join(' ') +
+          '. ' +
+          a.label(a.cursor === 1 ? 'acceptDuel' : 'dismissDuel')
+        )
+      return a.label('online') + '. ' + a.label(['create', 'join', 'casual', 'server', 'back'][a.cursor])
+    }
+    case 'lobby': {
+      const l = a.online.link
+      if (l.state === 'waiting' && !l.seat)
+        return (
+          a.t('Room code. ', 'Código de sala. ') +
+          l.code.split('').join(' ') +
+          a.t('. Confirm to invite.', '. Confirma para invitar.')
+        )
+      if (l.state === 'finished') return a.label(a.cursor === 0 ? 'again' : 'quit')
+      return a.label('lobby') + '. ' + a.online.description
+    }
     case 'settings': {
       const [option, value] = settingsRows(a)[a.cursor]
       return [a.label('settings'), option, value === '>' || value === '<' ? '' : value]

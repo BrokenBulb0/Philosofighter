@@ -1,5 +1,5 @@
+import { TouchDeck } from './touch'
 import { viewport } from './viewport'
-import { B } from '../core/buttons'
 import type { Duo } from '../core/state'
 import { commands, PadChords } from './options'
 import type { Arcade } from './game'
@@ -55,10 +55,9 @@ export class Controller {
   private held = new Set<string>()
   private tapKeys = new Set<string>()
   private padKeys = [0, 0]
-  private touch = new Map<number, number>()
-  private touchTap = 0
+  private pendingMenu = -1
+  private deck: TouchDeck
   private padNames = ['', '']
-  private touchVisible = false
   private chords = [new PadChords(), new PadChords()]
   private padSeats = [-1, -1]
   constructor(
@@ -74,8 +73,28 @@ export class Controller {
     button.addEventListener('pointerdown', (e) => {
       this.sound()
       if (e.button !== 0) return
-      if (e.pointerType === 'touch') a.device = 'touch'
+      if (e.pointerType === 'touch') {
+        this.pendingMenu = -1
+        this.deck.detect()
+        if (a.screen === 'lobby' || a.screen === 'network') {
+          this.pendingMenu = e.pointerId
+          return
+        }
+      }
       this.a.point(...hit(e))
+    })
+    button.addEventListener('pointerup', (e) => {
+      if (
+        e.pointerType === 'touch' &&
+        (a.screen === 'lobby' || a.screen === 'network') &&
+        this.pendingMenu === e.pointerId
+      ) {
+        this.pendingMenu = -1
+        this.a.point(...hit(e))
+      }
+    })
+    button.addEventListener('pointercancel', () => {
+      this.pendingMenu = -1
     })
     // Touch browsers can grant audio activation on release instead of press.
     document.addEventListener('pointerup', () => this.sound())
@@ -125,74 +144,14 @@ export class Controller {
       this.held.delete(e.code)
       this.releaseNav(e.code)
     })
-    const make = (parent: string, label: string, bit: number, menu: Key) => {
-      const ctrl = document.createElement('button')
-      ctrl.tabIndex = -1
-      ctrl.type = 'button'
-      ctrl.textContent = label
-      if (bit >= B.Art) ctrl.dataset.act = 'true'
-      ctrl.dataset.mask = String(bit)
-      ctrl.addEventListener('pointerdown', (e) => {
-        e.preventDefault()
-        ctrl.setPointerCapture(e.pointerId)
-        this.sound()
-        a.device = 'touch'
-        ctrl.classList.add('held')
-        if (a.screen !== 'fight' || !bit) this.nav(menu, 'touch' + e.pointerId)
-        else {
-          this.touch.set(e.pointerId, bit)
-          this.touchTap |= bit
-        }
-      })
-      if (parent === 'arrows')
-        ctrl.addEventListener('pointermove', (e) => {
-          if (!this.touch.has(e.pointerId)) return
-          const hit = document.elementFromPoint(e.clientX, e.clientY) as HTMLElement | null
-          const key = hit?.parentElement?.id === parent ? Number(hit.dataset.mask) || 0 : 0
-          this.touch.set(e.pointerId, key)
-          for (const child of ctrl.parentElement?.children ?? []) child.classList.toggle('held', child === hit)
-        })
-      const up = (e: PointerEvent) => {
-        this.releaseNav('touch' + e.pointerId)
-        this.touch.delete(e.pointerId)
-        ctrl.classList.remove('held')
-        if (parent === 'arrows')
-          for (const child of ctrl.parentElement?.children ?? []) child.classList.remove('held')
-      }
-      for (const kind of ['pointerup', 'pointercancel', 'lostpointercapture'] as const)
-        ctrl.addEventListener(kind, up)
-      document.getElementById(parent)!.appendChild(ctrl)
-    }
-    const directions: [string, number, Key][] = [
-      ['↖', B.Left | B.Up, 'left'],
-      ['↑', B.Up, 'up'],
-      ['↗', B.Right | B.Up, 'right'],
-      ['←', B.Left, 'left'],
-      ['◆', B.Guard, 'ok'],
-      ['→', B.Right, 'right'],
-      ['↙', B.Left | B.Down, 'left'],
-      ['↓', B.Down, 'down'],
-      ['↘', B.Right | B.Down, 'right'],
-    ]
-    const acts: [string, number, Key][] = [
-      ['LP', B.LP, 'ok'],
-      ['MP', B.MP, 'back'],
-      ['HP', B.HP, 'color'],
-      ['ART', B.Art, 'help'],
-      ['LK', B.LK, 'ok'],
-      ['MK', B.MK, 'back'],
-      ['HK', B.HK, 'reset'],
-      ['EX', B.Ex, 'more'],
-      ['GR', B.Grab, 'reset'],
-      ['CTR', B.Read, 'help'],
-      ['SP', B.Super, 'ok'],
-      ['ULT', B.Ult, 'ok'],
-    ]
-    for (const item of directions) make('arrows', ...item)
-    for (const item of acts) make('punches', ...item)
-    make('middle', 'II', 0, 'back')
-    make('middle', 'DASH', B.Dash, 'color')
-    make('middle', 'T', B.Taunt, 'help')
+    this.deck = new TouchDeck(
+      a,
+      el,
+      sound,
+      (key, source) => this.nav(key, source),
+      (source) => this.releaseNav(source),
+      () => this.resize(),
+    )
     document.addEventListener('contextmenu', (e) => e.preventDefault())
     window.addEventListener('resize', () => this.resize())
     this.resize()
@@ -201,25 +160,19 @@ export class Controller {
     this.repeat = undefined
     this.held.clear()
     this.tapKeys.clear()
-    this.touchTap = 0
-    this.touch.clear()
+    this.pendingMenu = -1
+    this.deck.clear()
     this.padKeys = [0, 0]
     this.chords.forEach((chord) => chord.clear())
-    for (const el of document.querySelectorAll('#touch button.held')) el.classList.remove('held')
   }
   resize() {
-    const o = this.a.options
-    this.touchVisible = o.touch === 1 || (o.touch === 0 && matchMedia('(pointer:coarse)').matches)
-    document.body.classList.toggle('touch', this.touchVisible)
-    const bar = document.getElementById('touch')!
-    document.body.classList.toggle('rails', false)
-    const reserve = this.touchVisible ? bar.offsetHeight : 0
     const style = getComputedStyle(document.body)
-    const width = window.innerWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight)
-    const height = window.innerHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom)
-    const box = viewport(width, height, reserve, this.touchVisible, this.a.screen === 'fight', o.scale)
-    document.body.classList.toggle('rails', box.side)
-    if (box.side) document.body.style.setProperty('--rail', box.rail + 'px')
+    const left = parseFloat(style.paddingLeft) || 0,
+      top = parseFloat(style.paddingTop) || 0
+    const width = window.innerWidth - left - (parseFloat(style.paddingRight) || 0)
+    const height = window.innerHeight - top - (parseFloat(style.paddingBottom) || 0)
+    if (this.deck.arrange(width, height, left, top)) return
+    const box = viewport(width, height, this.a.options.scale)
     this.el.style.width = box.width + 'px'
     this.el.style.height = box.height + 'px'
   }
@@ -232,9 +185,7 @@ export class Controller {
       })
     }
     this.tapKeys.clear()
-    for (const bit of this.touch.values()) keys[0] |= bit
-    keys[0] |= this.touchTap
-    this.touchTap = 0
+    keys[0] |= this.deck.sample()
     const pads = navigator.getGamepads?.() ?? []
     // Keep the surviving controller on its original side during hot plug.
     const connected = Array.from(pads)

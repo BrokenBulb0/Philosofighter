@@ -24,10 +24,11 @@ Wolfgang Amadeus Mozart, *Réquiem en re menor*, K. 626, secuencia *Dies irae*. 
 
 | Uso | Paquete | Licencia declarada |
 | --- | --- | --- |
+| Duelo directo WebRTC | [PeerJS 1.5.5](https://github.com/peers/peerjs/tree/v1.5.5) | MIT y avisos de dependencias en [PEERJS-LICENSES.txt](docs/PEERJS-LICENSES.txt), incluidos también en el HTML. |
 | Servidor de WebSocket | [ws](https://github.com/websockets/ws) | MIT, [aviso completo](docs/WS-LICENSE.txt) |
 | Construcción y desarrollo | [Vite](https://github.com/vitejs/vite), [tsx](https://github.com/privatenumber/tsx), [Prettier](https://github.com/prettier/prettier) | MIT |
 | Tipos y pruebas | [DefinitelyTyped para Node y ws](https://github.com/DefinitelyTyped/DefinitelyTyped), [Vitest](https://github.com/vitest-dev/vitest) | MIT |
 | Compilador, PNG y navegador | [TypeScript](https://github.com/microsoft/TypeScript), [sharp](https://github.com/lovell/sharp), [playwright-core](https://github.com/microsoft/playwright) | Apache-2.0 |
 | Decodificador de preparación de la voz | [minimp3](https://github.com/lieff/minimp3) | CC0. Herramienta externa de preparación que no se distribuye en el juego. |
 
-Las versiones se fijan en `package-lock.json`. Los paquetes instalados por npm conservan sus archivos de licencia. No se distribuyen Chromium, Node, los binarios de sharp ni la carpeta de dependencias en los ZIP del proyecto. La entrega web usa las API de la plataforma. El servidor carga `ws` desde la instalación de producción.
+El archivo `public/net/peerjs.min.js` conserva los bytes de la [distribución de cdnjs](https://cdnjs.com/libraries/peerjs/1.5.5). La huella SHA-512 del proveedor se verifica en las pruebas. Las versiones de npm se fijan en `package-lock.json`. Los paquetes instalados por npm conservan sus archivos de licencia. No se distribuyen Chromium, Node, los binarios de sharp ni la carpeta de dependencias en los ZIP del proyecto. La entrega web usa las API de la plataforma. El servidor carga `ws` desde la instalación de producción.

@@ -4,6 +4,7 @@ import { verifySite } from './pages.mjs'
 import { withAccount, workflowDenied, networkProblem } from './github-account.mjs'
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { spawnSync } from 'node:child_process'
+import { saveFailure } from './failure.mjs'
 
 const repo = 'repos/' + slug
 function api(path, args = [], allowMissing = false) {
@@ -47,8 +48,14 @@ async function waitForRun(sha, branch, changed) {
   console.log('GitHub Actions · ' + run.html_url)
   for (let i = 0; i < 240; i++) {
     if (run.status === 'completed') {
-      if (run.conclusion !== 'success')
-        throw Error('Actions terminó con ' + run.conclusion + '. Revisa ' + run.html_url)
+      if (run.conclusion !== 'success') {
+        const log = saveFailure(run)
+        if (log) console.error('El registro del fallo se guardó en ' + log)
+        const failure = 'Actions terminó con ' + run.conclusion + '. Revisa ' + run.html_url
+        const jobs = api(repo + '/actions/runs/' + run.id + '/jobs')?.jobs || []
+        if (jobs.some((job) => job.name === 'publish' && job.conclusion === 'success')) return failure
+        throw Error(failure)
+      }
       return
     }
     if (!(i % 6)) console.log('GitHub Actions · ' + run.status)
@@ -102,16 +109,18 @@ async function main() {
       console.log('Se verificó el envío en seco. La rama remota sigue intacta.')
       return
     }
-    await waitForRun(head, branch, changed)
+    const warning = await waitForRun(head, branch, changed)
     const pages = api(repo + '/pages')
     if (!pages?.html_url) throw Error('GitHub no devolvió una URL de Pages.')
     await verifySite(pages.html_url, head)
-    console.log('Juego verificado en ' + pages.html_url)
+    console.log('Revisión y archivos verificados en ' + pages.html_url)
+    if (warning)
+      console.error('El sitio está publicado. Falló la validación posterior en navegador. ' + warning)
     const dir = new URL('../release/', import.meta.url)
     mkdirSync(dir, { recursive: true })
     writeFileSync(
       new URL('PUBLICACION.txt', dir),
-      [pages.html_url, slug, head, new Date().toISOString()].join('\n') + '\n',
+      [pages.html_url, slug, head, new Date().toISOString(), ...(warning ? [warning] : [])].join('\n') + '\n',
     )
     if (allowLogin && process.platform === 'darwin') spawnSync('/usr/bin/open', [pages.html_url])
   })

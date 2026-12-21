@@ -24,7 +24,7 @@ const rootFiles =
   /^(?:[A-Z_]+\.md|ASSET_MANIFEST\.json|index\.html|vite\.config\.ts|tsconfig\.json|package(?:-lock)?\.json|Dockerfile|\.dockerignore|\.gitignore|\.gitattributes|\.prettierrc\.json|\.github\/workflows\/pages\.yml|(?:Publicar en|Comprobar) GitHub\.command)$/
 export function permitted(path) {
   return (
-    (directories.test(path) || rootFiles.test(path)) &&
+    (directories.test(path) || rootFiles.test(path) || path === 'public/net/peerjs.min.js') &&
     !path.split('/').some((v) => v === '..' || v === '.' || !v || v === '.git' || v.startsWith('.env'))
   )
 }

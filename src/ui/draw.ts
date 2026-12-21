@@ -26,14 +26,18 @@ function title(s: Surface, a: Arcade) {
   s.poly([91, 89, 229, 89, 221, 101, 99, 101], '#1c0f31')
   ribbon(s, 104, 89, 112, '#da7352')
   text(s, 'Ideas are weapons.', 160, 92, ivory, 'center', 1, false, 2)
-  const prompt = a.t('Press start', 'Pulsa start')
+  const prompt = a.online.invitation ? a.t('1v1 invite', 'Reto 1v1') : a.t('Press start', 'Pulsa start')
   s.poly([106, 126, 214, 126, 207, 140, 113, 140], dark)
   text(s, prompt, 160, 130, a.clock % 86 < 59 ? gold : ivory, 'center', 1, false, 2)
   for (const dir of [-1, 1]) s.diamond(160 + dir * (44 + Math.round(Math.sin(a.clock / 9))), 133, 2, red)
   s.rect(122, 146, 76, 9, dark)
   tiny(
     s,
-    a.device === 'pad' ? 'A  /  START' : a.t('ENTER  /  TAP', 'ENTER  /  TOCA'),
+    a.device === 'pad'
+      ? 'A  /  START'
+      : a.device === 'touch'
+        ? a.t('TAP  /  OK', 'TOCA  /  OK')
+        : a.t('ENTER  /  TAP', 'ENTER  /  TOCA'),
     160,
     148,
     ivory,

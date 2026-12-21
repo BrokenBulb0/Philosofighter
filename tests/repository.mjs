@@ -2,6 +2,7 @@ import { mkdtempSync, mkdirSync, writeFileSync, rmSync, readFileSync, existsSync
 import { join } from 'node:path'
 import { tmpdir } from 'node:os'
 import assert from 'node:assert/strict'
+import { saveFailure } from '../scripts/failure.mjs'
 import { workflowDenied } from '../scripts/github-account.mjs'
 import {
   command,
@@ -21,6 +22,44 @@ function initialize(name) {
   return path
 }
 try {
+  const badRun = { id: 50674693171, conclusion: 'failure' }
+  const logfile = saveFailure(
+    badRun,
+    (name, args) => {
+      assert.equal(name, 'gh')
+      assert.deepEqual(args, [
+        'run',
+        'view',
+        '50674693171',
+        '--repo',
+        'BrokenBulb0/Philosofighter',
+        '--log-failed',
+      ])
+      return { text: '\x1b[32mFailed test\x1b[0m' }
+    },
+    dir,
+  )
+  assert.equal(readFileSync(logfile, 'utf8').trim(), 'Failed test')
+  assert.equal(
+    saveFailure(
+      badRun,
+      () => {
+        throw Error('unavailable')
+      },
+      dir,
+    ),
+    undefined,
+  )
+  assert.equal(
+    saveFailure(
+      { ...badRun, conclusion: 'success' },
+      () => {
+        throw Error('never')
+      },
+      dir,
+    ),
+    undefined,
+  )
   const url = join(dir, 'site.git')
   git(dir, 'init', '-q', '--bare', '--initial-branch=trunk', url)
   const previous = initialize('old'),

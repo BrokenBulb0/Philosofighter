@@ -1,5 +1,14 @@
 # Verificación
 
+## 0.9.1 · Corrección de entrega, controles e invitaciones
+
+La [ejecución 50674693171](https://github.com/BrokenBulb0/Philosofighter/actions/runs/50674693171) de la revisión `9f15b0d` aprobó instalación, Vitest, compilación, las tres presentaciones del juego, TCP y el ensayo de publicación. La línea 28 de `tests/browser.mjs` intentó pasar una variable inexistente al navegador. El error fue `ReferenceError: name is not defined`. El flujo se detuvo antes del despliegue. El recorrido corregido vive en `tests/browser.ts` y comparte el método de espera de pantalla de `tests/screen.ts`. La regresión ejecuta la función de Playwright en otro contexto de JavaScript.
+
+- 138 pruebas en 23 archivos, comprobación de tipos y las tres ediciones ejecutadas en el anfitrión local de Node. Son 198 recursos incrustados en la edición autónoma. El manifiesto contiene 209 entradas, incluido PeerJS 1.5.5, con comprobación de su huella.
+- 2.004 combinaciones de geometría sin botones superpuestos ni controles fuera del área útil. Las teclas de combate alcanzan 44 píxeles CSS de lado en las seis dimensiones habituales incluidas en la prueba específica. En pantallas más compactas pueden ser menores. Se revisaron las imágenes de ambas orientaciones y se ejecutaron toques simultáneos, cambios de dirección, cancelación, EX, rotación, pausa y confirmación en el juego compilado.
+- La prueba determinista de la conexión directa ejercita invitación, ausencia durante el envío, recuperación de conexión, dos participantes, rechazo de tercero, corrección de predicciones, final de partida, revancha y abandono. Usa canales en memoria. Comprueba la conservación del código y que el secreto del asiento no aparezca en el enlace.
+- Los trabajos de [GitHub Actions](https://github.com/BrokenBulb0/Philosofighter/actions/workflows/pages.yml) dan el resultado de navegador de cada revisión. La prueba posterior a la publicación usa dos navegadores Chromium con pantallas de móvil y canales WebRTC, con señalización y hoja de compartir locales de prueba. Quedan por medir el servicio de encuentro externo, el audio y la respuesta táctil entre teléfonos físicos en redes independientes.
+
 ## Entorno inicial
 
 macOS Intel, Node 20.19.5. Sin acceso de red desde procesos, bind TCP y socket local denegados con EPERM. El arranque local de Chromium con Playwright falla con SIGTRAP y Firefox termina con código 134. No se infiere de los tests headless de lógica que el juego se haya probado en navegador.
